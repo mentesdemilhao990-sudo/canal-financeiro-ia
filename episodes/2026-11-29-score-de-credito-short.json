@@ -1,0 +1,184 @@
+{
+  "id": "2026-11-29-score-de-credito-short",
+  "formato": "short",
+  "title": "O que REALMENTE faz seu SCORE subir rápido",
+  "description": "Cansado de ver seu score de crédito travado mesmo sem ter nome sujo? Entenda como essa pontuação funciona na prática e quais hábitos simples constroem a confiança dos bancos sem promessas mágicas.",
+  "tags": [
+    "score de credito",
+    "aumentar score",
+    "educacao financeira",
+    "financas pessoais",
+    "cartao de credito",
+    "sair das dividas"
+  ],
+  "targetDurationSeconds": 138,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você não tem dívida nenhuma no nome, paga tudo certinho, mas o seu score simplesmente não sai do lugar? Pensa comigo: se o banco não te conhece, ele não confia em você. Fica até o final que eu vou te mostrar exatamente o que move essa pontuação.",
+      "data": {
+        "kicker": "MISTÉRIO DO BANCO",
+        "title": "SCORE TRAVADO?",
+        "subtitle": "Entenda de vez o que faz sua nota subir"
+      }
+    },
+    {
+      "id": "cena-2-counter",
+      "template": "counter",
+      "narration": "O score vai de zero a mil pontos. Ele é basicamente uma nota de reputação que calcula a chance de você pagar o que deve nos próximos doze meses. Abaixo de quinhentos pontos, o mercado te enxerga com receio.",
+      "data": {
+        "label": "Escala de Confiança do Mercado",
+        "from": 280,
+        "to": 750,
+        "suffix": " pts",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "De zero a mil pontos possíveis",
+        "badge": "SCORE"
+      }
+    },
+    {
+      "id": "cena-3-bars",
+      "template": "bars",
+      "narration": "E o que forma essa nota? Olha só: pagar contas em dia é o básico e pesa quase metade do cálculo. Mas o tempo de relacionamento com bancos e a frequência com que você pede novos cartões também contam muito. Cada detalhe manda um sinal.",
+      "data": {
+        "title": "O que mais pesa na pontuação",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pagamentos em dia",
+            "value": 45,
+            "color": "green"
+          },
+          {
+            "label": "Histórico de crédito",
+            "value": 25,
+            "color": "gold"
+          },
+          {
+            "label": "Consultas recentes",
+            "value": 15,
+            "color": "red"
+          },
+          {
+            "label": "Dados cadastrais",
+            "value": 15,
+            "color": "white"
+          }
+        ],
+        "caption": "Distribuição aproximada dos pesos do cálculo"
+      }
+    },
+    {
+      "id": "cena-4-split",
+      "template": "split",
+      "narration": "Imagina a Ana. Ela pagava tudo em dinheiro vivo pra não dever nada. Resultado? Score baixo, porque o sistema não via histórico nenhum.",
+      "data": {
+        "left": {
+          "label": "Dinheiro vivo",
+          "icon": "warning",
+          "points": [
+            "Sem rastro bancário",
+            "Sistema não te avalia",
+            "Score fica estagnado"
+          ]
+        },
+        "right": {
+          "label": "Contas no seu nome",
+          "icon": "growth",
+          "points": [
+            "Histórico comprovado",
+            "Movimentação regular",
+            "Nota sobe com tempo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-linechart",
+      "template": "lineChart",
+      "narration": "Em seis meses com contas de luz e internet no débito automático e a fatura quitada no dia certo, o score da Ana saltou de quatrocentos para setecentos e vinte pontos.",
+      "data": {
+        "title": "Evolução da pontuação em 6 meses",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valueSuffix": " pts",
+        "series": [
+          {
+            "label": "Score da Ana",
+            "color": "green",
+            "values": [
+              410,
+              450,
+              520,
+              600,
+              680,
+              720
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de recuperação de confiança"
+      }
+    },
+    {
+      "id": "cena-6-list",
+      "template": "list",
+      "narration": "Agora anota três hábitos que você pode começar hoje: primeiro, ative o Cadastro Positivo nas instituições oficiais. Segundo, coloque contas essenciais no seu CPF. E terceiro, mantenha seus dados cadastrais sempre atualizados.",
+      "data": {
+        "title": "3 passos para destravar sua nota",
+        "items": [
+          "1. Ativar o Cadastro Positivo oficial",
+          "2. Centralizar contas básicas no seu CPF",
+          "3. Atualizar dados de renda e endereço"
+        ]
+      }
+    },
+    {
+      "id": "cena-7-split",
+      "template": "split",
+      "narration": "E agora o erro que muita gente comete: pedir cinco cartões ou empréstimos na mesma semana. Pro sistema, isso parece desespero financeiro e derruba a sua nota na hora. Paciência vale muito mais que pressa.",
+      "data": {
+        "left": {
+          "label": "Muitos pedidos",
+          "icon": "warning",
+          "points": [
+            "Várias consultas ao CPF",
+            "Sinal de desespero",
+            "Queda imediata da nota"
+          ]
+        },
+        "right": {
+          "label": "Passo a passo",
+          "icon": "safe",
+          "points": [
+            "Um pedido por vez",
+            "Construção de histórico",
+            "Crédito liberado com calma"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Score alto não é pra se endividar, é pra conseguir juros menores quando você realmente precisar. Como tá a sua pontuação hoje? Deixa aqui nos comentários. E se esse toque te ajudou a clarear as coisas, se inscreve aí pra acompanhar as próximas dicas.",
+      "data": {
+        "title": "CONSTRUA SUA CONFIANÇA\nPASSO A PASSO",
+        "points": [
+          "Pague antes do vencimento",
+          "Evite excesso de consultas",
+          "Mantenha dados atualizados"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

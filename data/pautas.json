@@ -440,6 +440,26 @@
         "Como ENSINAR CRIANÇAS a cuidar do dinheiro do jeito certo"
       ],
       "modelo": "gemini:gemini-flash-latest + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-11-29",
+      "tema": "score-de-credito",
+      "nome": "Score de crédito",
+      "pontos": 5.7,
+      "manchetes": [
+        "Ball by Ball Commentary & Live Score - NZ vs IND, 2nd Test",
+        "New Zealand holds the upper hand but India fights hard on the 3rd day of the 2nd test",
+        "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as India land on thin ice"
+      ],
+      "episodios": [
+        "2026-11-29-score-de-credito-longo",
+        "2026-11-29-score-de-credito-short"
+      ],
+      "titulos": [
+        "Por que seu SCORE não sobe mesmo pagando TUDO em dia?",
+        "O que REALMENTE faz seu SCORE subir rápido"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + gemini:gemini-flash-latest"
     }
   ]
 }

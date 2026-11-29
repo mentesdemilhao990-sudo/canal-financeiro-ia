@@ -1,0 +1,383 @@
+{
+  "id": "2026-11-29-score-de-credito-longo",
+  "formato": "longo",
+  "title": "Por que seu SCORE não sobe mesmo pagando TUDO em dia?",
+  "description": "Você paga todas as contas em dia, não deve nada para ninguém, mas quando tenta um financiamento ou cartão novo, a resposta é não? Entenda como o score de crédito funciona de verdade e descubra a pegadinha que derruba a pontuação de milhões de brasileiros.",
+  "tags": [
+    "score de crédito",
+    "aumentar score",
+    "educação financeira",
+    "cartão de crédito",
+    "finanças pessoais",
+    "limite de crédito",
+    "serasa"
+  ],
+  "targetDurationSeconds": 647,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já passou pela raiva de ter um cartão negado ou crédito recusado, mesmo pagando tudo em dia? Muita gente jura que nunca atrasou um centavo, mas na hora de ver o score, o número não sai do lugar. E o pior: a maioria acha que score de crédito é sorte ou birra de banco. Não é nada disso. Hoje eu vou te mostrar como esse jogo funciona de verdade, por que a pontuação trava lá embaixo e como virar essa mesa com hábitos simples.",
+      "data": {
+        "kicker": "A VERDADE SOBRE SUA PONTUAÇÃO",
+        "title": "Score travado?",
+        "subtitle": "Por que pagar em dia nem sempre é suficiente"
+      }
+    },
+    {
+      "id": "cena-2-caso-carlos",
+      "template": "split",
+      "narration": "Olha só o caso do Carlos. Ele ganha três mil reais por mês, mora de aluguel e paga tudo na data certa. Não tem nome sujo e até guarda duzentos reais quando sobra. Um dia, ele foi financiar uma moto usada pra trabalhar. Chegou na loja todo confiante, achando que o histórico dele era impecável. Só que o atendente olhou a tela e disse que o sistema reprovou na hora. O Carlos ficou sem chão, achando que tinha algum engano grave.",
+      "data": {
+        "left": {
+          "label": "O que Carlos achava",
+          "icon": "safe",
+          "points": [
+            "Contas sempre em dia",
+            "Nome limpo no mercado",
+            "Dinheiro guardado"
+          ]
+        },
+        "right": {
+          "label": "A realidade do banco",
+          "icon": "warning",
+          "points": [
+            "Score baixo no sistema",
+            "Crédito reprovado",
+            "Histórico invisível"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-o-numero",
+      "template": "counter",
+      "narration": "Quando o Carlos abriu o aplicativo pra conferir, tomou um susto: a pontuação dele marcava apenas quatrocentos e vinte pontos, de um total de mil. Quatrocentos e vinte é visto como risco médio pra alto pelos bancos. Aí vem a pergunta: como alguém que nunca deu calote fica com a nota tão baixa? Parece injusto, né? Só que o sistema não mede se você é honesto. Ele mede previsibilidade estatística e capacidade de honrar compromissos.",
+      "data": {
+        "label": "Pontuação do Carlos na consulta",
+        "from": 800,
+        "to": 420,
+        "trend": "down",
+        "caption": "Faixa considerada de risco moderado a alto",
+        "badge": "Alerta"
+      }
+    },
+    {
+      "id": "cena-4-as-faixas",
+      "template": "bars",
+      "narration": "Pra você entender, a pontuação vai de zero a mil pontos. Até trezentos, o mercado te vê como alto risco e conseguir crédito é quase impossível. De trezentos e um até quinhentos pontos, você fica numa faixa cinzenta: pode até conseguir algo, mas com juros muito mais altos. Acima de quinhentos e um a situação melhora, e passando de setecentos as portas se abrem. O problema é que o Carlos estava travado bem no meio do caminho.",
+      "data": {
+        "title": "Faixas de pontuação no mercado",
+        "items": [
+          {
+            "label": "0 a 300: Risco Alto",
+            "value": 300,
+            "color": "red"
+          },
+          {
+            "label": "301 a 500: Médio Risco",
+            "value": 500,
+            "color": "gold"
+          },
+          {
+            "label": "501 a 700: Bom",
+            "value": 700,
+            "color": "green"
+          },
+          {
+            "label": "701 a 1000: Excelente",
+            "value": 1000,
+            "color": "green"
+          }
+        ],
+        "caption": "Critérios gerais de avaliação de risco"
+      }
+    },
+    {
+      "id": "cena-5-a-ilusao",
+      "template": "list",
+      "narration": "E sabe por que isso acontece com tanta gente que trabalha duro? Porque ter o nome limpo é bem diferente de ter histórico ativo de bom pagador. Nome limpo só diz que você não tem dívida vencida. É o básico do básico. Já o score precisa ver movimento. Se você só paga conta básica no dinheiro ou no Pix e não usa crédito registrado, pros computadores dos bancos você é um fantasma. Eles não sabem como você lida com parcelas.",
+      "data": {
+        "title": "A grande diferença que poucos entendem",
+        "items": [
+          "Nome limpo é só ausência de dívidas vencidas",
+          "Score mede histórico e frequência de crédito",
+          "Pagar só no dinheiro deixa você invisível",
+          "Bancos buscam previsibilidade e dados reais"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-gancho",
+      "template": "split",
+      "narration": "Agora repara numa coisa curiosa: além de ficar invisível, existe uma atitude que muita gente toma achando que tá ajudando a nota, mas que na verdade derruba o score em mais de cem pontos quase na hora. O Carlos cometeu esse erro duas semanas antes de tentar a moto, sem nem desconfiar. Guarda isso com você, porque daqui a pouco eu vou te mostrar que erro fatal é esse, e garanto que você conhece alguém que já fez isso.",
+      "data": {
+        "left": {
+          "label": "O que você acha",
+          "icon": "growth",
+          "points": [
+            "Ajudando a pontuação",
+            "Mostrando interesse",
+            "Tentando resolver rápido"
+          ]
+        },
+        "right": {
+          "label": "O efeito real",
+          "icon": "warning",
+          "points": [
+            "Queda súbita de pontos",
+            "Sinal de desespero",
+            "Crédito travado por meses"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2-s1-logica-score",
+      "template": "split",
+      "narration": "Pra você entender por que isso acontece, a gente precisa olhar debaixo do capô. O score não é um sorteio, é pura matemática de risco. Muita gente pensa que score alto é só não dever nada pra ninguém. Mas pro sistema, quem nunca parcela nada e não tem conta no nome é um completo estranho. O banco prefere emprestar pra quem tem histórico de dívida paga certinho do que pra quem nunca movimentou crédito na vida. Pensa comigo: você emprestaria seu carro pra alguém que você sabe que dirige com cuidado, ou pra um vizinho que você nunca viu pegar no volante? É essa a lógica.",
+      "data": {
+        "left": {
+          "label": "Mito Comum",
+          "icon": "warning",
+          "points": [
+            "Não ter dívida nenhuma",
+            "Comprar só no dinheiro",
+            "Achar que nome limpo basta"
+          ]
+        },
+        "right": {
+          "label": "O que o Banco Olha",
+          "icon": "chart",
+          "points": [
+            "Histórico de pagamentos",
+            "Contas fixas no seu nome",
+            "Previsibilidade financeira"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2-s2-pesos-score",
+      "template": "bars",
+      "narration": "E olha como o cálculo funciona na prática. Cerca de quarenta por cento da sua nota depende da pontualidade: pagar boletos e faturas no prazo pelo Cadastro Positivo. Outros trinta por cento vêm do seu histórico de crédito e do tempo de relacionamento com os bancos. Quinze por cento avaliam quantas vezes você pediu crédito recentemente. E os últimos quinze por cento vêm da atualização dos seus dados cadastrais. Repara só: setenta por cento da sua nota mede se você tem contas regulares e honra cada uma delas todo mês.",
+      "data": {
+        "title": "Composição Estimada do Score",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pagamentos em Dia",
+            "value": 40,
+            "color": "green"
+          },
+          {
+            "label": "Histórico de Crédito",
+            "value": 30,
+            "color": "gold"
+          },
+          {
+            "label": "Consultas Recentes",
+            "value": 15,
+            "color": "white"
+          },
+          {
+            "label": "Dados Cadastrais",
+            "value": 15,
+            "color": "white"
+          }
+        ],
+        "caption": "Estimativa ilustrativa baseada em modelos de birôs de crédito"
+      }
+    },
+    {
+      "id": "p2-s3-habitos-praticos",
+      "template": "list",
+      "narration": "Então, como virar esse jogo? O primeiro passo é ativar o seu Cadastro Positivo nos aplicativos oficiais. O segundo passo é colocar contas de consumo no seu nome, como energia, água ou internet, e pagar sempre em dia. O terceiro é concentrar sua movimentação numa conta só e usar um cartão de crédito básico pras compras rotineiras, pagando sempre o valor total da fatura. Não adianta deixar o dinheiro debaixo do colchão: o sistema precisa ver você transacionando de forma saudável pra confiar em você.",
+      "data": {
+        "title": "3 Passos para Construir Histórico",
+        "items": [
+          "1. Ativar o Cadastro Positivo nos birôs",
+          "2. Colocar contas fixas no próprio CPF",
+          "3. Usar cartão quitando a fatura em 100%"
+        ]
+      }
+    },
+    {
+      "id": "p2-s4-evolucao-meses",
+      "template": "lineChart",
+      "narration": "Dá uma olhada no que acontece no gráfico quando você adota esses hábitos. No início, a pontuação sobe devagar porque o sistema ainda tá colhendo seus dados. Mas depois de três ou quatro meses de pagamentos pontuais, a curva decola. Uma pessoa que tava travada em trezentos e oitenta pontos consegue chegar a mais de setecentos pontos em menos de meio ano de constância. É uma transformação real. Só que existe uma armadilha no meio do caminho, e foi exatamente nela que o Carlos tropeçou.",
+      "data": {
+        "title": "Evolução do Score com Hábitos Regulares",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valueSuffix": " pts",
+        "series": [
+          {
+            "label": "Pontuação",
+            "color": "green",
+            "values": [
+              380,
+              420,
+              510,
+              610,
+              710,
+              780
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de evolução com pagamentos em dia"
+      }
+    },
+    {
+      "id": "p2-s5-erro-revelado",
+      "template": "counter",
+      "narration": "Lembra daquela curiosidade sobre a atitude que derruba o score em mais de cem pontos na hora? Pois é. Duas semanas antes de tentar o financiamento, o Carlos pediu cartão em três bancos diferentes e ainda fez simulação de empréstimo em outras duas financeiras na mesma semana. O que ele não sabia é que cada pedido gera uma consulta formal no CPF. Pro sistema, várias consultas em poucos dias sinalizam desespero por dinheiro. A resposta do algoritmo foi imediata: a nota dele desabou.",
+      "data": {
+        "label": "Impacto de Várias Consultas no CPF",
+        "from": 520,
+        "to": 410,
+        "suffix": " pts",
+        "trend": "down",
+        "caption": "Queda estimada após múltiplos pedidos de crédito em poucos dias",
+        "badge": "Alerta"
+      }
+    },
+    {
+      "id": "cena-1-erros-comuns",
+      "template": "split",
+      "narration": "E esse tiro no pé que o Carlos deu nos leva direto para os erros mais comuns que travam a sua vida financeira. O primeiro erro é justamente esse: sair pedindo cartão em dez lugares diferentes de uma vez só. O mercado entende isso como um sinal de alerta vermelho. O segundo erro é pagar contas grandes no dinheiro ou por transferência sem chave vinculada, em vez de centralizar tudo num débito automático ou no cartão com fatura paga em dia. Quem não deixa rastro oficial parece invisível para o sistema.",
+      "data": {
+        "left": {
+          "label": "O que destrói",
+          "icon": "warning",
+          "points": [
+            "Muitos pedidos de cartão",
+            "Pagar tudo em dinheiro vivo",
+            "Ignorar o Cadastro Positivo"
+          ]
+        },
+        "right": {
+          "label": "O que constrói",
+          "icon": "safe",
+          "points": [
+            "Espaçar pedidos em 90 dias",
+            "Contas no débito automático",
+            "Dados sempre atualizados"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-golpe-do-score",
+      "template": "bars",
+      "narration": "E tem um terceiro erro que me dá uma raiva danada quando vejo alguém caindo: pagar gente na internet prometendo aumentar o score na hora. Presta muita atenção aqui: isso é golpe puro. Ninguém no planeta consegue alterar a sua nota por fora. Não existe taxa mágica de cinquenta ou cem reais para liberar crédito. O score é calculado por computadores com base no seu histórico real. Qualquer promessa rápida só vai tirar dinheiro do seu bolso e ainda colocar os seus dados pessoais em risco.",
+      "data": {
+        "title": "Fatores que realmente compõem a sua nota",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pagamentos em dia",
+            "value": 40,
+            "color": "green"
+          },
+          {
+            "label": "Tempo de relacionamento",
+            "value": 25,
+            "color": "green"
+          },
+          {
+            "label": "Consultas recentes",
+            "value": 20,
+            "color": "gold"
+          },
+          {
+            "label": "Golpes da internet",
+            "value": 0,
+            "color": "red"
+          }
+        ],
+        "caption": "Promessa de aumento imediato não existe e não altera o cálculo."
+      }
+    },
+    {
+      "id": "cena-3-plano-pratico",
+      "template": "list",
+      "narration": "Agora que você já entendeu as armadilhas, vamos desenhar o seu plano prático para os próximos noventa dias. Passo um: confira se o seu Cadastro Positivo está ativo e atualize seus dados básicos no aplicativo dos birôs. Passo dois: coloque pelo menos duas contas essenciais no seu nome, como energia ou internet, e ative o débito automático. Passo três: use um único cartão para os gastos normais do mês, gastando menos da metade do limite concedido, e liquide sempre cem por cento da fatura no vencimento.",
+      "data": {
+        "title": "Plano prático em 3 passos para destravar a nota",
+        "items": [
+          "1. Ativar o Cadastro Positivo e atualizar dados",
+          "2. Colocar contas de consumo no seu nome",
+          "3. Usar até 50% do limite e pagar a fatura"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-evolucao-grafico",
+      "template": "lineChart",
+      "narration": "Se você mantiver essa disciplina por seis meses, sem fazer nenhum pedido novo de empréstimo ou cartão, a mágica da constância acontece. Dá uma olhada no que aconteceu com o Carlos quando ele parou de atirar para todo lado. No primeiro trimestre a nota começou a respirar, saindo dos trezentos e cinquenta pontos. No sexto mês, o histórico dele já mostrava confiabilidade total, e a pontuação ultrapassou a faixa dos setecentos e cinquenta pontos, abrindo as portas do financiamento com juros bem menores.",
+      "data": {
+        "title": "Evolução do score com hábitos consistentes",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valueSuffix": " pts",
+        "series": [
+          {
+            "label": "Pontuação do Carlos",
+            "color": "green",
+            "values": [
+              350,
+              410,
+              520,
+              610,
+              690,
+              760
+            ]
+          }
+        ],
+        "caption": "Resultado de 6 meses pagando faturas em dia sem pedir novos créditos."
+      }
+    },
+    {
+      "id": "cena-5-resumo-rapido",
+      "template": "counter",
+      "narration": "Resumindo tudo o que vimos hoje: ter o nome limpo é apenas a linha de partida, não o troféu. Para ter crédito barato de verdade, você precisa construir um rastro que os bancos consigam enxergar. Não caia no desespero de pedir cinco cartões na mesma semana e nunca pague para promessas milagrosas na internet. O segredo é chato, mas é o único que funciona: pontualidade, faturas dentro da sua realidade e paciência para o algoritmo reconhecer o seu padrão de bom pagador.",
+      "data": {
+        "label": "Meta saudável para conseguir crédito com boas taxas",
+        "from": 400,
+        "to": 800,
+        "suffix": " pts",
+        "trend": "up",
+        "caption": "Faixa excelente para aprovações de crédito e juros menores.",
+        "badge": "Excelente"
+      }
+    },
+    {
+      "id": "cena-6-fechamento",
+      "template": "outro",
+      "narration": "No fim das contas, a sua pontuação não define quem você é, mas entender as regras do jogo faz você economizar milhares de reais em juros ao longo da vida. Agora eu quero ouvir de você: como está o seu score hoje e qual dessas dicas você vai colocar em prática primeiro? Deixa aqui embaixo nos comentários. Se essa conversa te ajudou a clarear as ideias, se inscreve aí no canal porque toda semana tem conteúdo direto ao ponto para fazer seu dinheiro render mais.",
+      "data": {
+        "title": "Domine o jogo do crédito\ne cuide do seu bolso",
+        "points": [
+          "Construa histórico com contas no seu nome",
+          "Evite disparar pedidos de crédito seguidos",
+          "Dê tempo para a constância fazer efeito"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
