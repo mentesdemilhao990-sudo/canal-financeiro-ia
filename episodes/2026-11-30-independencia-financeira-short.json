@@ -1,0 +1,166 @@
+{
+  "id": "2026-11-30-independencia-financeira-short",
+  "formato": "short",
+  "title": "Como VIVER de RENDA sem ganhar muito",
+  "description": "Veja o segredo para viver de renda com pouco salário. Descubra como gerenciar seu dinheiro e saia da dependência das contas mensais. Comenta aí: você faria isso? #renda #independênciafinanceira",
+  "tags": [
+    "viver de renda",
+    "finanças pessoais",
+    "independência financeira",
+    "gerenciamento de dinheiro",
+    "renda passiva"
+  ],
+  "targetDurationSeconds": 95,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Vai saber viver de renda? Mas ela faz isso. Sabe por quê?",
+      "data": {
+        "kicker": "VIVA DE RENDA com R$3K",
+        "title": "Com R$ 3.000",
+        "subtitle": "Como Ana se mantém sem ganhar muito"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Olha só: no primeiro mês, tudo pra ela. E aí vem a parte que ninguém te conta. Mesmo com dois. quinhentos reais na mão, Ana faz algo muito importante.",
+      "data": {
+        "left": {
+          "label": "2.500",
+          "points": [
+            "Paga contas",
+            "Cupom de supermercado"
+          ]
+        },
+        "right": {
+          "label": "500",
+          "points": [
+            "Fundos de emergência",
+            "Investimentos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "E olha só o que acontece nos meses seguintes. Dois mil e quinhentos reais. Só que Ana faz algo incrível com esse dinheiro. Aqui vai a surpresa: ela investe quatrocentos reais por mês.",
+      "data": {
+        "label": "Investimento mensal",
+        "from": 0,
+        "to": 400,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Ela faz isso pra garantir renda no futuro.",
+        "badge": "investindo"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Vamos ver como isso ajuda. No primeiro ano, ela reúne uma reserva de emergência. E em cinco anos, tem mais do que imaginava.",
+      "data": {
+        "title": "Reservas e investimentos",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "1º ano",
+            "value": 20000,
+            "color": "green"
+          },
+          {
+            "label": "5º ano",
+            "value": 60000,
+            "color": "gold"
+          }
+        ],
+        "caption": "Reservas e investimentos que ajudam a viver de renda."
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "E o terceiro erro é o mais caro. Ana faz isso: um. Aprende a gerenciar dinheiro; dois. Investe na reserva de emergência; três. Começa a investir em renda passiva.",
+      "data": {
+        "title": "Erros que NÃO cometer",
+        "items": [
+          "Aprenda a gerenciar dinheiro",
+          "Invista na reserva de emergência",
+          "Comece a investir em renda passiva"
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "template": "outro",
+      "narration": "Com isso, Ana consegue viver de renda com três reais.  E você também pode fazer isso.  Comenta aí: você faria isso?  Siga para mais dicas e segredos de finanças.",
+      "data": {
+        "title": "Viver de Renda com R$3K",
+        "points": [
+          "Aprenda a gerenciar dinheiro",
+          "Invista na reserva de emergência",
+          "Comece a investir em renda passiva"
+        ],
+        "cta": "siga para mais dicas e segred"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Veja como isso se desenrola ao longo do tempo. No primeiro ano, ela reúne uma reserva de emergência. E em cinco anos, tem mais do que imaginava.",
+      "data": {
+        "title": "Reservas e investimentos",
+        "xLabels": [
+          "1º ano",
+          "2º ano",
+          "3º ano",
+          "4º ano",
+          "5º ano"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Reserva de emergência",
+            "values": [
+              0,
+              6000,
+              12000,
+              18000,
+              24000
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Investimentos",
+            "values": [
+              0,
+              7500,
+              15000,
+              22500,
+              30000
+            ],
+            "color": "gold"
+          }
+        ],
+        "caption": "Reservas e investimentos que ajudam a viver de renda."
+      }
+    },
+    {
+      "id": "fechamento",
+      "template": "outro",
+      "data": {
+        "title": "Como VIVER de RENDA sem ganhar muito",
+        "points": [],
+        "cta": "Siga para mais"
+      },
+      "narration": "Gostou? Siga o canal para aprender mais sobre dinheiro sem complicação."
+    }
+  ]
+}

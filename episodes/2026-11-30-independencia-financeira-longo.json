@@ -1,0 +1,486 @@
+{
+  "id": "2026-11-30-independencia-financeira-longo",
+  "formato": "longo",
+  "title": "Como SAIR DE DÍVIDAS ganhando pouco e VIVER de RENDA",
+  "description": "Descubra a conta por trás da independência financeira com Ana, que ganha R$3.000/mês. Veja como dividir o salário em 3 partes para sobrar dinheiro no mês. #IndependênciaFinanceira #ViverDeRenda",
+  "tags": [
+    "independência financeira",
+    "sair de dívidas",
+    "viver de renda",
+    "finanças pessoais",
+    "planejamento financeiro"
+  ],
+  "targetDurationSeconds": 667,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina um salário de três reais. zero por mês. e viver sem dívidas, só com renda! E aí vem a parte que ninguém te conta: é SIM possível. Com Ana, vamos ver como fazer isso agora! Olha só quem é essa mulher. Ana ganha três reais. zero por mês, mas nem precisa trabalhar no final do mês. Sabe por quê?",
+      "data": {
+        "kicker": "R$3.000/mês",
+        "title": "Sair de dívidas sem ganhar muito",
+        "subtitle": "Descubra como viver de renda com um salário pequeno"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Vamos dividir o salário de Ana em três partes. A primeira é para as despesas fixas, a segunda pra poupar e investir e a terceira. bem, pra fazer a vida valer à pena! Veja como ela gerencia o dinheiro: - Despesas fixas: um real. duzentos - Poupança & investimentos: novecentos reais - Lazer & prazeres: novecentos reais.",
+      "data": {
+        "left": {
+          "label": "Despesas fixas",
+          "points": [
+            "R$1.200"
+          ]
+        },
+        "right": {
+          "label": "Lazer & prazeres",
+          "points": [
+            "R$900"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Então, a primeira parte do salário de Ana vai pra despesas fixas. São coisas que ela tem que pagar todo mês: aluguel, luz, água. essas coisas básicas. Mas olha só o valor total: um real. Ei, tá parecendo muito, né? Vamos ver como Ana consegue gerir isso com tão pouquinho!",
+      "data": {
+        "label": "Despesas fixas",
+        "from": 1200,
+        "to": 1200,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "São as coisas essenciais que ela tem que pagar todo mês",
+        "badge": "despesas"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora veja como Ana consegue gerir o dinheiro pra despesas mensais. Ela divide em três partes: aluguel, gastos pessoais e impostos. Olha só a gráfica! Aluguel tem quinhentos reais, pessoal é trezentos e cinquenta reais e impostos trezentos e cinquenta reais. Isso dá um total de um real. duzentos por mês. Fácil né? Mas olha o truque: ela faz isso usando um app pra gerenciar tudo!",
+      "data": {
+        "title": "Gastos mensais divididos em 3 partes",
+        "xLabels": [
+          "Aluguel",
+          "Pessoal",
+          "Impostos"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Aluguel",
+            "values": [
+              500,
+              500,
+              500
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Pessoal",
+            "values": [
+              350,
+              350,
+              350
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Impostos",
+            "values": [
+              350,
+              350,
+              350
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "Ana usa um app para gerenciar tudo e nunca gastar mais do que precisa"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora, a segunda parte do salário de Ana é pra poupança e investimentos. Olha só as barras! A primeira barra, azul, representa o dinheiro guardado no banco: seiscentos reais. A segunda, laranja, são os investimentos em renda fixa: trezentos reais. Isso dá um total de novecentos reais por mês! E é assim que ela consegue garantir a independência financeira sem precisar ganhar muito!",
+      "data": {
+        "title": "Poupança & investimentos",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Banco",
+            "value": 600,
+            "color": "green"
+          },
+          {
+            "label": "Renda fixa",
+            "value": 300,
+            "color": "gold"
+          }
+        ],
+        "caption": "A chave é guardar e investir o suficiente"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "E a terceira parte do salário de Ana? É pra fazer a vida valer à pena! Olha só: lanche, cinema, viagem. tudo que ela gosta. Mas olha o truque: ela gasta novecentos reais por mês em prazeres sem se endividar! cejete cinéfilo aqui! Sabe qual é o segredo? Ela faz as contas antes e só compra o essencial. E assim consegue viver de renda mesmo ganhando pouco!",
+      "data": {
+        "title": "Gastos mensais para prazeres",
+        "items": [
+          "Lanche: R$150",
+          "Cinema: R$200",
+          "Viagem (vez ao ano): R$550"
+        ]
+      }
+    },
+    {
+      "id": "parte2-introducao",
+      "template": "list",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. E ela consegue viver só com renda! Olha o truque: ela divide o salário em três partes. A primeira é para despesas fixas, a segunda pra poupança e investimentos, e a terceira. veja só! É pra fazer a vida valer à pena!",
+      "data": {
+        "title": "Dividindo o salário de Ana",
+        "items": [
+          "3.000 reais",
+          "Despesas fixas + Poupança + Prazeres"
+        ]
+      }
+    },
+    {
+      "id": "parte2-despesas-fixas",
+      "template": "bars",
+      "narration": "Vamos começar com as despesas fixas. São coisas que ela tem que pagar todo mês, como aluguel e contas de luz. Olha só: Ana paga um. quinhentos reais por mês em despesas fixas. Isso já é metade do salário! Mas lembra, essas são as coisas essenciais que ela não pode cortar.",
+      "data": {
+        "title": "Despesas fixas",
+        "valuePrefix": "R$",
+        "valueSuffix": "/mês",
+        "items": [
+          {
+            "label": "Aluguel",
+            "value": 1000,
+            "color": "red"
+          },
+          {
+            "label": "Contas de luz",
+            "value": 500,
+            "color": "white"
+          }
+        ],
+        "caption": "Essenciais que Ana não pode cortar"
+      }
+    },
+    {
+      "id": "parte2-poupanca-investimentos",
+      "template": "counter",
+      "narration": "Agora veja como Ana consegue gerir o dinheiro pra despesas mensais. Ela divide em três partes: um. quinhentos reais para aluguel e contas, novecentos reais pra poupança e investimentos. e aí vem a parte que ninguém te conta: seiscentos reais pra fazer a vida valer à pena! Olha só as barras.",
+      "data": {
+        "label": "Despesas mensais",
+        "from": 1500,
+        "to": 2400,
+        "prefix": "R$",
+        "suffix": "/mês",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Ela divide bem, mas nem tudo pode esperar",
+        "badge": "+900"
+      }
+    },
+    {
+      "id": "parte2-prazeres",
+      "template": "bars",
+      "narration": "A terceira parte do salário de Ana? É pra fazer a vida valer à pena! Olha só: lanche, cinema, viagem. tudo que ela gosta. Mas olha o truque: ela faz as contas antes e só compra o essencial. E assim consegue viver de renda mesmo ganhando pouco! Só eu acho isso absurdo?",
+      "data": {
+        "title": "Prazeres",
+        "valuePrefix": "R$",
+        "valueSuffix": "/mês",
+        "items": [
+          {
+            "label": "Lanche",
+            "value": 200,
+            "color": "gold"
+          },
+          {
+            "label": "Cinema",
+            "value": 150,
+            "color": "white"
+          },
+          {
+            "label": "Viagem",
+            "value": 250,
+            "color": "red"
+          }
+        ],
+        "caption": "Prazeres essenciais"
+      }
+    },
+    {
+      "id": "parte2-resposta-curiosidade",
+      "template": "split",
+      "narration": "E o terceiro erro é o mais caro de todos. Ana tem um segredo: ela faz as contas antes e só compra o essencial. Sabe qual é a curiosidade? Ela consegue viver de renda mesmo ganhando pouco! E você sabia que isso pode te custar caro se não fizer bem? Agora repara numa coisa: vinte por cento do salário em despesas fixas, trinta por cento pra poupança e investimentos. mas lembra, só depois das despesas fixas! E aí vem a parte que ninguém te conta: você pode viver de renda mesmo ganhando pouco! Olha o gráfico.",
+      "data": {
+        "left": {
+          "label": "30%",
+          "points": [
+            "poupa e investe",
+            "terceira parte do salário"
+          ]
+        },
+        "right": {
+          "label": "70%",
+          "points": [
+            "despesas fixas",
+            "primeira parte do salário"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conta-ana",
+      "template": "list",
+      "narration": "Ana ganha três mil reais por mês. E ela consegue viver só com renda! Olha o gráfico, cada parte do seu salário vai para onde? Despesas fixas, poupança e investimentos ou despesas mensais. Mas veja como Ana faz as contas certas pra sair de dívidas e viver de renda.",
+      "data": {
+        "title": "Ana ganha 3K",
+        "items": [
+          "3 mil",
+          "Saiba o SEGREDO!"
+        ]
+      }
+    },
+    {
+      "id": "despesas-fixas",
+      "template": "bars",
+      "narration": "Vamos começar com as despesas fixas. São coisas que ela tem que pagar todo mês, como aluguel e contas básicas. Olha só: vinte por cento do salário em despesas fixas. Isso dá seiscentos reais para Ana. Nada mal pra começar, né? Agora veja as barras verdes na tela que representam os gastos.",
+      "data": {
+        "title": "Despesas Fixas",
+        "valuePrefix": "R$",
+        "valueSuffix": "mês",
+        "items": [
+          {
+            "label": "Aluguel",
+            "value": 400
+          },
+          {
+            "label": "Contas básicas",
+            "value": 200
+          }
+        ],
+        "caption": "São coisas que você tem que pagar todo mês."
+      }
+    },
+    {
+      "id": "despesas-mensais",
+      "template": "bars",
+      "narration": "Agora veja como Ana consegue gerir o dinheiro pra despesas mensais. Ela divide em três partes: lanche, cinema e comprinhas. Olha só as barras vermelhas na tela que representam os gastos. Isso dá trezentos reais para Ana. Mas lembra, só depois das despesas fixas! Agora veja as barras vermelhas na tela.",
+      "data": {
+        "title": "Despesas Mensais",
+        "valuePrefix": "R$",
+        "valueSuffix": "mês",
+        "items": [
+          {
+            "label": "Lanche",
+            "value": 100
+          },
+          {
+            "label": "Cinema",
+            "value": 100
+          },
+          {
+            "label": "Comprinhas",
+            "value": 100
+          }
+        ],
+        "caption": "São coisas que você pode cortar."
+      }
+    },
+    {
+      "id": "poupanca-investimentos",
+      "template": "bars",
+      "narration": "E a terceira parte do salário de Ana? É pra fazer a vida valer à pena! Olha só: lanche, cinema e comprinhas. Isso dá um real. zero para poupança e investimentos. Ana faz as contas certas e vê onde o dinheiro pode render mais. Olha o gráfico de linhas que mostra a renda crescente.",
+      "data": {
+        "title": "Poupança & Investimentos",
+        "valuePrefix": "R$",
+        "valueSuffix": "/mês",
+        "items": [
+          {
+            "label": "Poupança e investimentos",
+            "value": 1000
+          },
+          {
+            "label": "Lanche, cinema e comprin",
+            "value": 300
+          }
+        ],
+        "caption": "Sua renda cresce com o tempo."
+      }
+    },
+    {
+      "id": "terceiro-erro",
+      "template": "counter",
+      "narration": "E o terceiro erro é o mais caro de todos. Ana tem um segredo: ela faz as contas antes e só compra o essencial. Sabe qual é a curiosidade? Ela consegue viver de renda mesmo ganhando pouco! E você sabia que isso pode te custar caro se não fizer bem? Agora repara numa coisa: vinte por cento do salário em despesas fixas, trinta por cento pra poupança e investimentos. mas lembra, só depois das despesas fixas! E aí vem a parte que ninguém te conta: você pode viver de renda mesmo ganhando pouco!",
+      "data": {
+        "label": "Despesas",
+        "from": 0,
+        "to": 1800,
+        "prefix": "R$",
+        "suffix": "/mês",
+        "decimals": 2,
+        "trend": "down",
+        "caption": "Sua renda cresce com o tempo.",
+        "badge": "SEGREDO!"
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "list",
+      "narration": "Resumindo: divida seu salário em três partes. Primeiro, despesas fixas. Segundo, despesas mensais. Terceiro, poupança e investimentos. Mas lembra, só depois das despesas fixas! E aí vem a parte que ninguém te conta: você pode viver de renda mesmo ganhando pouco!",
+      "data": {
+        "title": "Resumo",
+        "items": [
+          "Divida seu salário em três partes.",
+          "Despesas fixas primeiro, depois mensais e por fim,",
+          "poupança e investimentos."
+        ]
+      }
+    },
+    {
+      "id": "cena-1-erros-comuns",
+      "template": "split",
+      "narration": "E aí vem a grande armadilha: muita gente tenta viver de renda pulando etapas e acaba caindo em promessas milagrosas. O primeiro erro clássico é querer rentabilidade absurda da noite pro dia, colocando o pouco que tem em furada. O segundo é não ter clareza das contas da casa. Se você divide o teto com alguém, como as matérias recentes alertam, não adianta fingir que o dinheiro do outro resolve seu futuro. Cada um precisa construir a própria base, com transparência e responsabilidade.",
+      "data": {
+        "left": {
+          "label": "Atalhos perigosos",
+          "icon": "warning",
+          "points": [
+            "Giro de promessas fáceis",
+            "Ignorar contas do parceiro",
+            "Gastar antes de aportar"
+          ]
+        },
+        "right": {
+          "label": "Caminho seguro",
+          "icon": "safe",
+          "points": [
+            "Constância mensal",
+            "Diálogo financeiro real",
+            "Pagar a si primeiro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-grafico-erros",
+      "template": "bars",
+      "narration": "Olha só o tamanho do estrago quando você comete esses tropeços no dia a dia. Muita gente deixa centenas de reais irem embora todo mês com compras por impulso no cartão, parcelamentos sem controle e juros desnecessários. Quando você coloca esses números na ponta do lápis, percebe que não faltava dinheiro pro investimento. Faltava era estancar o sangramento que levava embora quase a metade de toda a sua capacidade de poupança.",
+      "data": {
+        "title": "Para onde foge o dinheiro do mês",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Juros e taxas evitáveis",
+            "value": 250,
+            "color": "red"
+          },
+          {
+            "label": "Impulso no aplicativo",
+            "value": 300,
+            "color": "gold"
+          },
+          {
+            "label": "Aporte que deixou de ir",
+            "value": 550,
+            "color": "green"
+          }
+        ],
+        "caption": "Pequenos vazamentos que atrasam a sua liberdade financeira."
+      }
+    },
+    {
+      "id": "cena-3-plano-pratico",
+      "template": "list",
+      "narration": "Pra virar esse jogo de verdade, você só precisa de um plano simples em quatro etapas. Passo um: quite as dívidas caras pra parar de sangrar juros. Passo dois: monte sua reserva pra imprevistos, que precisa cobrir alguns meses do seu custo de vida. Passo três: separe seu aporte assim que o salário cair na conta, e nunca no fim do mês. E passo quatro: aumente sua renda aos poucos, seja com uma hora extra, uma renda secundária ou melhorando no trabalho.",
+      "data": {
+        "title": "Plano prático em 4 passos",
+        "items": [
+          "1. Elimine dívidas com juros altos",
+          "2. Monte sua reserva de segurança",
+          "3. Pague seus investimentos primeiro",
+          "4. Busque fontes de renda extra"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-curva-juros",
+      "template": "lineChart",
+      "narration": "Quando você mantém essa disciplina, a mágica do tempo começa a trabalhar a seu favor. No começo parece devagar, quase imperceptível. Mas repara na curva: com aportes constantes de duzentos reais por mês, por exemplo, o valor acumulado vai ganhando tração. Em dez anos você já tem uma base sólida, e dali pra frente, os rendimentos gerados começam a render mais do que o próprio dinheiro que você tira do bolso todo mês.",
+      "data": {
+        "title": "Evolução do patrimônio no tempo",
+        "xLabels": [
+          "Ano 0",
+          "Ano 3",
+          "Ano 6",
+          "Ano 9",
+          "Ano 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Total Acumulado",
+            "color": "green",
+            "values": [
+              0,
+              8500,
+              20000,
+              36000,
+              58000
+            ]
+          }
+        ],
+        "caption": "Valores ilustrativos com aportes mensais constantes."
+      }
+    },
+    {
+      "id": "cena-5-resumo-geral",
+      "template": "split",
+      "narration": "Vamos recapitular o que vimos hoje pra fixar na mente. A Ana nos mostrou que independência não depende de salário gigante, e sim de controle. Você organiza o orçamento, separa o dinheiro das contas essenciais, define o valor do seu lazer pra não viver infeliz e carimba o compromisso com o seu eu do futuro. Viver de renda é uma maratona de paciência, onde a regularidade ganha da euforia todas as vezes.",
+      "data": {
+        "left": {
+          "label": "A mentalidade antiga",
+          "icon": "coin",
+          "points": [
+            "Esperar sobrar pra guardar",
+            "Depender de uma só fonte",
+            "Ignorar pequenos gastos"
+          ]
+        },
+        "right": {
+          "label": "A mente de milhão",
+          "icon": "growth",
+          "points": [
+            "Poupar logo no primeiro dia",
+            "Orçamento blindado",
+            "Visão de longo prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-fechamento",
+      "template": "outro",
+      "narration": "A pergunta que fica pra você agora é simples: qual é a primeira conta ou gasto supérfluo que você vai cortar essa semana pra começar a sua renda do futuro? Escreve aqui embaixo nos comentários, porque eu quero saber como tá a divisão das coisas na sua casa. E se essa conversa abriu a sua mente e te ajudou a enxergar seu bolso com mais clareza, se inscreve aí no canal, porque toda semana tem conteúdo direto ao ponto pra você dominar o seu dinheiro.",
+      "data": {
+        "title": "O primeiro passo depende só de você",
+        "points": [
+          "Organize suas despesas fixas",
+          "Comece com o que tem hoje",
+          "Comente sua meta desta semana"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

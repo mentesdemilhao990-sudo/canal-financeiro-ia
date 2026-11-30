@@ -460,6 +460,24 @@
         "O que REALMENTE faz seu SCORE subir rápido"
       ],
       "modelo": "gemini:gemini-3.8-flash + gemini:gemini-flash-latest"
+    },
+    {
+      "data": "2026-11-30",
+      "tema": "independencia-financeira",
+      "nome": "Independência financeira",
+      "pontos": 3,
+      "manchetes": [
+        "Casal precisa dividir tudo meio a meio? Saiba como dividir as contas sem comprometer a independência financeira - G1"
+      ],
+      "episodios": [
+        "2026-11-30-independencia-financeira-longo",
+        "2026-11-30-independencia-financeira-short"
+      ],
+      "titulos": [
+        "Como SAIR DE DÍVIDAS ganhando pouco e VIVER de RENDA",
+        "Como VIVER de RENDA sem ganhar muito"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }
