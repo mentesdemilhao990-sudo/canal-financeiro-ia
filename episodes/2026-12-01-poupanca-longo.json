@@ -1,0 +1,484 @@
+{
+  "id": "2026-12-01-poupanca-longo",
+  "formato": "longo",
+  "title": "Poupança vale a PENA? Por que o dinheiro rende menos e o que FAZ diferença",
+  "description": "Entenda por que a poupança pode não ser a melhor opção para seus investimentos. Descubra quanto R$ 88 milhões rendem na poupança e compare com outras opções de renda fixa.",
+  "tags": [
+    "poupança",
+    "renda fixa",
+    "investimento",
+    "rendimento",
+    "futuro financeiro"
+  ],
+  "targetDurationSeconds": 608,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. E ela pensa: 'Poupar? Vale a pena? ' Sabe por quê? Vamos descobrir juntos. O dinheiro rende menos do que você imagina e o futuro pode estar longe de ser brilhante. No final, você vai saber se vale a pena poupar.",
+      "data": {
+        "kicker": "3 mil reais",
+        "title": "Poupança vale a PENA?",
+        "subtitle": "Descubra por que o dinheiro rende menos e o futuro pode não ser brilhante"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Vamos comparar duas opções: a poupança e um CDB. O CDB, de acordo com as manchetes recentes, rende mais que a poupança. Olha só o que oitenta e oito milhões de reais rendem em cada uma delas. Na poupança. e no CDB? Aí vem a parte que ninguém te conta: o terceiro erro é o mais caro de todos.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "points": [
+            "R$ 88 milhões rendem R$ 1.300 por mês",
+            "Taxa fixa, pouca flexibilidade"
+          ]
+        },
+        "right": {
+          "label": "CDB",
+          "points": [
+            "R$ 88 milhões rendem R$ 2.500 por mês",
+            "Menor risco, maior rendimento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Agora veja a diferença. Em um ano, só na poupança. e no CDB? O terceiro erro é o mais caro de todos. Olha só quanto dinheiro ela poderia ter se investisse melhor: doze reais. setecentos em vez de cinco reais. Só eu acho isso absurdo? Não, né? Então vamos ver o que fazer para mudar esse cenário.",
+      "data": {
+        "label": "Rendimentos comparados",
+        "from": 5400,
+        "to": 12700,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "A diferença entre poupar e investir melhor",
+        "badge": "5.400"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "E agora, veja o que acontece se a Ana decidir guardar esse dinheiro na poupança ao longo de dez anos. O gráfico mostra o montante crescente. e depois diminuindo com a inflação. A curva verde do CDB? Mostra um crescimento mais consistente. Olha só: em dez anos, a poupança rende duzentos e trinta e cinco mil reais. enquanto o CDB rende quatrocentos e sessenta e sete mil reais.",
+      "data": {
+        "title": "Rendimentos ao longo de 10 anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 5",
+          "Ano 10"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Poupança",
+            "values": [
+              23.5,
+              69.8,
+              234.6
+            ],
+            "color": "red"
+          },
+          {
+            "label": "CDB",
+            "values": [
+              46.7,
+              135.4,
+              467
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "Qual rendimento é melhor ao longo do tempo?"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Mas aí vem a parte que ninguém te conta: o terceiro erro é o mais caro de todos. Olha só essas barras. A poupança tem uma baixa rentabilidade e alta volatilidade. O CDB, por outro lado, oferece rendimento mais consistente. E o Tesouro Selic? Renda ainda melhor. Só que. como fazer escolhas melhores?",
+      "data": {
+        "title": "Comparando opções",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Poupança",
+            "value": 235000,
+            "color": "red"
+          },
+          {
+            "label": "CDB",
+            "value": 467000,
+            "color": "green"
+          },
+          {
+            "label": "Tesouro Selic",
+            "value": 600000,
+            "color": "gold"
+          }
+        ],
+        "caption": "Investindo melhor, o dinheiro rende mais"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Então, o que Ana pode fazer? Aqui estão três passos práticos: um. Avalie todas as opções de renda fixa; dois. Compare taxas e prazos; três. Escolha a melhor para o seu perfil. Faça isso e veja suas economias crescerem mais. Só que. como saber qual é a melhor opção?",
+      "data": {
+        "title": "Passo a passo: escolhendo a melhor opção",
+        "items": [
+          "Avalie todas as opções de renda fixa",
+          "Compare taxas e prazos",
+          "Escolha a melhor para o seu perfil"
+        ]
+      }
+    },
+    {
+      "id": "intro",
+      "template": "list",
+      "narration": "Sabe aquela conta que choca? Que te faz pensar se vale a pena poupar mesmo? Olha só: Ana, ganhando três mil reais por mês, pensa na poupança. Vamos ver o que acontece com seu dinheiro ao longo do tempo. E essa é a parte que ninguém te conta: há um terceiro erro muito caro.",
+      "data": {
+        "title": "Poupança vale a PENA?",
+        "items": [
+          "Sabe aquela conta que choca?",
+          "Por que o dinheiro rende menos e qual opção realme"
+        ]
+      }
+    },
+    {
+      "id": "comparison",
+      "template": "split",
+      "narration": "Imagina que Ana quer guardar dez reais. zero na poupança ou em um CDB. Vamos comparar os rendimentos em um ano. Poupança: quatro vírgula cinco por cento ao ano CDB: seis vírgula dois por cento ao ano E aí vem a parte que ninguém te conta: o terceiro erro é o mais caro de todos. Olha só e pense comigo: se Ana escolheu a poupança.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "points": [
+            "4,5% ao ano"
+          ]
+        },
+        "right": {
+          "label": "CDB",
+          "points": [
+            "6,2% ao ano"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter-9",
+      "template": "counter",
+      "narration": "Mas veja o que acontece se Ana decidir guardar esse dinheiro na poupança ao longo de dez anos. Só na poupança, ela teria catorze reais. E no CDB? vinte reais. A diferença é gritante. Olha só e pense comigo: se Ana escolheu a poupança.",
+      "data": {
+        "label": "Diferença entre poupança e CDB em 10 anos",
+        "from": 14653,
+        "to": 20879,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Poupança rende menos, mas é mais seguro",
+        "badge": "CDB rende "
+      }
+    },
+    {
+      "id": "linechart-10",
+      "template": "lineChart",
+      "narration": "Agora veja o que acontece se Ana decidir guardar esse dinheiro na poupança ao longo de dez anos. Vamos comparar os rendimentos em um gráfico. Poupança: quatro vírgula cinco por cento ao ano CDB: seis vírgula dois por cento ao ano.",
+      "data": {
+        "title": "Comparação entre poupança e CDB em 10 anos",
+        "xLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Poupança",
+            "values": [
+              11000,
+              12345,
+              13690,
+              15035,
+              16380,
+              17725,
+              19070,
+              20415,
+              21760,
+              23105
+            ],
+            "color": "red"
+          },
+          {
+            "label": "CDB",
+            "values": [
+              11000,
+              11818,
+              12645,
+              13479,
+              14321,
+              15169,
+              16024,
+              16886,
+              17756,
+              18633
+            ],
+            "color": "gold"
+          }
+        ],
+        "caption": "Poupança rende menos, mas é mais seguro\nBadge: CDB rende mais"
+      }
+    },
+    {
+      "id": "list-11",
+      "template": "list",
+      "narration": "Então, o que Ana pode fazer? Aqui estão três passos práticos: um. Avalie todas as opções de renda fixa dois. Compare taxas e prazos três. Escolha a melhor para seu perfil. Faça isso e veja suas economias crescerem mais. Só que. como saber qual é a melhor opção? Parece pouco, né? E o terceiro erro é o mais caro de todos.",
+      "data": {
+        "title": "Passos para escolher a melhor opção",
+        "items": [
+          "Avalie todas as opções de renda fixa",
+          "Compare taxas e prazos",
+          "Escolha a melhor para seu perfil"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-aniversario-poupanca",
+      "template": "split",
+      "narration": "E sabe qual é esse terceiro erro tão falado? É esquecer a data de aniversário da caderneta. Muita gente não sabe, mas a poupança só rende uma vez por mês, exatamente no dia em que você fez o depósito. Pensa no Carlos: ele guardou cinco mil reais no dia cinco. Teve um imprevisto no dia três do mês seguinte e precisou resgatar quase tudo. Sabe quanto rendeu o dinheiro dele naqueles vinte e oito dias? Absolutamente zero centavos. Se esse mesmo valor estivesse num investimento simples de liquidez diária, cada dia útil teria colocado alguns centavos no bolso dele.",
+      "data": {
+        "left": {
+          "label": "Poupança Comum",
+          "icon": "warning",
+          "points": [
+            "Rende só no aniversário",
+            "Resgate no dia 28 perde tudo",
+            "Zero rendimento no período"
+          ]
+        },
+        "right": {
+          "label": "Liquidez Diária",
+          "icon": "growth",
+          "points": [
+            "Rendimento a cada dia útil",
+            "Sem travas de 30 dias",
+            "Dinheiro rende até o resgate"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-conta-perda-diaria",
+      "template": "counter",
+      "narration": "Olha que loucura. Nos vinte e oito dias que o dinheiro do Carlos ficou parado, um investimento simples com rendimento diário já teria somado cerca de trinta e oito reais líquidos, considerando uma taxa hipotética comum de mercado. Pode não parecer uma fortuna, mas pensa nisso se repetindo três ou quatro vezes no ano. Você deixa mais de cem reais na mesa à toa. E o pior: quando a pessoa precisa do dinheiro pra pagar uma conta urgente, ela não pode escolher esperar o dia do aniversário chegar. Na prática, a poupança pune quem tem imprevisto no meio do mês.",
+      "data": {
+        "label": "Rendimento em 28 dias (R$ 5.000)",
+        "from": 0,
+        "to": 38,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Valor perdido na poupança ao sacar antes do aniversário",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-3-inflacao-poder-compra",
+      "template": "bars",
+      "narration": "Agora, existe outro detalhe que quase ninguém repara quando vê notícias de prêmios de loteria rendendo fortunas na poupança: o poder de compra real. Uma coisa é o saldo da conta subir no extrato, outra bem diferente é o que você consegue comprar no carrinho do mercado. Vamos pegar o caso da Mariana, que guardou dez mil reais por cinco anos na poupança. No papel, o saldo dela foi pra cerca de doze mil e quinhentos reais. Mas a inflação dos alimentos e das contas básicas subiu mais de vinte por cento no mesmo período. Ou seja: ela tem mais notas na mão, só que compra menos coisas.",
+      "data": {
+        "title": "Impacto em 5 Anos: R$ 10.000 Aplicados",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Valor Inicial",
+            "value": 10000,
+            "color": "white"
+          },
+          {
+            "label": "Saldo na Poupança",
+            "value": 12500,
+            "color": "gold"
+          },
+          {
+            "label": "Custo de Vida Real",
+            "value": 12800,
+            "color": "red"
+          }
+        ],
+        "caption": "Simulação ilustrativa: poder de compra encolhe"
+      }
+    },
+    {
+      "id": "cena-4-grafico-comparativo-cinco-anos",
+      "template": "lineChart",
+      "narration": "Dá uma olhada nesse gráfico comparando o crescimento do dinheiro ao longo de cinco anos. Quando o rendimento fica muito colado ou até abaixo do custo de vida real, o seu dinheiro está trabalhando no ritmo de uma tartaruga cansada. Em cinco anos com dez mil reais, uma aplicação conservadora que acompanha a taxa básica da economia teria chegado perto de quinze mil reais brutos, enquanto a poupança ficou travada lá atrás. A diferença passa de dois mil reais sem você precisar correr riscos malucos da bolsa de valores ou de promessas mágicas da internet.",
+      "data": {
+        "title": "Evolução do Saldo em 5 Anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Poupança Estimada",
+            "color": "gold",
+            "values": [
+              10500,
+              11000,
+              11500,
+              12000,
+              12500
+            ]
+          },
+          {
+            "label": "Renda Fixa Básica",
+            "color": "green",
+            "values": [
+              10900,
+              11800,
+              12800,
+              13900,
+              15100
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de longo prazo com aportes únicos"
+      }
+    },
+    {
+      "id": "cena-5-seguranca-real",
+      "template": "list",
+      "narration": "E aí a gente chega num ponto central da conversa: por que tanta gente ainda prefere a poupança, mesmo sabendo de tudo isso? É pelo hábito e pela falsa sensação de controle total. A gente aprendeu com os nossos pais que poupança é sinônimo de segurança absoluta. Só que segurança de verdade não é só o dinheiro não sumir do banco; segurança é o seu dinheiro não perder a força de compra com o passar dos anos. Mas calma, porque você não precisa ser um gênio das finanças pra virar esse jogo de forma simples e sem dor de cabeça.",
+      "data": {
+        "title": "O Verdadeiro Significado de Segurança",
+        "items": [
+          "Dinheiro seguro não pode perder valor real",
+          "Liquidez para usar quando o imprevisto bater",
+          "Rendimento todo dia útil sem pegadinhas"
+        ]
+      }
+    },
+    {
+      "id": "comparison-poupanca-cdb",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta: o terceiro erro é o mais caro de todos. Olha só e pense comigo: Ana, que ganha três mil reais por mês, decide guardar dez reais na poupança ou em um CDB. Vamos comparar os rendimentos ao longo de cinco anos. Pronto, vamos lá.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "points": [
+            "os primeiros 6 meses rendem R$0,15 por m",
+            "o dinheiro fica parado nos fins de mês e",
+            "o rendimento é incerto até a data do anu",
+            "o terceiro erro é o mais caro: esquecer"
+          ]
+        },
+        "right": {
+          "label": "CDB",
+          "points": [
+            "rende 4,5% ao ano",
+            "o dinheiro renderia R$60 em um ano",
+            "é seguro e tem garantia do governo",
+            "mais rentável que a poupança"
+          ]
+        }
+      }
+    },
+    {
+      "id": "graph-comparing-investment-options",
+      "template": "lineChart",
+      "narration": "Dá uma olhada nesse gráfico comparando o crescimento do dinheiro ao longo de cinco anos. Vamos ver como cada opção se comporta com o tempo. O CDB rende mais, mas a poupança mantém um rendimento constante. Olha só: em cinco anos, o CDB rendeu trezentos reais, enquanto a poupança renderia apenas cento e cinquenta reais.",
+      "data": {
+        "title": "Crescimento do dinheiro ao longo de 5 anos",
+        "xLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "valuePrefix": "R$",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "CDB",
+            "values": [
+              60,
+              120,
+              180,
+              240,
+              300
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Poupança",
+            "values": [
+              15,
+              30,
+              45,
+              60,
+              75
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "O CDB rende mais ao longo do tempo"
+      }
+    },
+    {
+      "id": "why-poupanca-still-popular",
+      "template": "list",
+      "narration": "E aí a gente chega num ponto central da conversa: por que tanta gente ainda prefere a poupança, mesmo sabendo de tudo isso? É pelo hábito e pela falsa sensação de controle total. A gente aprendeu com os nossos pais que poupança é sinônimo de segurança absoluta. Só que segurança de verdade não é só o dinheiro não sumir do banco; segurança é o seu dinheiro não perder a força de compra com o passar dos anos.",
+      "data": {
+        "title": "Poupança ainda é preferida?",
+        "items": [
+          "Por que",
+          "Entenda os erros e saiba onde investir melhor"
+        ]
+      }
+    },
+    {
+      "id": "three-steps-to-improve-investments",
+      "template": "list",
+      "narration": "E aqui estão três passos práticos: um, avalie todas as opções disponíveis. Dois, compare os rendimentos e riscos. E três, diversifique seus investimentos para minimizar o impacto de quedas temporárias. Com esses passos simples, você pode fazer escolhas mais informadas.",
+      "data": {
+        "title": "3 Passos práticos",
+        "items": [
+          "Avalie todas as opções disponíveis",
+          "Compare rendimentos e riscos",
+          "Diversifique seus investimentos"
+        ]
+      }
+    },
+    {
+      "id": "cta",
+      "template": "outro",
+      "narration": "Comenta aí: você faria isso? Se isso te ajudou, se inscreve aí que toda semana tem mais. E se quiser saber mais sobre investimentos e educação financeira, nos encontre no canal 'Mente de Milhão'. Até a próxima!",
+      "data": {
+        "title": "Nós somos o Mente de Milhão!",
+        "points": [
+          "Descubra as melhores opções de investimento",
+          "Aprenda a poupar e economizar melhor",
+          "Entenda os erros que você está cometendo"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

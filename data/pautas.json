@@ -478,6 +478,26 @@
         "Como VIVER de RENDA sem ganhar muito"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-01",
+      "tema": "poupanca",
+      "nome": "Poupança vale a pena?",
+      "pontos": 10.1,
+      "manchetes": [
+        "Mega-Sena pode pagar R$ 88 milhões nesta terça-feira; g1 transmite ao vivo",
+        "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+        "Mega-Sena: quanto R$ 88 milhões rendem todo mês na poupança e no Tesouro",
+        "Pé-de-Meia Universitário terá bolsa mensal de R$ 700 e poupança de R$ 250; veja quem poderá receber - ClicRDC",
+        "Crédito imobiliário com recursos da poupança cresce 11,1% em outubro e soma R$ 15,1 bi, diz Abecip - portas.com.br"
+      ],
+      "episodios": [
+        "2026-12-01-poupanca-longo"
+      ],
+      "titulos": [
+        "Poupança vale a PENA? Por que o dinheiro rende menos e o que FAZ diferença"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }
