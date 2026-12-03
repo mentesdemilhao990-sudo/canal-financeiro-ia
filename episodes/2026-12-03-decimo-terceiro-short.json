@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-03-decimo-terceiro-short",
+  "formato": "short",
+  "title": "Como gastar seu 13º SALÁRIO sabendo O QUE NÃO FAZER",
+  "description": "Saiba como dividir seu 13º para pagar dívidas, criar uma reserva e alcançar suas metas. Ganho extra? Faça o correto com ele! 📊 💰",
+  "tags": [
+    "13º salário",
+    "finanças pessoais",
+    "dívidas",
+    "reserva de emergência"
+  ],
+  "targetDurationSeconds": 103,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagine ter cinco reais. zero no bolso. Você faz o que? Olha só, a maioria paga dívidas e esquece de guardar um centavo. Mas isso não precisa ser assim.",
+      "data": {
+        "kicker": "R$ 5.000",
+        "title": "Como gastar seu 13º sabendo O QUE NÃO FAZER",
+        "subtitle": "Saiba como dividir o dinheiro do jeito certo"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Pensando em dívidas, essas pessoas pagam mais que cinquenta por cento delas. No lado direito, veja os que economizam e investem.",
+      "data": {
+        "left": {
+          "label": "Dívidas",
+          "points": [
+            "Paga 60%",
+            "Deixa de guardar"
+          ]
+        },
+        "right": {
+          "label": "Economia",
+          "points": [
+            "Salva 35%",
+            "Investe 15%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Só que a conta muda quando você tem uma reserva. Então, economiza quarenta por cento, investe vinte por cento e paga dívidas quarenta por cento. E olha só o quanto isso pode te ajudar no futuro.",
+      "data": {
+        "label": "Reserva de emergência",
+        "from": 10,
+        "to": 30,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Menos dívidas e mais segurança",
+        "badge": "mais"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Veja como a reserva de emergência pode te ajudar. No primeiro ano, você paga dívidas e economiza. Depois, com o dinheiro rendendo, tem um saldo extra.",
+      "data": {
+        "title": "Saldo em conta ao longo do tempo",
+        "xLabels": [
+          "1",
+          "2"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Dívidas",
+            "values": [
+              0,
+              500
+            ]
+          },
+          {
+            "label": "Economia",
+            "values": [
+              1000,
+              2000
+            ]
+          }
+        ],
+        "caption": "Saldo cresce com rendimento"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora veja os erros que você NÃO deve cometer. O terceiro é o mais caro de todos: gastar tudo em compras sem planejamento.",
+      "data": {
+        "title": "Erros para não cometer",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Pagar dívidas",
+            "value": 1500
+          },
+          {
+            "label": "Criar reserva de emergê.",
+            "value": 2000,
+            "color": "gold"
+          },
+          {
+            "label": "Gastar tudo em compras",
+            "value": 3500,
+            "color": "red"
+          }
+        ],
+        "caption": "O terceiro é o mais caro"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Então, pense comigo: qual desses erros você não quer cometer? Aqui está a lista. um - Pagar dívidas; dois - Criar reserva de emergência; três - Gastar tudo em compras. Qual escolheria?",
+      "data": {
+        "title": "Erros para não cometer",
+        "items": [
+          "Pagar dívidas",
+          "Criar reserva de emergência",
+          "Gastar tudo em compras"
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "template": "outro",
+      "narration": "E comenta aí: você faria isso?  décimo terceiro salário finançaspessoais.",
+      "data": {
+        "title": "Como gastar seu 13º SALÁRIO sabendo O QUE NÃO FAZER",
+        "points": [
+          "Seu 13º pode te ajudar mais",
+          "Saiba como usar o dinheiro extra"
+        ],
+        "cta": "se inscreve aí"
+      }
+    },
+    {
+      "id": "hook2",
+      "template": "hook",
+      "narration": "E aí vem a parte que ninguém te conta: ter uma reserva de emergência pode transformar seu futuro. décimo terceiro salário finançaspessoais.",
+      "data": {
+        "kicker": "R$ 5.000",
+        "title": "O segredo do 13º salário",
+        "subtitle": "Siga para mais sobre como usar o dinheiro extra"
+      }
+    },
+    {
+      "id": "fechamento",
+      "template": "outro",
+      "data": {
+        "title": "Como gastar seu 13º SALÁRIO sabendo O QUE NÃO FAZER",
+        "points": [],
+        "cta": "Siga para mais"
+      },
+      "narration": "Gostou? Siga o canal para aprender mais sobre dinheiro sem complicação."
+    }
+  ]
+}

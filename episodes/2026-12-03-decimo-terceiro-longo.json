@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-03-decimo-terceiro-longo",
+  "formato": "longo",
+  "title": "13º SALÁRIO: O que fazer para NÃO SUMIR em janeiro",
+  "description": "O décimo terceiro caiu na conta e você já está em dúvida entre pagar dívidas, comprar presentes ou guardar? Descubra como usar esse dinheiro extra com estratégia para não passar sufoco na virada do ano.",
+  "tags": [
+    "decimo terceiro",
+    "educação financeira",
+    "planejamento financeiro",
+    "como quitar dividas",
+    "reserva de emergencia",
+    "financas pessoais",
+    "orcamento de fim de ano"
+  ],
+  "targetDurationSeconds": 574,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Mais de oitenta por cento dos trabalhadores brasileiros usam o décimo terceiro salário sem nenhum plano e chegam na segunda semana de janeiro com a conta zerada e um monte de boleto novo pra pagar. A sensação de ver um dinheiro a mais entrando na conta é maravilhosa, parece até um alívio temporário. Mas você já reparou como ele costuma sumir num piscar de olhos? Se você sente que todo final de ano trabalha feito louco pra simplesmente repassar esse dinheiro adiante, hoje a gente vai mudar essa história de vez.",
+      "data": {
+        "kicker": "DINHEIRO EXTRA NO FIM DE ANO",
+        "title": "Pra onde vai o seu 13º?",
+        "subtitle": "Como evitar que o dinheiro suma antes de janeiro"
+      }
+    },
+    {
+      "id": "cena-2-ilusao-vs-realidade",
+      "template": "split",
+      "narration": "O grande erro começa no jeito como a gente encara o décimo terceiro. A propaganda e a empolgação de dezembro fazem parecer que esse dinheiro é uma bonificação livre pra presentes, ceia farta e viagens. Só que logo do outro lado da ponte está janeiro, com despesas certas como imposto sobre veículo, taxa sobre imóvel, material escolar e as faturas do cartão que acumularam. Quando você gasta tudo no calor da emoção em dezembro, janeiro não te perdoa e começa no vermelho.",
+      "data": {
+        "left": {
+          "label": "A Ilusão de Dezembro",
+          "icon": "growth",
+          "points": [
+            "Compras de Natal",
+            "Ceia e confraternizações",
+            "Sensação de folga no bolso"
+          ]
+        },
+        "right": {
+          "label": "O Choque de Janeiro",
+          "icon": "warning",
+          "points": [
+            "IPVA e IPTU à vista",
+            "Matrícula e materiais",
+            "Faturas acumuladas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-carlos",
+      "template": "counter",
+      "narration": "Pensa comigo no caso do Carlos. Ele ganha três mil reais líquidos por mês trabalhando firme o ano inteiro. Quando chega novembro, ele recebe a primeira parcela do décimo terceiro, mil e quinhentos reais limpos, sem desconto nenhum. Carlos respira aliviado, adianta as compras de Natal e promete pra si mesmo que a segunda parcela vai cobrir o resto das pendências. O problema é que quase ninguém avisa ao Carlos sobre o que realmente acontece quando cai a segunda metade.",
+      "data": {
+        "label": "Primeira parcela recebida por Carlos",
+        "from": 0,
+        "to": 1500,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Valor adiantado sem os descontos obrigatórios",
+        "badge": "1ª Parcela"
+      }
+    },
+    {
+      "id": "cena-4-distribuicao-padrao",
+      "template": "bars",
+      "narration": "Olha só o que aconteceu com os três mil reais totais do Carlos no ano passado. Quase metade do dinheiro virou presentes e compras de fim de ano. Outra fatia pesada sumiu em juros acumulados do cheque especial e da fatura antiga. No fim das contas, sobrou praticamente nada pra guardar ou aliviar os boletos do começo do ano seguinte. O Carlos se sentiu trabalhando o ano todo só pra apagar incêndio de última hora. Só eu acho isso uma enorme injustiça com o seu próprio esforço?",
+      "data": {
+        "title": "O destino comum do décimo terceiro",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Presentes e Natal",
+            "value": 1300,
+            "color": "gold"
+          },
+          {
+            "label": "Juros e pendências",
+            "value": 1200,
+            "color": "red"
+          },
+          {
+            "label": "Lazer e ceia",
+            "value": 400,
+            "color": "gold"
+          },
+          {
+            "label": "Reserva guardada",
+            "value": 100,
+            "color": "green"
+          }
+        ],
+        "caption": "Distribuição típica sem planejamento prévio"
+      }
+    },
+    {
+      "id": "cena-5-as-tres-forcas",
+      "template": "list",
+      "narration": "E é aí que surge a dúvida que divide a cabeça de todo trabalhador: o que fazer primeiro com esse dinheiro extra? Existem três caminhos principais disputando o seu bolso. O primeiro é quitar dívidas caras pra estancar os juros. O segundo é finalmente começar aquela reserva de emergência para não ficar desprotegido. E o terceiro é realizar metas pessoais e celebrar com a família, afinal você ralou o ano inteiro. Mas tentar abraçar tudo sem uma ordem lógica só gera ansiedade e frustração.",
+      "data": {
+        "title": "Os 3 caminhos que disputam o seu décimo terceiro",
+        "items": [
+          "Quitar dívidas com juros altos",
+          "Criar a reserva de segurança",
+          "Bancar metas e celebrações de fim de ano"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-gancho-curiosidade",
+      "template": "split",
+      "narration": "Dá pra equilibrar essas três coisas sem passar aperto? Dá sim, mas com uma regra prática que organiza cada centavo. Só que tem uma armadilha escondida no cálculo da segunda parcela que pega nove em cada dez pessoas de surpresa e destrói o orçamento antes mesmo de começar. Agora a gente vai abrir essa conta passo a passo na tela pra você ver exatamente quanto vai sobrar e como dividir cada real sem cair nessa pegadinha.",
+      "data": {
+        "left": {
+          "label": "Sem Estratégia",
+          "icon": "warning",
+          "points": [
+            "Descontos surpresa na 2ª parcela",
+            "Janeiro com dívidas novas",
+            "Sensação de frustração"
+          ]
+        },
+        "right": {
+          "label": "Com Estratégia",
+          "icon": "safe",
+          "points": [
+            "Contas de início de ano pagas",
+            "Dívidas caras eliminadas",
+            "Reserva iniciada com calma"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regra-divisao-13",
+      "template": "list",
+      "narration": "Pra não se perder, a melhor estratégia é dividir o décimo terceiro em três partes bem claras antes mesmo dele cair na conta. Cinquenta por cento vai direto pra estancar sangria, ou seja, quitar dívidas caras ou amortizar contas atrasadas. Trinta por cento você separa para as despesas pesadas de janeiro, como IPTU, IPVA e material escolar, ou começa a sua reserva de emergência. E os vinte por cento restantes? Esses sim são pra sua ceia de Natal, presentes e comemoração. Assim você aproveita o fim de ano sem destruir os próximos doze meses.",
+      "data": {
+        "title": "A Regra dos Três Potes do 13º",
+        "items": [
+          "50% para dívidas e contas atrasadas",
+          "30% para despesas de janeiro e reserva",
+          "20% para ceia, presentes e comemorações"
+        ]
+      }
+    },
+    {
+      "id": "exemplo-carlos-divisao",
+      "template": "bars",
+      "narration": "Voltando ao caso do Carlos, que tem três mil reais de décimo terceiro no total. Se ele aplicar essa divisão, mil e quinhentos reais vão direto pra renegociar o rotativo do cartão e sair do sufoco. Novecentos reais ficam guardadinhos pra pagar as contas de janeiro à vista com desconto e reforçar a segurança da casa. E seiscentos reais sobram livres pra ceia, lembrancinhas pros filhos e o churrasco de ano novo. Repara que ninguém tá falando pra você virar monge e não comemorar nada. A ideia é comemorar com paz de espírito.",
+      "data": {
+        "title": "Divisão na Prática (R$ 3.000)",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Dívidas Caras",
+            "value": 1500,
+            "color": "red"
+          },
+          {
+            "label": "Janeiro e Reserva",
+            "value": 900,
+            "color": "green"
+          },
+          {
+            "label": "Festas e Lazer",
+            "value": 600,
+            "color": "gold"
+          }
+        ],
+        "caption": "Exemplo ilustrativo com base em três mil reais"
+      }
+    },
+    {
+      "id": "comparativo-semestre",
+      "template": "lineChart",
+      "narration": "Dá uma olhada no que acontece nos primeiros meses do ano quando você faz essa escolha. Quem gasta todo o décimo terceiro em dezembro entra em janeiro já no vermelho, porque o carnê do IPTU e do IPVA chega sem dó. Aí a pessoa apela pro cheque especial, a bola de neve cresce e em abril o salário já não cobre nem os juros. Por outro lado, quem separou aquele pedaço pro começo do ano passa pelas contas sem aperto e ainda vê o saldo crescer mês a mês. É a diferença brutal entre viver apagando incêndio e ter fôlego pra respirar.",
+      "data": {
+        "title": "Saldo Financeiro no Início do Ano",
+        "xLabels": [
+          "Dez",
+          "Jan",
+          "Fev",
+          "Mar",
+          "Abr"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Sem Planejamento",
+            "color": "red",
+            "values": [
+              500,
+              -800,
+              -1200,
+              -1500,
+              -1800
+            ]
+          },
+          {
+            "label": "Com 13º Dividido",
+            "color": "green",
+            "values": [
+              600,
+              200,
+              400,
+              700,
+              1100
+            ]
+          }
+        ],
+        "caption": "Simulação comparativa ilustrativa ao longo dos meses"
+      }
+    },
+    {
+      "id": "estrategia-negociacao",
+      "template": "split",
+      "narration": "E se você tá com dívidas agora, escuta com atenção. Não saia pagando qualquer boleto só porque viu dinheiro na conta. A prioridade absoluta precisa ser as dívidas com juros mais agressivos do mercado, que são o rotativo do cartão de crédito e o cheque especial. Com o dinheiro do décimo terceiro na mão, o seu poder de barganha se multiplica. Você liga pra instituição financeira e diz com firmeza que tem o valor pra quitar à vista, exigindo a retirada de juros e multas abusivas. Quem tem dinheiro vivo na mesa dita as regras do jogo.",
+      "data": {
+        "left": {
+          "label": "Prioridade Máxima",
+          "icon": "warning",
+          "points": [
+            "Rotativo do cartão de crédito",
+            "Cheque especial do banco",
+            "Contas essenciais atrasadas"
+          ]
+        },
+        "right": {
+          "label": "Poder de Barganha",
+          "icon": "growth",
+          "points": [
+            "Proposta de quitação à vista",
+            "Exigência de desconto nos juros",
+            "Acordo que caiba no orçamento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "pegadinha-segunda-parcela",
+      "template": "counter",
+      "narration": "Agora lembra daquela pegadinha na segunda parcela que eu te avisei? Chegou a hora de desvendar esse mistério. A primeira parcela do décimo terceiro cai na conta inteirinha, sem desconto nenhum. Se a primeira metade do Carlos é mil e quinhentos reais, ele recebe exatamente isso. Só que na segunda parcela vem o choque: todos os descontos de Previdência e Imposto de Renda do valor total do décimo terceiro são cobrados de uma vez só nela. Ou seja, em vez de mil e quinhentos, caem cerca de mil e cinquenta reais. Quem não sabe disso gasta por antecipação e quebra.",
+      "data": {
+        "label": "Valor Líquido da 2ª Parcela",
+        "from": 1500,
+        "to": 1050,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Descontos totais de INSS e IR cobrados de uma vez só",
+        "badge": "Atenção"
+      }
+    },
+    {
+      "id": "pegadinha-segunda-parcela-12",
+      "template": "counter",
+      "narration": "Agora lembra daquela pegadinha na segunda parcela que eu te avisei? Chegou a hora de desvendar esse mistério. A primeira parcela do décimo terceiro cai na conta inteirinha, sem desconto nenhum. Se a primeira metade do Carlos é mil e quinhentos reais, ele recebe exatamente isso. Só que na segunda parcela vem o choque: todos os descontos de Previdência e Imposto de Renda do valor total do décimo terceiro são cobrados de uma vez só nela. Ou seja, em vez de mil e quinhentos, caem cerca de mil e cinquenta reais.",
+      "data": {
+        "label": "O valor da segunda parcela do 13º",
+        "from": 1500,
+        "to": 1250,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Cuidado com o desconto na segunda parcela!",
+        "badge": "pegadinha"
+      }
+    },
+    {
+      "id": "erros-comuns",
+      "template": "list",
+      "narration": "E os erros mais comuns na hora de usar o décimo terceiro salário? Aqui vai a lista! Primeiro, gastar tudo sem pensar. Segundo, fazer compras desnecessárias. E terceiro, e o mais caro de todos: pagar dívidas que já estavam no cartão antes do décimo terceiro. Isso sim é um erro caro!",
+      "data": {
+        "title": "Erros comuns na hora do 13º",
+        "items": [
+          "Gastar tudo sem pensar",
+          "Fazer compras desnecessárias",
+          "Pagar dívidas que já estavam no cartão"
+        ]
+      }
+    },
+    {
+      "id": "plano-pratico",
+      "template": "split",
+      "narration": "Mas como se planejar para não cometer esses erros? Aqui tem um plano prático em três passos: primeiro, guarde uma parte do décimo terceiro. Segundo, use outra parte para quitar dívidas. E terceiro, faça suas compras de Natal com o restante. Confere aí comigo e veja como funciona!",
+      "data": {
+        "left": {
+          "label": "Passo 1",
+          "points": [
+            "Guarde uma parte do 13º",
+            "Evite gastar tudo de uma vez"
+          ]
+        },
+        "right": {
+          "label": "Passo 2",
+          "points": [
+            "Use outra parte para quitar dívidas",
+            "Pague o que está pendente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "counter",
+      "narration": "Resumindo: dividir o décimo terceiro em três partes é a chave para não sumir no começo do ano. Guarde, pague dívidas e faça suas compras sem estourar o orçamento. Fácil de entender e difícil de fazer bem, né? Comenta aí: você faria isso?",
+      "data": {
+        "label": "3 passos para não perder o 13º",
+        "from": 0,
+        "to": 3,
+        "prefix": "",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Segredo para sobreviver às compras de Natal!",
+        "badge": "inscreva"
+      }
+    },
+    {
+      "id": "outro",
+      "template": "outro",
+      "narration": "O décimo terceiro salário é uma oportunidade para você melhorar seu planejamento financeiro. Divida o dinheiro em três partes e garanta um começo de ano tranquilo! Se isso te ajudou, se inscreve aí que toda semana tem mais dicas práticas sobre educação financeira. Até lá!",
+      "data": {
+        "title": "13º salário: o segredo para não sumir em janeiro",
+        "points": [
+          "Divida o 13º em três partes",
+          "Evite gastar tudo de uma vez",
+          "Pague dívidas pendentes"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

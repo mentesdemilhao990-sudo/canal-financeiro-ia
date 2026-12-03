@@ -498,6 +498,28 @@
         "Poupança vale a PENA? Por que o dinheiro rende menos e o que FAZ diferença"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-03",
+      "tema": "decimo-terceiro",
+      "nome": "13º salário",
+      "pontos": 12.4,
+      "manchetes": [
+        "Décimo terceiro salário: veja como dividir o dinheiro para pagar dívidas, fazer compras de Natal e começar 2027 com as contas em dia - Blog do Alberto Alves",
+        "Segunda parcela do 13º salário será menor que a primeira? Entenda os descontos - Hora Brasil",
+        "ECONOMIA: 13º SALÁRIO NO BOLSO! Procon-SP orienta consumidores sobre planejamento das compras de fim de ano. - Regional 24 Horas",
+        "O 13º está na conta, e agora: quitar dívidas ou guardar dinheiro? Especialista dá dicas para gastar com… - Sala da Notícia",
+        "DÉCIMO TERCEIRO: Como aproveitar melhor o dinheiro extra do fim do ano? - GZH"
+      ],
+      "episodios": [
+        "2026-12-03-decimo-terceiro-longo",
+        "2026-12-03-decimo-terceiro-short"
+      ],
+      "titulos": [
+        "13º SALÁRIO: O que fazer para NÃO SUMIR em janeiro",
+        "Como gastar seu 13º SALÁRIO sabendo O QUE NÃO FAZER"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }
