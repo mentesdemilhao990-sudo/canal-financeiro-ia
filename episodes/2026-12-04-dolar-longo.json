@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-04-dolar-longo",
+  "formato": "longo",
+  "title": "Por que o DÓLAR ALTO encarece seu cafezinho mesmo se você não viaja?",
+  "description": "Você não compra em dólar e nem viaja pro exterior, mas seu salário parece encolher toda vez que a moeda americana sobe? Entenda como o câmbio invade seu prato de comida e pesa nas contas do mês.",
+  "tags": [
+    "dolar e inflacao",
+    "como o dolar afeta voce",
+    "dolar alto o que muda",
+    "educacao financeira",
+    "inflacao no brasil",
+    "mente de milhao",
+    "custo de vida"
+  ],
+  "targetDurationSeconds": 611,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "gancho-dolar",
+      "template": "hook",
+      "narration": "Você não compra nada importado, nunca viajou pra fora e nem tem conta no exterior. Então, quando o jornal avisa que a moeda americana subiu, parece que essa conversa não é com você, né? Só que aí você vai na padaria da esquina e o pãozinho tá mais caro. Vai no mercado e o óleo de soja disparou. Vai abastecer e a gasolina levou mais um pedaço do seu salário. Pensa comigo: se o seu dinheiro é o real, por que diabos a sua vida inteira fica mais cara quando a moeda americana resolve subir?",
+      "data": {
+        "kicker": "DÓLAR E SEU BOLSO",
+        "title": "O DÓLAR SUBIU. E AÍ?",
+        "subtitle": "Por que o seu carrinho de compras paga essa conta todo santo mês?"
+      }
+    },
+    {
+      "id": "cotacao-recente",
+      "template": "counter",
+      "narration": "Olha só o que tá acontecendo agora. Segundo as notícias desta semana, o dólar deu saltos rápidos e chegou a bater quase cinco reais e setenta centavos, empurrado por incertezas fiscais aqui dentro e dados fortes de emprego lá fora. Parece só um número distante numa tela de computador de gente engravatada na avenida Faria Lima. Só que esse salto de poucos centavos tem uma velocidade assustadora pra sair da manchete do jornal e cair direto na conta do seu almoço de amanhã.",
+      "data": {
+        "label": "Cotação recente em dias de tensão",
+        "from": 5.4,
+        "to": 5.7,
+        "prefix": "R$ ",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Picos recentes registrados no mercado financeiro",
+        "badge": "+5,5%"
+      }
+    },
+    {
+      "id": "mito-viagem",
+      "template": "split",
+      "narration": "Pra entender o tamanho dessa armadilha, imagina o Carlos. O Carlos ganha quatro mil reais por mês, é trabalhador, cuidadoso com as contas e sempre pensou assim: quem tem que esquentar a cabeça com cotação de moeda de fora é quem passa férias passeando em Miami ou comprando celular chique. Se eu compro alface, arroz e feijão na feira livre do meu bairro, o que o presidente do banco central americano tem a ver com a minha marmita? Acontece que o Carlos tá caindo na ilusão mais comum do consumidor brasileiro.",
+      "data": {
+        "left": {
+          "label": "O que o Carlos pensa",
+          "icon": "safe",
+          "points": [
+            "Não viaja pro exterior",
+            "Não compra produto de luxo",
+            "Gasta só em reais",
+            "Acha que está protegido"
+          ]
+        },
+        "right": {
+          "label": "A realidade do caixa",
+          "icon": "warning",
+          "points": [
+            "Combustível do caminhão",
+            "Adubo de fora na lavoura",
+            "Trigo cotado no mundo",
+            "Preços que sobem juntos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "impacto-comida",
+      "template": "bars",
+      "narration": "E aí vem a parte que ninguém te mostra no caixa do supermercado. O pão francês que o Carlos come todo santo dia de manhã é feito com trigo. Mais da metade do trigo que o nosso país consome precisa vir de navio de outros países, e o preço dessa carga é fechado em moeda americana. Além disso, oitenta por cento do adubo e dos fertilizantes que o produtor rural brasileiro joga na terra pra plantar soja, milho ou feijão vem do exterior. Se a moeda sobe lá fora, o custo pra produzir o grão aqui dentro explode na mesma hora.",
+      "data": {
+        "title": "Dependência externa no prato de comida",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Fertilizantes de fora",
+            "value": 80,
+            "color": "red"
+          },
+          {
+            "label": "Trigo importado",
+            "value": 55,
+            "color": "gold"
+          },
+          {
+            "label": "Diesel no frete",
+            "value": 45,
+            "color": "white"
+          }
+        ],
+        "caption": "Insumos básicos cotados diretamente em moeda estrangeira"
+      }
+    },
+    {
+      "id": "o-misterio-do-pao",
+      "template": "list",
+      "narration": "Ou seja, dos quatro mil reais que o Carlos recebe no quinto dia útil, quase metade vai pra compras básicas que dependem de coisas cotadas em moeda estrangeira. Mas tem uma engrenagem ainda mais curiosa nessa história toda, um verdadeiro efeito dominó invisível. Existe um motivo bem específico pelo qual até produtos plantados cem por cento no quintal de casa, que não usam quase nada de fora, ficam mais caros na prateleira logo depois da moeda subir. E é exatamente essa conta escondida que a gente vai desvendar agora.",
+      "data": {
+        "title": "O efeito dominó no seu salário",
+        "items": [
+          "O fertilizante sobe lá na fazenda",
+          "O óleo diesel encarece o frete na estrada",
+          "O trigo mais caro bate no moinho",
+          "O mistério: por que a comida local também sobe?"
+        ]
+      }
+    },
+    {
+      "id": "introducao",
+      "template": "list",
+      "narration": "Você não compra nada importado, nunca viajou pra fora e nem tem conta no exterior. Então, o dólar alto te afeta mesmo assim? Olha só o que tá acontecendo agora. Segundo as notícias desta semana, o dólar deu saltos relevantes nos últimos dias. E aí vem a pergunta: como isso pode impactar seus gastos cotidianos?",
+      "data": {
+        "title": "O DÓLAR ALTO",
+        "items": [
+          "Você viaja ou compra importados?",
+          "E COMPREENDA SEUS GASTOS"
+        ]
+      }
+    },
+    {
+      "id": "caso-carlos",
+      "template": "split",
+      "narration": "Pra entender o tamanho dessa armadilha, imagina o Carlos. O Carlos ganha quatro mil reais no mês e gasta metade em compras básicas. E aí vem a parte que ninguém te mostra no caixa do supermercado. O pão francês que o Carlos compra custa dois reais e cinquenta centavos. Mas você sabia que isso tem uma ligação com o dólar?",
+      "data": {
+        "left": {
+          "label": "Carlos recebe",
+          "points": [
+            "4 mil reais"
+          ]
+        },
+        "right": {
+          "label": "Gasta em pão francês",
+          "points": [
+            "2,50 reais"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dolar-e-preco",
+      "template": "counter",
+      "narration": "E aí vem a parte que ninguém te mostra no caixa do supermercado. O pão francês que o Carlos compra custa dois reais e cinquenta centavos. Mas você sabia que isso tem uma ligação com o dólar? Olha só: dos quatro mil reais que o Carlos recebe no quinto dia útil, quase metade vai pra compras básicas que dependem de coisas cotadas em moeda estrangeira.",
+      "data": {
+        "label": "Carlos gasta R$ 2,50",
+        "from": 4000,
+        "to": 2600,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Praticamente metade dos seus salários vai para essas compras.",
+        "badge": "dólar"
+      }
+    },
+    {
+      "id": "inflacao-invisivel",
+      "template": "split",
+      "narration": "Mas tem uma engrenagem ainda mais curiosa nessa história toda, um verdadeiro efeito dominó invisível. Existe um motivo bem específico pelo qual até produtos plantados cem por cento no quintal de casa, que não usam quase nada de fora, ficam mais caros na prateleira logo depois da moeda subir.",
+      "data": {
+        "left": {
+          "label": "Pão francês",
+          "points": [
+            "2,50 reais"
+          ]
+        },
+        "right": {
+          "label": "Café",
+          "points": [
+            "5,00 reais"
+          ]
+        }
+      }
+    },
+    {
+      "id": "efeito-domino",
+      "template": "lineChart",
+      "narration": "Olha só como isso funciona: imagine que o pão francês custa dois reais e cinquenta centavos. Mas a farinha usada para fazer esse pão é importada e seu preço subiu com a alta do dólar. O café também é importado e passou a custar cinco reais por quilo. E isso impacta diretamente no preço final dos produtos que você compra no supermercado.",
+      "data": {
+        "title": "Pão francês x Café",
+        "xLabels": [
+          "Farinha",
+          "Café"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Farinha",
+            "values": [
+              2,
+              3
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Café",
+            "values": [
+              4,
+              6
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "Ambos os produtos subiram com a alta do dólar."
+      }
+    },
+    {
+      "id": "resumo",
+      "template": "list",
+      "narration": "Então, resumindo: o pão francês que você compra depende da farinha importada. E a farinha é mais cara porque o dólar subiu. O café também é importado e passou a custar cinco reais por quilo. Isso impacta nos preços finais dos produtos que você compra no supermercado.",
+      "data": {
+        "title": "Resumo do Efeito Dólar",
+        "items": [
+          "Pão francês depende da farinha importada",
+          "Café é importado e passou a custar R$ 5,00 por quí",
+          "Preços finais dos produtos no supermercado subiram"
+        ]
+      }
+    },
+    {
+      "id": "curiosidade",
+      "template": "bars",
+      "narration": "E o terceiro erro é o mais caro de todos. Existe um motivo bem específico pelo qual até produtos plantados cem por cento no quintal de casa, que não usam quase nada de fora, ficam mais caros na prateleira logo depois da moeda subir. E esse é justamente a conta escondida que a gente vai desvendar agora.",
+      "data": {
+        "title": "E o terceiro erro?",
+        "valuePrefix": "",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "O pão francês depende da",
+            "value": 2,
+            "color": "gold"
+          },
+          {
+            "label": "Café é importado e passa",
+            "value": 5,
+            "color": "red"
+          },
+          {
+            "label": "Farinha subiu com a alta",
+            "value": 3,
+            "color": "white"
+          }
+        ],
+        "caption": "Este é o efeito dominó invisível."
+      }
+    },
+    {
+      "id": "cena-1-exportacao-diesel",
+      "template": "split",
+      "narration": "Sabe por que a fruta ou o frango produzidos aqui do lado sobem quando a moeda americana dispara? Primeiro, porque se o produtor pode vender lá fora ganhando em moeda forte, ele só vende aqui dentro se o preço compensar. Isso se chama paridade de exportação. Segundo, porque tudo no Brasil viaja sobre rodas de caminhão. E o combustível do caminhão é cotado no mercado internacional. Quando o câmbio sobe, o transporte encarece cada quilo de comida que chega na gôndola. Não tem como fugir desse ciclo só dizendo que consome produto nacional.",
+      "data": {
+        "left": {
+          "label": "Pressão Externa",
+          "icon": "growth",
+          "points": [
+            "Venda em moeda forte",
+            "Menos oferta local",
+            "Preço interno sobe"
+          ]
+        },
+        "right": {
+          "label": "Custo do Frete",
+          "icon": "warning",
+          "points": [
+            "Combustível atrelado",
+            "Transporte rodoviário",
+            "Repasse ao consumidor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-erro-comprar-dolar",
+      "template": "counter",
+      "narration": "E aí entra o primeiro grande erro que vejo muita gente cometer: ver a moeda bater quase seis reais e sair correndo pra comprar papel moeda na casa de câmbio, achando que vai lucrar. Olha só essa conta. Se você compra no pico do desespero, paga taxas pesadas de conversão, impostos e ainda corre o risco de ver a cotação recuar na semana seguinte. Moeda física parada na gaveta não rende nada, só perde valor pra inflação do dia a dia. Você não protege seu cafezinho comprando cédula verde, você só gasta dinheiro à toa.",
+      "data": {
+        "label": "Custo médio com taxas em casa de câmbio",
+        "from": 0,
+        "to": 6.8,
+        "suffix": "%",
+        "decimals": 1,
+        "trend": "up",
+        "caption": "Taxas de conversão + IOF comem sua rentabilidade",
+        "badge": "Atenção"
+      }
+    },
+    {
+      "id": "cena-3-impacto-gastos",
+      "template": "bars",
+      "narration": "O segundo erro é fingir que nada mudou e manter os mesmos hábitos no supermercado. Dá uma olhada em como os custos silenciosos comem o orçamento do mês. Quando o câmbio pressiona os insumos, a despesa do mercado sobe fácil uns quinze por cento, o combustível leva outros dez por cento a mais e as contas de energia e gás acabam acompanhando o ritmo. Se você não ajusta a rota logo no primeiro mês de pressão, a conta estoura no cartão de crédito sem você nem perceber de onde veio o rombo.",
+      "data": {
+        "title": "Aumento médio estimado no orçamento mensal",
+        "valuePrefix": "+",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Supermercado",
+            "value": 15,
+            "color": "red"
+          },
+          {
+            "label": "Combustível",
+            "value": 10,
+            "color": "gold"
+          },
+          {
+            "label": "Gás e serviços",
+            "value": 8,
+            "color": "white"
+          }
+        ],
+        "caption": "Simulação ilustrativa de impacto cumulativo"
+      }
+    },
+    {
+      "id": "cena-4-passos-praticos",
+      "template": "list",
+      "narration": "Mas então, o que você pode fazer de verdade a partir de hoje? Primeiro passo: faça substituições inteligentes na despensa. Em vez de insistir em marcas ou produtos com muito trigo ou componentes de fora, priorize safras locais da estação. Segundo: monte sua reserva de emergência em aplicações seguras que acompanhem as taxas de juros ou a inflação, para seu dinheiro não virar fumaça enquanto os preços sobem. E terceiro: faça uma auditoria rápida nas suas assinaturas e gastos que são cobrados indiretamente em moeda estrangeira.",
+      "data": {
+        "title": "3 passos para blindar seu bolso",
+        "items": [
+          "1. Substituir itens por produção local da safra",
+          "2. Reserva segura corrigida pelos juros ou",
+          "3. Auditar assinaturas e serviços indexados"
+        ]
+      }
+    },
+    {
+      "id": "cena-5-resumo-fechamento",
+      "template": "split",
+      "narration": "Pra amarrar tudo o que a gente aprendeu: mesmo que você nunca coloque os pés fora do país, a economia global mora dentro da sua cozinha. O dólar mexe no trigo do pão, no óleo de cozinha, no frete que traz a comida e no preço do combustível na bomba. Quem entende essa engrenagem não entra em pânico quando o noticiário anuncia mais uma alta, mas sim ajusta o carrinho de compras e faz o dinheiro render até o fim do mês.",
+      "data": {
+        "left": {
+          "label": "O que você viu",
+          "icon": "chart",
+          "points": [
+            "Câmbio afeta comida e frete",
+            "Comprar cédula não protege",
+            "Orçamento precisa de ajuste"
+          ]
+        },
+        "right": {
+          "label": "Sua nova postura",
+          "icon": "safe",
+          "points": [
+            "Consumo consciente e sazonal",
+            "Reserva rendendo de verdade",
+            "Controle firme das contas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-outro",
+      "template": "outro",
+      "narration": "Agora me conta aqui embaixo nos comentários: qual foi o item do seu dia a dia que você mais sentiu subir nos últimos tempos? Foi o cafezinho, o pão francês ou a gasolina? Comenta aí que eu quero saber a realidade da sua cidade. E se essa conversa te ajudou a enxergar as coisas com mais clareza, se inscreve aí no canal que toda semana tem conteúdo direto ao ponto pra cuidar do seu bolso. Até a próxima!",
+      "data": {
+        "title": "Proteja seu poder de compra\ntodo santo mês",
+        "points": [
+          "Ajuste compras do mercado",
+          "Guarde dinheiro com segurança",
+          "Acompanhe o canal toda semana"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-04-dolar-short",
+  "formato": "short",
+  "title": "Como o DÓLAR a R$ 5,70 faz seu ALMOÇO ficar mais caro",
+  "description": "Você nunca comprou dólar na vida, mas sente o mercado cada vez mais caro? Entenda como a cotação recente da moeda americana afeta o pão francês, o combustível e até a carne na mesa do brasileiro comum. Dicas práticas para proteger seu bolso.",
+  "tags": [
+    "dólar",
+    "educação financeira",
+    "inflação",
+    "supermercado",
+    "economia diária",
+    "finanças pessoais",
+    "mente de milhão"
+  ],
+  "targetDurationSeconds": 119,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você nunca comprou dólar e acha que a moeda não mexe com seu bolso? Segundo as notícias desta semana, o dólar encostou em cinco reais e setenta centavos. E o primeiro lugar onde isso bate é no seu carrinho de compras.",
+      "data": {
+        "kicker": "Economia do dia a dia",
+        "title": "Dólar a R$ 5,70 e Seu Bolso",
+        "subtitle": "Por que sua feira encarece mesmo se você não viaja"
+      }
+    },
+    {
+      "id": "cena-2-trigo",
+      "template": "split",
+      "narration": "Pensa no pão francês da padaria. Mais da metade do trigo que o Brasil consome é importado e pago em dólar. Quando o câmbio sobe, a farinha encarece pro padeiro e o pão fica mais pesado no seu bolso.",
+      "data": {
+        "left": {
+          "label": "Trigo Importado",
+          "icon": "warning",
+          "points": [
+            "Mais de 50% vem de fora",
+            "Negociado em dólar"
+          ]
+        },
+        "right": {
+          "label": "Pão Francês",
+          "icon": "coin",
+          "points": [
+            "Farinha mais cara",
+            "Preço repassado no balcão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-diesel",
+      "template": "counter",
+      "narration": "E aí entra o combustível. O barril de petróleo é negociado internacionalmente na moeda americana. Se o dólar sobe, o diesel dos caminhões fica mais caro aqui dentro.",
+      "data": {
+        "label": "Cotação recente da moeda",
+        "from": 5,
+        "to": 5.7,
+        "prefix": "R$ ",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Pico recente pressiona custos em cascata",
+        "badge": "Subindo"
+      }
+    },
+    {
+      "id": "cena-4-frete",
+      "template": "split",
+      "narration": "E como quase tudo no país viaja por rodovias, frete mais caro significa que o arroz, o feijão e os legumes chegam mais caros na prateleira do mercado do seu bairro.",
+      "data": {
+        "left": {
+          "label": "Diesel e Frete",
+          "icon": "chart",
+          "points": [
+            "Petróleo sobe em reais",
+            "Custo do transporte sobe"
+          ]
+        },
+        "right": {
+          "label": "Supermercado",
+          "icon": "piggy",
+          "points": [
+            "Distribuição encarecida",
+            "Preço final aumenta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-insumos",
+      "template": "bars",
+      "narration": "Quer ver outro impacto direto? A carne e os ovos. A ração das aves e do gado é feita com grãos cotados em dólar, e boa parte dos adubos agrícolas vem de fora do país.",
+      "data": {
+        "title": "Insumos afetados pelo câmbio",
+        "valuePrefix": "+",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Fertilizantes",
+            "value": 35,
+            "color": "red"
+          },
+          {
+            "label": "Ração animal",
+            "value": 25,
+            "color": "gold"
+          },
+          {
+            "label": "Trigo nacional",
+            "value": 20,
+            "color": "gold"
+          }
+        ],
+        "caption": "Custos de base que empurram os preços da feira"
+      }
+    },
+    {
+      "id": "cena-6-cascata",
+      "template": "lineChart",
+      "narration": "Isso cria o famoso efeito cascata. O dólar sobe hoje, os custos de produção sobem em seguida, e o resultado final é a inflação comendo uma fatia maior do seu salário todo mês.",
+      "data": {
+        "title": "O efeito cascata no prato",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4"
+        ],
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "Pressão de custos",
+            "color": "red",
+            "values": [
+              1.2,
+              2.5,
+              4,
+              5.8
+            ]
+          }
+        ],
+        "caption": "Do dólar alto direto pro supermercado"
+      }
+    },
+    {
+      "id": "cena-7-solucoes",
+      "template": "list",
+      "narration": "Pra aliviar o bolso, vale focar em alimentos da época, buscar marcas próprias nos atacarejos e renegociar gastos supérfluos pra manter o básico protegido.",
+      "data": {
+        "title": "Como proteger seu orçamento",
+        "items": [
+          "Priorize frutas e legumes da estação",
+          "Compare marcas próprias e atacarejos",
+          "Acompanhe os gastos básicos da semana"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Mesmo sem nunca tocar numa nota estrangeira, o câmbio afeta sua vida todo dia. Se isso te ajudou, se inscreve aí que toda semana tem mais. E me conta nos comentários: você já sentiu essa alta no mercado?",
+      "data": {
+        "title": "O dólar mexe com seu bolso todo dia",
+        "points": [
+          "Câmbio afeta alimentação e frete",
+          "Ajuste hábitos para proteger o salário"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

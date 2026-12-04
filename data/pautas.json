@@ -520,6 +520,28 @@
         "Como gastar seu 13º SALÁRIO sabendo O QUE NÃO FAZER"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-04",
+      "tema": "dolar",
+      "nome": "Dólar e seu bolso",
+      "pontos": 12.3,
+      "manchetes": [
+        "Novo ajuste fiscal, petróleo, BYD, dólar, Ibovespa, mais agenda e pílulas da economia 03.12 - GZH",
+        "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal - Agência Brasil",
+        "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (4) - Money Times",
+        "Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1% - UOL Economia",
+        "Dólar sobe e Bolsa avança após divulgação de dados do emprego nos EUA - Folha de S.Paulo"
+      ],
+      "episodios": [
+        "2026-12-04-dolar-longo",
+        "2026-12-04-dolar-short"
+      ],
+      "titulos": [
+        "Por que o DÓLAR ALTO encarece seu cafezinho mesmo se você não viaja?",
+        "Como o DÓLAR a R$ 5,70 faz seu ALMOÇO ficar mais caro"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }
