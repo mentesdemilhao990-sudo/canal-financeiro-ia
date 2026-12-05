@@ -542,6 +542,24 @@
         "Como o DÓLAR a R$ 5,70 faz seu ALMOÇO ficar mais caro"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-05",
+      "tema": "metas-financeiras",
+      "nome": "Metas financeiras",
+      "pontos": 7,
+      "manchetes": [
+        "Programa Finanças na Mochila orienta estudantes de Farol sobre consumo consciente e planejamento financeiro - Goionews"
+      ],
+      "episodios": [
+        "2026-12-05-metas-financeiras-longo",
+        "2026-12-05-metas-financeiras-short"
+      ],
+      "titulos": [
+        "Como transformar SONHOS em METAS com data e valor real",
+        "Por que você NUNCA alcança seus OBJETIVOS financeiros?"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

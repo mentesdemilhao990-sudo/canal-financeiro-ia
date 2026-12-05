@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-05-metas-financeiras-short",
+  "formato": "short",
+  "title": "Por que você NUNCA alcança seus OBJETIVOS financeiros?",
+  "description": "Dizer 'um dia eu consigo' é o caminho mais rápido para nunca sair do lugar. Aprenda como transformar qualquer desejo em uma meta real com valor, prazo e parcelas simples que cabem no seu bolso sem sufoco.",
+  "tags": [
+    "planejamento financeiro",
+    "metas financeiras",
+    "educação financeira",
+    "juntar dinheiro",
+    "mente de milhao",
+    "finanças pessoais",
+    "organização financeira"
+  ],
+  "targetDurationSeconds": 138,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você com certeza já falou coisas como um dia eu viajo ou um dia eu troco de carro, não é? Mas sabia que sonhar sem colocar etiqueta de preço e calendário no papel é a receita perfeita pra nunca realizar nada? Fica comigo até o fim, que hoje você vai aprender o truque simples pra tirar qualquer plano da cabeça e colocar no bolso.",
+      "data": {
+        "kicker": "Planejamento na prática",
+        "title": "Sonho ou meta?",
+        "subtitle": "A diferença que muda a sua vida financeira"
+      }
+    },
+    {
+      "id": "cena-2-diferenca",
+      "template": "split",
+      "narration": "Olha só a diferença. Sonho é uma vontade solta, tipo querer ter paz financeira. Meta é outra história: ela tem nome, valor exato e prazo pra acontecer.",
+      "data": {
+        "left": {
+          "label": "Sonho no ar",
+          "icon": "warning",
+          "points": [
+            "Sem data definida",
+            "Sem valor claro",
+            "Fica só na vontade"
+          ]
+        },
+        "right": {
+          "label": "Meta real",
+          "icon": "safe",
+          "points": [
+            "Prazo fixo",
+            "Valor na ponta do lápis",
+            "Plano mensal claro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-personagem",
+      "template": "counter",
+      "narration": "Pensa comigo no exemplo do Marcos. Ele queria fazer uma viagem de férias com a família, mas vivia dizendo que não tinha dinheiro. Em vez de esperar sobrar, ele sentou e pesquisou quanto custaria tudo: hospedagem, transporte e comida.",
+      "data": {
+        "label": "Custo total da viagem do Marcos",
+        "from": 0,
+        "to": 6000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "Exemplo",
+        "caption": "Sonho cotado com valor na ponta do lápis"
+      }
+    },
+    {
+      "id": "cena-4-prazo",
+      "template": "bars",
+      "narration": "Aí vem a mágica do prazo. Se o Marcos quiser viajar daqui a dois anos, ele tem vinte e quatro meses. Seis mil reais divididos por vinte e quatro dá duzentos e cinquenta reais por mês.",
+      "data": {
+        "title": "Quanto guardar por mês?",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Em 12 meses",
+            "value": 500,
+            "color": "gold"
+          },
+          {
+            "label": "Em 24 meses",
+            "value": 250,
+            "color": "green"
+          }
+        ],
+        "caption": "O prazo define o esforço mensal necessário"
+      }
+    },
+    {
+      "id": "cena-5-passos",
+      "template": "list",
+      "narration": "Viu como aquele objetivo gigante de seis mil reais virou uma parcela de duzentos e cinquenta reais por mês? Agora a meta tem clareza e cabe no bolso dele. E pra organizar isso na sua vida, são três passos bem simples.",
+      "data": {
+        "title": "Os 3 passos da meta",
+        "items": [
+          "1. Descubra o custo total",
+          "2. Escolha a data de entrega",
+          "3. Divida o valor pelos meses"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-pague-se-primeiro",
+      "template": "split",
+      "narration": "E aqui tá o ponto que quase ninguém faz: não espere o fim do mês pra ver se sobra. Assim que o salário cai na conta, você separa a parcela da meta primeiro.",
+      "data": {
+        "left": {
+          "label": "Esperar sobrar",
+          "icon": "warning",
+          "points": [
+            "O dinheiro some",
+            "Gasto por impulso",
+            "Meta fica pra trás"
+          ]
+        },
+        "right": {
+          "label": "Pagar-se antes",
+          "icon": "piggy",
+          "points": [
+            "Separa no 1º dia",
+            "Compromisso firme",
+            "Foco na prioridade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7-evolucao",
+      "template": "lineChart",
+      "narration": "Mês a mês, guardando essa quantia num lugar seguro com liquidez, você vê o valor se acumular sem desespero. Sem mágica e sem promessa fácil, é só disciplina e matemática básica a favor da sua tranquilidade.",
+      "data": {
+        "title": "Evolução do dinheiro guardado",
+        "xLabels": [
+          "Mês 1",
+          "Mês 6",
+          "Mês 12",
+          "Mês 18",
+          "Mês 24"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Total acumulado",
+            "color": "green",
+            "values": [
+              250,
+              1500,
+              3000,
+              4500,
+              6000
+            ]
+          }
+        ],
+        "caption": "Guardando R$ 250 todo mês religiosamente"
+      }
+    },
+    {
+      "id": "cena-8-conclusao",
+      "template": "outro",
+      "narration": "Quem não planeja o próprio dinheiro acaba gastando com coisas que nem queria. Qual sonho você vai transformar em meta agora? Comenta aí e, se isso te ajudou, se inscreve pra acompanhar as próximas dicas.",
+      "data": {
+        "title": "Transforme vontade\nem meta concreta",
+        "points": [
+          "Dê valor e data para tudo",
+          "Separe o valor no começo do mês",
+          "Constância vence a ansiedade"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

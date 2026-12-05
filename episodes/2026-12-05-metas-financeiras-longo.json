@@ -1,0 +1,376 @@
+{
+  "id": "2026-12-05-metas-financeiras-longo",
+  "formato": "longo",
+  "title": "Como transformar SONHOS em METAS com data e valor real",
+  "description": "Descubra por que a maioria das pessoas nunca consegue tirar os planos do papel e aprenda o método prático para transformar qualquer objetivo financeiro em metas reais com prazos e valores bem definidos.",
+  "tags": [
+    "metas financeiras",
+    "planejamento financeiro",
+    "como juntar dinheiro",
+    "organização financeira",
+    "educação financeira",
+    "mente de milhao",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 637,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você já reparou como quase todo mundo na virada do ano promete que vai viajar, trocar de carro ou começar a juntar dinheiro, mas chega em dezembro do ano seguinte com a conta zerada e a mesma sensação de frustração? A verdade nua e crua é que querer não é poder quando o seu desejo não passa de uma ideia solta na cabeça. Segundo as notícias desta semana, projetos de educação financeira para jovens já mostram que aprender a planejar o consumo desde cedo muda tudo. Só que a maioria de nós nunca aprendeu isso na escola. E hoje você vai descobrir exatamente onde está o erro que trava os seus planos todo santo ano.",
+      "data": {
+        "kicker": "PLANEJAMENTO REAL",
+        "title": "Por Que Seus Sonhos Não Saem do Papel?",
+        "subtitle": "O erro silencioso que consome o seu salário todos os anos"
+      }
+    },
+    {
+      "id": "cena-2-diferenca",
+      "template": "split",
+      "narration": "Pensa comigo: qual é a diferença real entre um sonho e uma meta? Muita gente acha que é só força de vontade, mas não tem nada a ver com isso. Um sonho é algo vago, tipo dizer quero comprar um carro novo um dia. Já a meta tem endereço, preço e data para acontecer. Quando você deixa as coisas no ar, seu cérebro não entende aquilo como prioridade. Ele gasta o seu salário com as urgências do dia a dia, com cafezinho, aplicativo de entrega e comprinhas por impulso. Sem um destino claro e traçado no papel, qualquer cem reais que sobra na sua mão parece livre para gastar na hora.",
+      "data": {
+        "left": {
+          "label": "Sonho Comum",
+          "icon": "warning",
+          "points": [
+            "Ideia solta na cabeça",
+            "Sem data para acontecer",
+            "Sem valor definido",
+            "Sobra vira gasto rápido"
+          ]
+        },
+        "right": {
+          "label": "Meta Concreta",
+          "icon": "growth",
+          "points": [
+            "Valor final estipulado",
+            "Prazo fixo em meses",
+            "Parcela mensal clara",
+            "Prioridade no orçamento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "bars",
+      "narration": "Olha só o caso do Marcos. O Marcos ganha quatro mil reais por mês e passou os últimos três anos dizendo pros amigos que o grande sonho dele era juntar trinta mil reais para dar entrada num apartamento próprio. Parece um objetivo excelente, né? Mas sabe quanto ele conseguiu juntar nesses trinta e seis meses inteiros? Zero reais. Toda vez que sobrava duzentos ou trezentos reais no final do mês, ele pensava que aquela quantia era pequena demais para fazer diferença em trinta mil. E aí o dinheiro simplesmente escorria pelo ralo em saídas no fim de semana.",
+      "data": {
+        "title": "O Sonho de R$ 30.000 do Marcos em 3 Anos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Salário Mensal",
+            "value": 4000,
+            "color": "white"
+          },
+          {
+            "label": "Objetivo Desejado",
+            "value": 30000,
+            "color": "gold"
+          },
+          {
+            "label": "Total Acumulado",
+            "value": 0,
+            "color": "red"
+          }
+        ],
+        "caption": "Sem meta mensal definida, o dinheiro acumulado ao final foi zero."
+      }
+    },
+    {
+      "id": "cena-4-a-conta-real",
+      "template": "counter",
+      "narration": "O que o Marcos não percebeu é que o problema não era o salário dele, mas a falta de uma conta simples dividida pelo tempo. Trinta mil reais em trinta e seis meses dá exatamente oitocentos e trinta e três reais por mês. Como ele olhava para o valor gigante de trinta mil, o cérebro dele travava de desespero e achava impossível. Mas se ele tivesse quebrado isso em metas menores e ajustado o padrão de vida para guardar esse valor todo mês, hoje ele já estaria com a chave na mão. Só eu acho absurdo como a falta de clareza rouba os nossos maiores planos?",
+      "data": {
+        "label": "Aporte Mensal Necessário (36 Meses)",
+        "from": 0,
+        "to": 833,
+        "prefix": "R$ ",
+        "suffix": "/mês",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "Exemplo",
+        "caption": "R$ 30.000 divididos em 36 meses sem considerar juros"
+      }
+    },
+    {
+      "id": "cena-5-curiosidade-aberta",
+      "template": "list",
+      "narration": "E é exatamente aqui que entra a virada de chave que você vai aprender neste vídeo. Para tirar qualquer plano da gaveta e ver o dinheiro render de verdade, você precisa aplicar três passos fundamentais: dar nome exato ao que você quer, definir o valor total na ponta do lápis e estipular uma data com dia e mês para a realização. Parece simples, mas tem uma armadilha psicológica oculta que faz mais de noventa por cento das pessoas desistirem logo no terceiro mês. E é exatamente essa curiosidade que eu vou te revelar logo a seguir, junto com as contas práticas.",
+      "data": {
+        "title": "A Estrutura Básica de Uma Meta Real",
+        "items": [
+          "1. Dar nome específico ao objetivo",
+          "2. Definir o custo total em números exatos",
+          "3. Estipular mês e ano para a conclusão",
+          "4. Superar a armadilha do 3º mês"
+        ]
+      }
+    },
+    {
+      "id": "passo-um-dar-nome-e-preco",
+      "template": "split",
+      "narration": "Então vamos colocar a mão na massa com o caso do Marcos pra você ver isso na prática. O primeiro erro dele era dizer: quero fazer uma viagem legal no fim do ano. Isso é só desejo. Quando a gente senta com ele e faz a conta, o plano ganha corpo: a viagem custa seis mil reais e ele tem doze meses pra juntar. Em vez de olhar pra uma montanha assustadora de seis mil reais, a conta virou quinhentos reais por mês. O cérebro dele entende o desafio e para de entrar em pânico.",
+      "data": {
+        "left": {
+          "label": "Sonho Vago",
+          "icon": "warning",
+          "points": [
+            "Vou viajar um dia",
+            "Quero trocar de carro",
+            "Guardar o que sobrar"
+          ]
+        },
+        "right": {
+          "label": "Meta Real",
+          "icon": "safe",
+          "points": [
+            "Custo total: R$ 6.000",
+            "Prazo de 12 meses",
+            "Parcela de R$ 500 por mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "divisao-mensal",
+      "template": "bars",
+      "narration": "E você pode me dizer: quinhentos reais ainda pesa no bolso de quem ganha quatro mil. Pesa mesmo se você não ajustar a rota. Mas repara numa coisa: dividindo o objetivo em fatias mensais, você não depende da sorte nem de sobrar dinheiro. Se o Marcos guarda quinhentos reais no primeiro mês, a meta começa a andar. No terceiro mês já são mil e quinhentos reais. O que parecia impossível virou um processo previsível e sob controle.",
+      "data": {
+        "title": "Evolução da Meta de R$ 6.000 em 12 Meses",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mês 3",
+            "value": 1500,
+            "color": "white"
+          },
+          {
+            "label": "Mês 6",
+            "value": 3000,
+            "color": "gold"
+          },
+          {
+            "label": "Mês 9",
+            "value": 4500,
+            "color": "gold"
+          },
+          {
+            "label": "Mês 12",
+            "value": 6000,
+            "color": "green"
+          }
+        ],
+        "caption": "A constância mensal transforma o valor total em fatias possíveis"
+      }
+    },
+    {
+      "id": "corte-de-pequenos-gastos",
+      "template": "counter",
+      "narration": "Pra achar esses quinhentos reais, o Marcos não precisou viver de pão e água. Sabe aquele aplicativo de transporte por preguiça de andar dez minutos? As duas assinaturas de vídeo que ninguém assistia em casa? E as três entregas de comida por semana? Só de olhar essas três coisas com calma, apareceram trezentos e cinquenta reais. Com pequenos ajustes no mercado, a conta fechou nos quinhentos reais sem tirar o lazer do fim de semana.",
+      "data": {
+        "label": "Economia mensal encontrada no orçamento",
+        "from": 0,
+        "to": 500,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Cortes inteligentes sem passar sufoco",
+        "badge": "Meta ativa"
+      }
+    },
+    {
+      "id": "grafico-evolucao-tempo",
+      "template": "lineChart",
+      "narration": "Agora olha a diferença quando esse dinheiro não fica parado na conta corrente dando sopa pro impulso. Se o Marcos colocar esses quinhentos reais todo mês num investimento conservador de renda fixa, o dinheiro trabalha junto com ele. Como exemplo ilustrativo, em doze meses, além dos seis mil reais dele, entram mais de trezentos reais só de juros. É um dinheiro extra que ele ganhou simplesmente por não deixar as economias mofando.",
+      "data": {
+        "title": "Acúmulo com Renda Fixa em 12 Meses",
+        "xLabels": [
+          "Mês 2",
+          "Mês 4",
+          "Mês 6",
+          "Mês 8",
+          "Mês 10",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Sem Rendimento",
+            "color": "white",
+            "values": [
+              1000,
+              2000,
+              3000,
+              4000,
+              5000,
+              6000
+            ]
+          },
+          {
+            "label": "Com Rendimento Ilustrativo",
+            "color": "green",
+            "values": [
+              1008,
+              2033,
+              3075,
+              4134,
+              5210,
+              6305
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de efeito dos juros ao longo do prazo"
+      }
+    },
+    {
+      "id": "filtros-validacao-meta",
+      "template": "list",
+      "narration": "Mas antes de sair calculando tudo, você precisa passar sua meta por três filtros. Primeiro: tem data fixa no calendário? Se disser um dia eu faço, esse dia nunca chega. Segundo: a parcela mensal cabe na sua realidade? Não adianta tentar guardar metade do salário por impulso pra desistir na semana seguinte. E terceiro: o motivo te emociona de verdade? Porque se a meta for fraca, qualquer promoção boba engole a sua disciplina.",
+      "data": {
+        "title": "Três Filtros para Validar Sua Meta",
+        "items": [
+          "1. Tem prazo com mês e ano definidos?",
+          "2. O aporte mensal cabe no seu padrão atual?",
+          "3. O motivo é forte para resistir aos impulsos?"
+        ]
+      }
+    },
+    {
+      "id": "revelacao-armadilha-psicologica",
+      "template": "split",
+      "narration": "Lembra da armadilha psicológica que eu te prometi lá atrás, que faz mais de noventa por cento desistirem no terceiro mês? É o efeito tudo ou nada. No terceiro mês o chuveiro queima, e a pessoa só consegue guardar cem reais em vez de quinhentos. Aí o cérebro dela diz: deu tudo errado, não levo jeito pra economizar, e gasta o resto. Só eu acho isso absurdo? Sucesso financeiro não exige perfeição. Se não der quinhentos, guarda cem, mas não zera.",
+      "data": {
+        "left": {
+          "label": "Armadilha Mental",
+          "icon": "warning",
+          "points": [
+            "Efeito tudo ou nada",
+            "Desistir no primeiro imprevisto",
+            "Achar que falhou completamente"
+          ]
+        },
+        "right": {
+          "label": "Mente de Milhão",
+          "icon": "growth",
+          "points": [
+            "Flexibilidade com o valor",
+            "Guardar menos sem parar",
+            "Manter o hábito e a meta vivos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erros-metas-iniciais",
+      "template": "list",
+      "narration": "E além dessa armadilha do tudo ou nada, tem outro erro clássico: tentar abraçar o mundo de uma vez. A pessoa decide que no mesmo ano vai trocar de carro, dar entrada no apê e viajar nas férias. O que acontece? O dinheiro pulveriza, ela guarda cinquenta reais pra cada meta, não vê progresso em nada e desiste antes do meio do ano. Quando tudo é prioridade, nada é prioridade. Seu foco precisa ser cirúrgico.",
+      "data": {
+        "title": "Erros que Destroem Suas Metas",
+        "items": [
+          "Criar metas demais ao mesmo tempo",
+          "Não definir valores e prazos reais",
+          "Esperar sobrar dinheiro no fim do mês",
+          "Desistir no primeiro imprevisto financeiro"
+        ]
+      }
+    },
+    {
+      "id": "comparativo-foco",
+      "template": "bars",
+      "narration": "Repara na matemática. Se você tem quinhentos reais no mês e divide em quatro metas, são cento e vinte e cinco reais pra cada. Pra juntar seis mil reais praquela viagem, você levaria quatro anos inteiros. Agora, se focar toda a energia nessa meta primeiro, em apenas doze meses você atinge os mesmos seis mil reais com folga. O segredo de quem realiza não é ter rios de dinheiro, é colocar os objetivos em fila, um de cada vez.",
+      "data": {
+        "title": "Tempo para Juntar R$ 6.000",
+        "valueSuffix": " meses",
+        "items": [
+          {
+            "label": "Com Foco Total",
+            "value": 12,
+            "color": "green"
+          },
+          {
+            "label": "Dividindo em 2 Metas",
+            "value": 24,
+            "color": "gold"
+          },
+          {
+            "label": "Dividindo em 4 Metas",
+            "value": 48,
+            "color": "red"
+          }
+        ],
+        "caption": "Guardando R$ 500 ao mês: o foco acelera a conquista"
+      }
+    },
+    {
+      "id": "plano-pratico-passos",
+      "template": "list",
+      "narration": "Pra sair deste vídeo com a vida nos trilhos, anota esse plano prático em quatro passos. Primeiro: escolha apenas uma meta principal pros próximos doze meses. Segundo: coloque o valor exato no papel. Terceiro: divida esse valor pelos meses pra achar a sua parcela mensal. E quarto: no dia em que o salário cair, separe essa parcela imediatamente, antes de qualquer outro gasto. Simples e direto.",
+      "data": {
+        "title": "Plano Prático em 4 Passos",
+        "items": [
+          "1. Escolha uma meta principal no ano",
+          "2. Defina o custo total na ponta do lápis",
+          "3. Calcule a parcela mensal necessária",
+          "4. Pague a sua meta antes de sair gastando"
+        ]
+      }
+    },
+    {
+      "id": "consistencia-acumulo",
+      "template": "counter",
+      "narration": "Sabe por que pagar a si mesmo primeiro muda o jogo? Porque se deixar pra guardar o que sobrar no fim do mês, você sabe muito bem: nunca sobra nada. O dinheiro escorre nos pequenos gastos do dia a dia. Ao separar os quinhentos reais no primeiro dia útil, você aprende a viver com o restante. E em um ano, você acumula seis mil reais e a certeza de que está no comando do seu bolso.",
+      "data": {
+        "label": "Total Acumulado em 12 Meses",
+        "from": 0,
+        "to": 6000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Aporte de R$ 500 no início de cada mês",
+        "badge": "Resultado"
+      }
+    },
+    {
+      "id": "resumo-geral",
+      "template": "split",
+      "narration": "Olha o que separa quem só sonha de quem conquista. De um lado, o sonho solto: um desejo vago, sem data, sem preço definido e esperando sobrar dinheiro. Do outro lado, a meta real: tem nome, valor na ponta do lápis, prazo no calendário e uma parcela protegida todo início de mês. Quando você troca a esperança pelo método, realizar sonhos deixa de ser sorte e vira apenas questão de tempo.",
+      "data": {
+        "left": {
+          "label": "Apenas um Sonho",
+          "icon": "warning",
+          "points": [
+            "Desejo vago sem prazo",
+            "Custo total indefinido",
+            "Espera sobrar dinheiro",
+            "Desiste no primeiro tropeço"
+          ]
+        },
+        "right": {
+          "label": "Meta Financeira Real",
+          "icon": "growth",
+          "points": [
+            "Prazo claro no calendário",
+            "Valor exato calculado",
+            "Parcela paga no início do mês",
+            "Constância acima de tudo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-outro",
+      "template": "outro",
+      "narration": "Agora comenta aí embaixo: qual é a primeira meta que você vai transformar em realidade a partir de hoje? Uma viagem, sua reserva ou quitar uma pendência? Escreve com o prazo e o valor, porque quando a gente escreve, o compromisso ganha força. Não importa a velocidade, o importante é a constância. E se este vídeo te ajudou, se inscreve aí que toda semana tem conteúdo novo pra você dominar seu dinheiro.",
+      "data": {
+        "title": "Transforme seus planos\nem conquistas reais",
+        "points": [
+          "Dê valor e prazo ao seu objetivo",
+          "Mantenha o foco em uma meta por vez",
+          "Pague sua meta antes dos gastos comuns"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
