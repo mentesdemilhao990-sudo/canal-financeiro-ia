@@ -560,6 +560,28 @@
         "Por que você NUNCA alcança seus OBJETIVOS financeiros?"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-06",
+      "tema": "apostas",
+      "nome": "Bets e apostas",
+      "pontos": 9.5,
+      "manchetes": [
+        "Proibição das bets pelo governo federal faz 97% dos apostadores abandonar ou reduzir o jogo - Rede Estação Democracia",
+        "Proibição das bets faz 97% dos brasileiros reduzirem apostas - DOL",
+        "Após proibição das bets, 97% dos apostadores pararam ou reduziram jogo - Agência Brasil",
+        "Proibição das bets aumentou vendas em supermercados, bares e restaurantes, dizem entidades - URB News",
+        "Bets são a nova cortina de fumaça econômica - Diário Causa Operária"
+      ],
+      "episodios": [
+        "2026-12-06-apostas-longo",
+        "2026-12-06-apostas-short"
+      ],
+      "titulos": [
+        "Por que BETS NUNCA são investimento e devoram seu salário",
+        "Quanto 20 REAIS por dia em bets DEVORAM do seu ano"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

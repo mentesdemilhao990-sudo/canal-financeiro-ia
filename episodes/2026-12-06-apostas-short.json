@@ -1,0 +1,166 @@
+{
+  "id": "2026-12-06-apostas-short",
+  "formato": "short",
+  "title": "Quanto 20 REAIS por dia em bets DEVORAM do seu ano",
+  "description": "Acha que vinte reais por dia não fazem falta? Veja a conta real de quanto as apostas tiram do seu bolso em um ano e o que você poderia construir se guardasse esse dinheiro. Educação financeira prática para proteger seu salário.",
+  "tags": [
+    "apostas",
+    "bets",
+    "educacao financeira",
+    "financas pessoais",
+    "economia",
+    "orcamento",
+    "guardar dinheiro",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 119,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "scene-1-hook",
+      "template": "hook",
+      "narration": "Você já reparou pra onde vai o troco de vinte reais jogado em aposta quase todo dia? Notícias da semana mostram que muita gente tá caindo na real. A conta do que você perde vai te chocar.",
+      "data": {
+        "kicker": "O CUSTO INVISÍVEL",
+        "title": "Para Onde Vai Seu Dinheiro?",
+        "subtitle": "O impacto real das apostas no seu bolso"
+      }
+    },
+    {
+      "id": "scene-2-anual",
+      "template": "counter",
+      "narration": "Pensa no Marcos. Ele joga vinte reais por dia achando pouco. Só que isso vira seiscentos reais no mês. No fim do ano, são mais de sete mil e trezentos reais que sumiram do bolso dele.",
+      "data": {
+        "label": "Gasto com apostas em 1 ano (R$ 20/dia)",
+        "from": 0,
+        "to": 7300,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "R$ 600 por mês que somam uma fortuna",
+        "badge": "Prejuízo"
+      }
+    },
+    {
+      "id": "scene-3-comparacao",
+      "template": "split",
+      "narration": "E o erro é achar que aposta é investimento. Investir é construir patrimônio com o tempo a seu favor. A aposta é desenhada matematicamente pra banca sempre ganhar no longo prazo.",
+      "data": {
+        "left": {
+          "label": "Aposta (Bet)",
+          "icon": "warning",
+          "points": [
+            "Matemática contra você",
+            "A banca sempre ganha",
+            "Risco de perder tudo"
+          ]
+        },
+        "right": {
+          "label": "Investimento",
+          "icon": "growth",
+          "points": [
+            "Tempo a seu favor",
+            "Gera patrimônio real",
+            "Decisão planejada"
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene-4-ciclo",
+      "template": "counter",
+      "narration": "A pior armadilha é tentar recuperar o prejuízo. Na emoção, você aposta de novo pra empatar a conta. Só que isso transforma uma perda de cem reais num rombo de quinhentos reais.",
+      "data": {
+        "label": "O ciclo de tentar recuperar a perda",
+        "from": 100,
+        "to": 500,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Apostar na emoção só multiplica o prejuízo",
+        "badge": "Perigo"
+      }
+    },
+    {
+      "id": "scene-5-orcamento",
+      "template": "bars",
+      "narration": "Olha o que esses seiscentos reais fazem na prática. Pagam a feira do mês da família, cobrem água e luz, ou viram uma reserva pra você dormir em paz, sem dever nada pra ninguém.",
+      "data": {
+        "title": "O que R$ 600 pagam todo mês",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Supermercado (feira)",
+            "value": 600,
+            "color": "green"
+          },
+          {
+            "label": "Contas de água e luz",
+            "value": 350,
+            "color": "gold"
+          },
+          {
+            "label": "Reserva de emergência",
+            "value": 600,
+            "color": "green"
+          }
+        ],
+        "caption": "Gastos essenciais que geram segurança real"
+      }
+    },
+    {
+      "id": "scene-6-projecao",
+      "template": "lineChart",
+      "narration": "Repara se você apenas guardar essa grana. Em um ano, são mais de sete mil reais. Em três anos, passam de vinte e um mil reais. Dinheiro limpo na mão pra realizar seus planos sem sorteio.",
+      "data": {
+        "title": "Dinheiro acumulado sem apostar",
+        "xLabels": [
+          "Hoje",
+          "1 Ano",
+          "2 Anos",
+          "3 Anos"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Economia guardada",
+            "color": "green",
+            "values": [
+              0,
+              7300,
+              14600,
+              21900
+            ]
+          }
+        ],
+        "caption": "Sem contar juros: apenas o seu dinheiro protegido"
+      }
+    },
+    {
+      "id": "scene-7-passos",
+      "template": "list",
+      "narration": "Pra virar essa chave, faça três coisas: delete os aplicativos do celular, some tudo o que você já perdeu e guarde esse valor no primeiro dia do mês direto numa conta separada.",
+      "data": {
+        "title": "3 Passos para retomar o controle",
+        "items": [
+          "1. Desinstale os aplicativos do celular",
+          "2. Calcule o prejuízo dos últimos meses",
+          "3. Separe o dinheiro no dia do pagamento"
+        ]
+      }
+    },
+    {
+      "id": "scene-8-outro",
+      "template": "outro",
+      "narration": "Aposta não enriquece ninguém além da própria banca. Comenta aí: quanto você economizaria sem jogar? E se isso te ajudou, se inscreve no canal que toda semana tem mais.",
+      "data": {
+        "title": "Seu dinheiro rende mais\nlonge da ilusão",
+        "points": [
+          "Aposte nos seus próprios projetos",
+          "Construa segurança passo a passo"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "id": "2026-12-06-apostas-longo",
+  "formato": "longo",
+  "title": "Por que BETS NUNCA são investimento e devoram seu salário",
+  "description": "Entenda por que apostas esportivas e jogos online nunca foram investimento e como esse hábito corrói o orçamento familiar sem você perceber. Uma análise prática e realista com números e contas simples.",
+  "tags": [
+    "bets",
+    "apostas online",
+    "educação financeira",
+    "planejamento financeiro",
+    "orçamento pessoal",
+    "organizar dinheiro",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 637,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Se você abrir qualquer rede social hoje, vai ver alguém jurando que aposta online virou renda extra ou até investimento. Mas deixa eu te falar a real: segundo notícias desta semana, noventa e sete por cento dos brasileiros reduziram ou largaram as apostas depois das novas medidas, e o dinheiro começou a voltar pra mesa das famílias. Só que muita gente ainda cai na conversa de que dá pra vencer o sistema. Hoje eu vou te mostrar por que bet nunca foi investimento e o tamanho do estrago silencioso que ela causa no seu bolso sem você nem notar.",
+      "data": {
+        "kicker": "A ILUSÃO DO GANHO FÁCIL",
+        "title": "BETS NUNCA SÃO INVESTIMENTO",
+        "subtitle": "O estrago silencioso que o jogo faz no seu orçamento"
+      }
+    },
+    {
+      "id": "cena-2-split",
+      "template": "split",
+      "narration": "Pensa comigo: quando você investe de verdade, seu dinheiro financia empresas ou títulos públicos. Tem gente trabalhando, gerando produto e criando riqueza. Seu dinheiro rende porque a economia cresceu. Já nas apostas, não existe riqueza nenhuma sendo gerada. É pura matemática desenhada contra você. Pra alguém ganhar cinquenta reais, várias pessoas precisaram perder cem. E o aplicativo sempre tira a comissão dele. Chamar aposta de investimento é a mesma coisa que chamar bilhete de loteria de previdência privada.",
+      "data": {
+        "left": {
+          "label": "Investimento Real",
+          "icon": "growth",
+          "points": [
+            "Gera valor na economia",
+            "Juros trabalham a seu favor",
+            "Patrimônio cresce no tempo"
+          ]
+        },
+        "right": {
+          "label": "Casa de Aposta",
+          "icon": "warning",
+          "points": [
+            "Jogo de soma negativa",
+            "A banca sempre vence na média",
+            "Risco de perder 100% do valor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-bars",
+      "template": "bars",
+      "narration": "Pra você entender isso na prática, imagina o caso do Marcos. Ele ganha três mil reais por mês trabalhando duro. Um dia, um colega mostrou o aplicativo e disse que era dinheiro fácil no futebol. Ele colocou vinte reais e ganhou cinquenta de primeira. O cérebro dele adorou a sensação. Em poucos meses, aqueles vinte reais viraram quatrocentos reais saindo todo mês pro aplicativo. Na cabeça do Marcos, era um investimento pra mudar de vida. Mas olha só a fatia do salário dele que começou a sumir.",
+      "data": {
+        "title": "Orçamento Mensal do Marcos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Moradia e Contas",
+            "value": 1500,
+            "color": "white"
+          },
+          {
+            "label": "Alimentação e Mercado",
+            "value": 800,
+            "color": "white"
+          },
+          {
+            "label": "Transporte",
+            "value": 300,
+            "color": "white"
+          },
+          {
+            "label": "Apostas no Aplicativo",
+            "value": 400,
+            "color": "red"
+          }
+        ],
+        "caption": "Salário de R$ 3.000 com mais de 13% comprometido em apostas"
+      }
+    },
+    {
+      "id": "cena-4-chart",
+      "template": "lineChart",
+      "narration": "Repara no estrago em um ano. O Marcos achava que estava quase recuperando o dinheiro. Só que quatrocentos reais por mês viram quase cinco mil reais em doze meses. Cinco mil reais jogados fora por quem ganha três mil. Com esse valor, ele poderia ter montado o início da sua reserva de emergência, comprado coisas pra casa ou trocado de celular à vista. O dinheiro não sumiu por falta de esforço no trabalho, sumiu alimentando uma ilusão que nunca devolve o que promete.",
+      "data": {
+        "title": "Dinheiro Perdido ao Longo dos Meses",
+        "xLabels": [
+          "Mês 2",
+          "Mês 4",
+          "Mês 6",
+          "Mês 8",
+          "Mês 10",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Prejuízo Acumulado",
+            "color": "red",
+            "values": [
+              800,
+              1600,
+              2400,
+              3200,
+              4000,
+              4800
+            ]
+          }
+        ],
+        "caption": "Quase R$ 5.000 perdidos em apenas 1 ano de apostas contínuas"
+      }
+    },
+    {
+      "id": "cena-5-list",
+      "template": "list",
+      "narration": "E aí vem o detalhe mais curioso e perigoso de todos: você já reparou como esses aplicativos fazem você acreditar que está quase ganhando, mesmo quando está perdendo feio? Existe um truque psicológico desenhado de propósito que sequestra o seu cérebro e faz você colocar mais dinheiro exatamente na hora em que deveria parar correndo. Guarda essa pergunta: por que o quase ganhar vicia mais do que a própria vitória? Na próxima parte, a gente vai abrir a caixa preta dessa matemática e ver a conta exata na ponta do lápis.",
+      "data": {
+        "title": "O Que a Aposta Tira de Você",
+        "items": [
+          "Sua tranquilidade e sono durante a noite",
+          "O dinheiro que iria para supermercado e lazer",
+          "A chance de construir uma reserva de emergência",
+          "A ilusão do quase ganhei que prende seu cérebro"
+        ]
+      }
+    },
+    {
+      "id": "p2-cena-1-matematica-da-banca",
+      "template": "split",
+      "narration": "Olha só como a conta é armada contra você desde o primeiro segundo. Em qualquer aposta, existe um negócio chamado valor esperado negativo. Parece nome difícil, né? Mas é bem simples: para a plataforma lucrar milhões e patrocinar time de futebol, a matemática precisa garantir que, no longo prazo, a maioria esmagadora perca. Não é sorte, é desenho estatístico. No investimento, a economia cresce e todo mundo pode ganhar junto. Na aposta, para alguém tirar dez reais, alguém teve que perder doze, e dois reais ficaram direto no bolso da casa.",
+      "data": {
+        "left": {
+          "label": "Investimento Real",
+          "icon": "growth",
+          "points": [
+            "Financia empresas e produção",
+            "Gera valor para a economia",
+            "Rendimento positivo no tempo"
+          ]
+        },
+        "right": {
+          "label": "Apostas Online",
+          "icon": "warning",
+          "points": [
+            "Matemática contra o apostador",
+            "Jogo de soma negativa",
+            "A casa sempre fica com a margem"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2-cena-2-giro-do-dinheiro",
+      "template": "bars",
+      "narration": "Pensa comigo: vamos supor que você comece com cem reais. Se a cada rodada o sistema retém uma fatia média de dez por cento da probabilidade total, adivinha o que acontece quando você continua girando esse saldo? Em poucas jogadas, aqueles cem reais viram sessenta, depois vinte e cinco, até virarem pó. Você pode até dar a sorte de dobrar o dinheiro na primeira tentativa, mas como o jogo foi desenhado pra te manter ali, a tendência matemática é continuar até devolver tudo com juros pra banca.",
+      "data": {
+        "title": "Simulação de R$ 100 Apostados em Sequência",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Início",
+            "value": 100,
+            "color": "white"
+          },
+          {
+            "label": "5 rodadas",
+            "value": 60,
+            "color": "gold"
+          },
+          {
+            "label": "10 rodadas",
+            "value": 25,
+            "color": "gold"
+          },
+          {
+            "label": "20 rodadas",
+            "value": 0,
+            "color": "red"
+          }
+        ],
+        "caption": "A margem da casa drena o saldo conforme você continua jogando"
+      }
+    },
+    {
+      "id": "p2-cena-3-impacto-orcamento",
+      "template": "counter",
+      "narration": "Lembra do Marcos, que a gente viu agorinha? Ele jurava que duzentos reais por mês não faziam falta nenhuma na rotina dele. Só que olha o número acumulado em dois anos: são quatro mil e oitocentos reais que simplesmente evaporaram da conta corrente. Quatro mil e oitocentos reais limpos compram um computador novo, quitam faturas atrasadas ou pagam meses de compras de supermercado com fartura. Quando esse dinheiro vai embora de vinte em vinte reais no aplicativo, a gente nem sente na hora, mas o rombo no bolso é real.",
+      "data": {
+        "label": "Total perdido por Marcos em 24 meses",
+        "from": 0,
+        "to": 4800,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "down",
+        "badge": "Prejuízo",
+        "caption": "R$ 200 por mês perdidos aos poucos sem perceber"
+      }
+    },
+    {
+      "id": "p2-cena-4-grafico-comparativo",
+      "template": "lineChart",
+      "narration": "Olha a diferença brutal quando a gente coloca lado a lado. Se o Marcos tivesse pegado esses mesmos duzentos reais por mês e colocado numa aplicação simples de renda fixa, depois de dois anos ele teria juntado perto de cinco mil reais com tranquilidade. Em vez disso, na aposta, o saldo final dele foi zero. Não existe atalho que compense essa sangria. E as notícias desta semana mostraram exatamente isso: quando os brasileiros reduziram as apostas, o dinheiro voltou direto para a mesa das famílias e para o comércio do bairro.",
+      "data": {
+        "title": "Guardar todo mês vs Apostar todo mês",
+        "xLabels": [
+          "Mês 1",
+          "Mês 6",
+          "Mês 12",
+          "Mês 24"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Guardando R$ 200",
+            "color": "green",
+            "values": [
+              200,
+              1200,
+              2400,
+              4800
+            ]
+          },
+          {
+            "label": "Apostando R$ 200",
+            "color": "red",
+            "values": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "caption": "Dois destinos completamente opostos para o mesmo dinheiro"
+      }
+    },
+    {
+      "id": "p2-cena-5-resposta-curiosidade",
+      "template": "split",
+      "narration": "E agora chegou a hora de responder aquela pergunta do começo: por que o quase ganhar vicia muito mais do que a própria vitória? Cientistas já comprovaram que quando você erra por apenas um número ou um golzinho nos acréscimos, o cérebro dispara quase a mesma quantidade de dopamina de uma vitória real. Só que tem uma pegadinha: a mente interpreta isso como sinal de que você está quase dominando a técnica, quando na verdade é puro algoritmo aleatório. Você joga de novo achando que aprendeu, e é exatamente aí que a casa te prende.",
+      "data": {
+        "left": {
+          "label": "A Ilusão do Quase",
+          "icon": "warning",
+          "points": [
+            "Descarga de dopamina no erro",
+            "Falsa sensação de habilidade",
+            "Impulso imediato de tentar de novo"
+          ]
+        },
+        "right": {
+          "label": "A Realidade Fria",
+          "icon": "chart",
+          "points": [
+            "Cada rodada é aleatória",
+            "Não existe técnica no azar",
+            "A banca lucra com a insistência"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erros-comuns-apostas",
+      "template": "list",
+      "narration": "E sabendo dessa pegadinha mental, fica fácil entender os três erros fatais que quase todo mundo comete. O primeiro é a ilusão do especialista: achar que entender de futebol ou de joguinho te dá controle sobre estatística programada pra lucrar em cima de você. O segundo é tentar recuperar o prejuízo na base do desespero, aumentando a aposta pra tapar o buraco anterior. E o terceiro, que é o mais destrutivo de todos, é tratar o dinheiro da aposta como investimento na planilha, contando com um lucro incerto pra pagar as contas fixas do mês.",
+      "data": {
+        "title": "Erros Mais Comuns com Apostas",
+        "items": [
+          "Achar que conhecimento anula a sorte",
+          "Tentar recuperar prejuízo no desespero",
+          "Contar com lucro incerto no orçamento"
+        ]
+      }
+    },
+    {
+      "id": "impacto-do-corte",
+      "template": "bars",
+      "narration": "E olha só que dado impressionante: notícias recentes mostraram que, com o cerco e as restrições às plataformas sem regra, noventa e sete por cento das pessoas abandonaram ou diminuíram o ritmo das apostas. E adivinha pra onde essa grana foi? Esse dinheiro não sumiu no ar: ele voltou direto pra mesa das famílias, pro supermercado do bairro, pro restaurante no fim de semana e até pro pagamento de contas atrasadas. Quando você corta essa torneira aberta de perdas, sobram centenas de reais por mês pra construir a sua vida real, e não pra engordar o caixa de empresa estrangeira.",
+      "data": {
+        "title": "Destino do Dinheiro sem Apostas",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Supermercado e Feira",
+            "value": 350,
+            "color": "green"
+          },
+          {
+            "label": "Dívidas Quitadas",
+            "value": 300,
+            "color": "green"
+          },
+          {
+            "label": "Reserva Financeira",
+            "value": 200,
+            "color": "gold"
+          },
+          {
+            "label": "Lazer em Família",
+            "value": 150,
+            "color": "white"
+          }
+        ],
+        "caption": "Média de gastos recuperados por mês"
+      }
+    },
+    {
+      "id": "plano-pratico-blindagem",
+      "template": "list",
+      "narration": "Se você quer quebrar esse ciclo de vez, o caminho prático tem três passos bem claros. Primeiro: tire a tentação do seu alcance agora mesmo. Desinstale os aplicativos, silencie notificações e feche as contas nessas plataformas. A força de vontade falha quando o botão tá a um clique. Segundo: automatize o seu futuro. No dia em que o salário cair na conta, separe logo cem ou duzentos reais pra uma aplicação segura de liquidez diária, antes de gastar qualquer coisa. E terceiro: se você ainda quiser jogar por pura diversão, trate como um gasto de entretenimento fechado, como um ingresso de cinema, e nunca como forma de ganhar dinheiro.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Exclua contas e desinstale aplicativos",
+          "2. Automatize o dinheiro da reserva",
+          "3. Defina um teto rígido de lazer"
+        ]
+      }
+    },
+    {
+      "id": "resumo-aposta-vs-investimento",
+      "template": "split",
+      "narration": "Resumindo tudo o que a gente conversou hoje: aposta online não gera riqueza, não produz nada e tem uma matemática desenhada exclusivamente pro dono da banca vencer no longo prazo. Tratar jogo como fonte de renda é a rota mais rápida pra sangrar o seu salário e destruir a sua tranquilidade. O verdadeiro atalho pra mudar de vida não é dar uma tacada mágica num aplicativo, mas sim a consistência silenciosa de guardar um pouco todo mês, deixar os juros trabalharem por você e ver o seu patrimônio crescer no mundo real.",
+      "data": {
+        "left": {
+          "label": "Apostas Online",
+          "icon": "warning",
+          "points": [
+            "Algoritmo feito pra banca ganhar",
+            "Risco real de perder tudo",
+            "Gasto com entretenimento de risco"
+          ]
+        },
+        "right": {
+          "label": "Investimento Real",
+          "icon": "growth",
+          "points": [
+            "Juros compostos a seu favor",
+            "Construção de patrimônio sólido",
+            "Segurança para imprevistos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-e-cta",
+      "template": "outro",
+      "narration": "Pensa com calma na sua realidade hoje. Você já viu alguém perto de você perder o controle com essas plataformas, ou já sentiu na pele o peso desse dinheiro indo embora? Deixa aqui nos comentários a sua visão, porque ler a experiência de outras pessoas abre os olhos de muita gente. Se esse vídeo te ajudou a enxergar as coisas com clareza, se inscreve aí no canal pra não perder as próximas conversas. Toda semana tem conteúdo direto ao ponto pra te ajudar a cuidar do seu dinheiro do jeito certo. Te vejo no próximo vídeo!",
+      "data": {
+        "title": "O seu dinheiro merece\num destino de verdade",
+        "points": [
+          "Aposta é gasto, nunca investimento",
+          "Proteja seu salário todos os meses"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
