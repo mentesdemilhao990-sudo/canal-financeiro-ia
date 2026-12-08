@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-07-acoes-e-dividendos-longo",
+  "formato": "longo",
+  "title": "Viver de DIVIDENDOS é real ou ILUSÃO? A verdade que ninguém conta",
+  "description": "Entenda de uma vez por todas o que significa investir em ações, virar sócio de uma empresa e receber dividendos na prática, sem cair nas armadilhas comuns dos iniciantes.",
+  "tags": [
+    "ações",
+    "dividendos",
+    "bolsa de valores",
+    "renda passiva",
+    "educação financeira",
+    "investimentos",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 615,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Muita gente acha que investir em ações é tipo apostar em cassino. Você põe o dinheiro lá, torce pra subir e reza pra não perder. Só que a realidade é outra. Quando você compra uma ação, você não tá comprando um código na tela. Você tá comprando um pedacinho de uma empresa de verdade, com clientes, funcionários e contas pra pagar. Se ela lucra, você pode receber uma fatia desse lucro. Mas tem uma pegadinha silenciosa que faz a maioria perder o sono logo no primeiro mês. E eu vou te mostrar exatamente onde mora esse perigo.",
+      "data": {
+        "kicker": "Mente de Milhão",
+        "title": "A Verdade Sobre Ações",
+        "subtitle": "O que realmente acontece quando você decide virar sócio"
+      }
+    },
+    {
+      "id": "cena-2-split-conceito",
+      "template": "split",
+      "narration": "Pensa comigo na diferença. Na renda fixa tradicional, você empresta dinheiro pro banco ou pro governo em troca de um rendimento combinado. Já nas ações, ninguém te deve nada. Você virou sócio. Se o negócio prosperar e vender bem, parte desse lucro pinga direto na sua conta como dividendo. Mas se as coisas apertarem na economia, o valor da empresa pode despencar no mercado. E aí o risco passa a ser seu também. Você ganha com o sucesso, mas também segura a oscilação nos dias ruins.",
+      "data": {
+        "left": {
+          "label": "Renda Fixa",
+          "icon": "safe",
+          "points": [
+            "Você é credor",
+            "Rendimento previsível",
+            "Menor oscilação"
+          ]
+        },
+        "right": {
+          "label": "Ações",
+          "icon": "growth",
+          "points": [
+            "Você é sócio do negócio",
+            "Fatia nos lucros reais",
+            "Oscilação no dia a dia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "counter",
+      "narration": "Pra ver isso na prática, olha o caso do Marcos. Ele juntou cinco mil reais e decidiu que queria começar a receber dividendos. Ouviu falar que dava pra viver de renda e comprou ações de uma grande empresa brasileira. O plano do Marcos parecia simples: deixar esses cinco mil lá quietos e usar os lucros que caíssem na conta pra comprar mais ações. No primeiro trimestre, ele recebeu vinte e cinco reais de dividendos. Parecia pouco, mas era o começo do efeito bola de neve. O problema veio logo em seguida.",
+      "data": {
+        "label": "Primeiro dividendo recebido por Marcos",
+        "from": 0,
+        "to": 25,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Aplicação inicial ilustrativa de R$ 5.000",
+        "badge": "3º mês"
+      }
+    },
+    {
+      "id": "cena-4-queda-mercado",
+      "template": "lineChart",
+      "narration": "Poucos meses depois, o mercado financeiro virou com notícias de crise e aperto fiscal. Aquela empresa enfrentou custos maiores e o humor dos investidores mudou. O resultado? Os mesmos cinco mil reais que o Marcos tinha colocado viraram três mil e quinhentos reais na tela do aplicativo. Uma queda de trinta por cento. O Marcos gelou, achando que tinha perdido tudo. Ele não entendia se devia vender correndo com prejuízo ou aguentar firme. Muita gente passa por esse desespero e desiste da Bolsa logo aí.",
+      "data": {
+        "title": "Patrimônio de Marcos na Bolsa",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Valor em carteira",
+            "color": "red",
+            "values": [
+              5000,
+              5100,
+              4800,
+              4300,
+              3900,
+              3500
+            ]
+          }
+        ],
+        "caption": "Oscilação de R$ 5.000 para R$ 3.500 no curto prazo"
+      }
+    },
+    {
+      "id": "cena-5-duas-torneiras",
+      "template": "split",
+      "narration": "Só que aqui está a curiosidade que separa quem enriquece de quem quebra na Bolsa. Uma empresa pode ter o valor de suas ações despencando no mercado e, ao mesmo tempo, continuar dando lucro e pagando bons dividendos aos seus sócios. Mas atenção: existe um tipo muito específico de dividendo que parece uma mina de ouro, mas na verdade é uma armadilha que destrói o seu patrimônio aos poucos. E entender como essa engrenagem funciona é o divisor de águas que nós vamos desvendar no detalhe no próximo bloco.",
+      "data": {
+        "left": {
+          "label": "Preço da Ação",
+          "icon": "chart",
+          "points": [
+            "Oscila com o mercado",
+            "Afetado por notícias",
+            "Visão de curto prazo"
+          ]
+        },
+        "right": {
+          "label": "Lucro do Negócio",
+          "icon": "coin",
+          "points": [
+            "Origem dos dividendos",
+            "Saúde da operação",
+            "Resultado no longo prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-1-cotacao-vs-lucro",
+      "template": "split",
+      "narration": "Pra entender essa engrenagem, você precisa separar duas coisas: o preço da ação na tela e o caixa da empresa na vida real. Pensa numa padaria lucrativa do seu bairro. O valor que as pessoas aceitam pagar por ela pode oscilar todo dia conforme o humor da economia. Mas o pão quentinho continua saindo no balcão e gerando caixa todo dia. Na Bolsa é igual. Quando você compra uma ação, vira sócio de um negócio real, com clientes de verdade e contas pra pagar.",
+      "data": {
+        "left": {
+          "label": "Cotação no Gráfico",
+          "icon": "chart",
+          "points": [
+            "Oscila com as notícias do dia",
+            "Afetada pelo humor do mercado",
+            "Pode cair mesmo com bom lucro"
+          ]
+        },
+        "right": {
+          "label": "Lucro no Caixa",
+          "icon": "growth",
+          "points": [
+            "Vendas diárias e contratos reais",
+            "Clientes pagando pelos serviços",
+            "Origem real dos dividendos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-conta-dividendos",
+      "template": "counter",
+      "narration": "Olha o exemplo do Marcos, que colocou cinco mil reais em ações. Se essa empresa pagar seis por cento de dividendos ao ano, pingam trezentos reais limpos na conta dele. E esse dinheiro não depende do preço da ação subir ou descer: é a fatia dele no lucro líquido apurado. Se ele pegar esses trezentos reais e comprar mais frações da mesma empresa, no ano seguinte ele já recebe sobre uma base maior. É dinheiro gerando dinheiro sem esforço adicional.",
+      "data": {
+        "label": "Dividendo anual com 6% ao ano",
+        "from": 0,
+        "to": 300,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Exemplo sobre investimento inicial de R$ 5.000",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-3-bola-de-neve",
+      "template": "lineChart",
+      "narration": "Olha o que acontece quando esse ciclo se repete ao longo dos anos. No começo parece troco de padaria, né? Trinta reais num mês, cinquenta no outro. Mas com o reinvestimento constante dos dividendos, a curva de crescimento dispara. A renda passiva começa a alimentar a si mesma. Quem foca apenas no sobe e desce das cotações no curto prazo se desespera à toa. Já quem foca no acúmulo de patrimônio e nos proventos colhe os frutos da paciência no longo prazo.",
+      "data": {
+        "title": "Efeito dos Dividendos Reinvestidos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 3",
+          "Ano 5",
+          "Ano 7",
+          "Ano 10"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Sem Reinvestir",
+            "color": "white",
+            "values": [
+              5300,
+              5900,
+              6500,
+              7100,
+              8000
+            ]
+          },
+          {
+            "label": "Reinvestindo Proventos",
+            "color": "green",
+            "values": [
+              5300,
+              6300,
+              7800,
+              10200,
+              15000
+            ]
+          }
+        ],
+        "caption": "Valores ilustrativos de patrimônio acumulado com reinvestimento"
+      }
+    },
+    {
+      "id": "cena-4-riscos-renda-variavel",
+      "template": "split",
+      "narration": "Só que atenção: renda variável não tem garantia de retorno. Se a empresa enfrentar uma crise feia, perder mercado ou der prejuízo, ela simplesmente não distribui dividendos. Zero. E se você passar por uma emergência bem num momento de queda na Bolsa, vai ter que vender suas ações com prejuízo. Por isso que investir em ações sem ter uma reserva de emergência guardada na renda fixa segura é a receita perfeita pro desastre financeiro.",
+      "data": {
+        "left": {
+          "label": "Renda Variável",
+          "icon": "warning",
+          "points": [
+            "Lucros e dividendos oscilam",
+            "Sem garantia de rentabilidade",
+            "Risco alto no resgate rápido"
+          ]
+        },
+        "right": {
+          "label": "Reserva de",
+          "icon": "safe",
+          "points": [
+            "Liquidez imediata e segurança",
+            "Proteção contra imprevistos",
+            "Evita vender ações na baixa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-armadilha-dividendo",
+      "template": "bars",
+      "narration": "E agora vamos responder àquela pergunta do começo: que tipo de dividendo é uma armadilha? É o chamado dividendo ilusório. Acontece quando uma empresa em decadência vende um prédio ou contrai dívidas só pra distribuir proventos gordos e atrair compradores. A taxa de dividendos na tela salta pra doze ou quinze por cento. O iniciante se ilude, compra na alta, e meses depois a empresa quebra. Dividendo saudável vem de lucro consistente, nunca de queima de patrimônio.",
+      "data": {
+        "title": "Dividendo Saudável vs. Dividendo Armadilha",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Empresa Sólida",
+            "value": 6,
+            "color": "green"
+          },
+          {
+            "label": "Armadilha Ilusória",
+            "value": 15,
+            "color": "red"
+          }
+        ],
+        "caption": "Percentual muito alto pode esconder venda de bens ou dívidas graves"
+      }
+    },
+    {
+      "id": "cena-6-preparacao-final",
+      "template": "list",
+      "narration": "Viver de dividendos é real, sim, mas exige entender a mecânica da coisa e não se deixar levar por promessas fáceis. O grande objetivo é escolher boas empresas, reinvestir os lucros e dar tempo ao tempo. Só que a maioria esmagadora das pessoas tropeça justamente na execução prática e comete erros bobos que custam muito caro. Agora que a lógica ficou clara, vamos pro plano prático pra você montar sua estratégia com os pés no chão.",
+      "data": {
+        "title": "Os Três Pilares da Renda Passiva",
+        "items": [
+          "Focar em empresas com lucro real recorrente",
+          "Reinvestir proventos para acelerar a bola de neve",
+          "Manter a reserva segura sempre protegida"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-erros-comportamento",
+      "template": "split",
+      "narration": "E o primeiro erro comum é confundir ser sócio com torcedor de aplicativo. Tem gente que compra uma ação e fica olhando a cotação a cada dez minutos. Se sobe cinco por cento, comemora. Mas se cai três por cento por causa do humor do mercado, entra em pânico e vende tudo no prejuízo. Quem faz isso não tá investindo em dividendos; tá apenas queimando patrimônio. O mercado oscila todos os dias por mil motivos, mas o negócio real leva anos pra maturar.",
+      "data": {
+        "left": {
+          "label": "Investidor Emoção",
+          "icon": "warning",
+          "points": [
+            "Olha a cotação todo dia",
+            "Vende no pânico em quedas",
+            "Gira a carteira sem plano"
+          ]
+        },
+        "right": {
+          "label": "Investidor de Renda",
+          "icon": "growth",
+          "points": [
+            "Foca no lucro do negócio",
+            "Aproveita baixas pra acumular",
+            "Mentalidade de longo prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-ilusao-imediatismo",
+      "template": "counter",
+      "narration": "Outro erro clássico é querer viver de renda amanhã, quando mal começou a poupar. Viver de dividendos não é sobre ficar rico rápido, mas sobre construir solidez com disciplina. No primeiro ano, os proventos parecem um trocado que mal paga um café. Muita gente desanima aí e gasta o valor em vez de reaplicar. Mas quando você reinveste tudo ao longo de dez ou quinze anos, esse troco inicial se multiplica e vira uma renda consistente de verdade.",
+      "data": {
+        "label": "Tempo para consolidar a renda passiva",
+        "from": 1,
+        "to": 15,
+        "suffix": " anos",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "Paciência",
+        "caption": "O reinvestimento contínuo cria o efeito dos juros compostos"
+      }
+    },
+    {
+      "id": "cena-3-plano-passos",
+      "template": "list",
+      "narration": "Pra colocar isso em prática sem cair em ciladas, o plano tem três passos simples. Primeiro: nunca invista em ações sem antes ter sua reserva de emergência num lugar seguro. Segundo: busque empresas de setores essenciais, que vendem coisas que as pessoas continuam consumindo mesmo na crise. E terceiro: reinvesta cada centavo que pingar. O segredo não tá em acertar a ação da moda, mas em acumular partes de empresas que continuam de pé ano após ano.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Reserva de emergência segura e líquida",
+          "2. Foco em empresas de setores essenciais",
+          "3. Reinvestimento total dos proventos"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-diversificacao-setores",
+      "template": "bars",
+      "narration": "E tem mais uma regra de ouro: nunca coloque todos os ovos na mesma cesta. Se você coloca cem por cento do dinheiro numa única empresa, qualquer tropeço vira pesadelo. Agora, se você espalha esse capital em quatro ou cinco setores diferentes da economia, como energia, bancos e saneamento, seu risco despenca. Se um setor passa por aperto passageiro, os outros equilibram as contas e garantem que a sua renda continue pingando no bolso.",
+      "data": {
+        "title": "Diversificação da Carteira por Setor",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Energia Elétrica",
+            "value": 25,
+            "color": "green"
+          },
+          {
+            "label": "Setor Bancário",
+            "value": 25,
+            "color": "gold"
+          },
+          {
+            "label": "Saneamento",
+            "value": 25,
+            "color": "green"
+          },
+          {
+            "label": "Consumo Básico",
+            "value": 25,
+            "color": "gold"
+          }
+        ],
+        "caption": "Distribuir capital reduz o impacto de crises em setores isolados"
+      }
+    },
+    {
+      "id": "cena-5-resumo-aprendizados",
+      "template": "list",
+      "narration": "Resumindo tudo o que vimos hoje: ser acionista é participar dos lucros reais da empresa, não apostar na subida do dia. Dividendo não é mágica, ele nasce do lucro operacional. As cotações oscilam com notícias e crises, mas quem mantém a calma, escolhe empresas sólidas e reinveste os proventos é quem constrói patrimônio de verdade pro futuro.",
+      "data": {
+        "title": "Resumo da Estratégia",
+        "items": [
+          "Ação é sociedade em empresa real",
+          "Dividendos vêm do lucro das operações",
+          "Oscilação de preço no curto prazo é normal",
+          "Reinvestir acelera a bola de neve"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-fechamento-outro",
+      "template": "outro",
+      "narration": "E você, já começou a receber dividendos ou ainda tá montando a sua reserva? Comenta aqui embaixo como tá a sua caminhada. Se essa conversa te ajudou a entender o mercado sem ilusão, se inscreve aí no canal que toda semana tem mais conteúdo prático pra fazer seu dinheiro render melhor.",
+      "data": {
+        "title": "Construa sua Renda\ncom os Pés no Chão",
+        "points": [
+          "Comente a sua experiência abaixo",
+          "Foco na disciplina e no longo prazo"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

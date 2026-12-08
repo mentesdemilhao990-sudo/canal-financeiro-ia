@@ -582,6 +582,26 @@
         "Quanto 20 REAIS por dia em bets DEVORAM do seu ano"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-07",
+      "tema": "acoes-e-dividendos",
+      "nome": "Ações e dividendos",
+      "pontos": 14.4,
+      "manchetes": [
+        "TD Impacta anuncia seis soluções de impacto para ampliar a educação financeira - B3",
+        "Em julho de 1971, quem tinha ações na Bolsa do Rio descobriu em poucas semanas que não havia ninguém do outro lado. Não havia regra que obrigasse o emissor a informar, nem padrão contábil em que confiar. Não havia um regulador centralizado. O m - Instagram",
+        "Ações caem diante do temor entre investidores de mais turbulências para a Nvidia - Bloomberg Línea Brasil",
+        "Corte de emendas, Mapa do Trabalho, dólar, Ibovespa, mais agenda e pílulas da economia 07.12 - GZH",
+        "Por que as ações da Nvidia caíram 21% desde que Trump ajudou a trazer Jensen Huang de volta? - BeInCrypto"
+      ],
+      "episodios": [
+        "2026-12-07-acoes-e-dividendos-longo"
+      ],
+      "titulos": [
+        "Viver de DIVIDENDOS é real ou ILUSÃO? A verdade que ninguém conta"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

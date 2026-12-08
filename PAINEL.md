@@ -1,13 +1,13 @@
 # 📊 Painel · Mente de Milhão
 
-_Atualizado em 07/12/2026, 10:46 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
+_Atualizado em 07/12/2026, 21:07 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
 
 ## Chaves de segurança
 
 | O quê | Situação |
 | --- | --- |
 | Credenciais do YouTube (Secrets) | ✅ configuradas |
-| envia vídeos ao YouTube (sempre como privados) | ⚪ desligado (`YOUTUBE_PUBLICACAO`) |
+| envia vídeos ao YouTube (sempre como privados) | 🟢 **ligado** |
 | envia as respostas que você aprovou | ⚪ desligado (`YOUTUBE_RESPOSTAS`) |
 | responde sozinho só comentários simples (elogios curtos) | ⚪ desligado (`YOUTUBE_RESPOSTA_AUTOMATICA`) |
 
@@ -78,6 +78,7 @@ Com tudo desligado, os workflows só **simulam**: nada é enviado nem respondido
 | `2026-12-05-metas-financeiras-short` | sem data: só envio manual |
 | `2026-12-06-apostas-longo` | sem data: só envio manual |
 | `2026-12-06-apostas-short` | sem data: só envio manual |
+| `2026-12-07-acoes-e-dividendos-longo` | sem data: só envio manual |
 | `exemplo-estilo-novo-13-salario` | sem data: só envio manual |
 
 ## Comentários
