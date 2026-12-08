@@ -602,6 +602,28 @@
         "Viver de DIVIDENDOS é real ou ILUSÃO? A verdade que ninguém conta"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-08",
+      "tema": "selic",
+      "nome": "Taxa Selic",
+      "pontos": 10.4,
+      "manchetes": [
+        "Reunião do Copom começa nesta terça com expectativa de manutenção dos juros - SBT News",
+        "Sistema de pagamentos instantâneos movimentou R$ 188,2 bilhões em 24 horas, segundo o Banco Central - Portal Terra da Luz",
+        "Banco Central busca donos de R$ 6,3 bilhões esquecidos nos bancos - Safra",
+        "Mais de 23 milhões de brasileiros ainda têm R$ 6,3 bilhões em dinheiro esquecido no Banco Central - Gazeta de São Paulo",
+        "Dinheiro esquecido: Banco Central diz que R$ 6,3 bilhões podem ser resgatados - Jornal O Sul"
+      ],
+      "episodios": [
+        "2026-12-08-selic-longo",
+        "2026-12-08-selic-short"
+      ],
+      "titulos": [
+        "O que a SELIC faz com o seu BOLSO sem você perceber",
+        "Como a SELIC ALTA dobra seu rendimento sem correr risco"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

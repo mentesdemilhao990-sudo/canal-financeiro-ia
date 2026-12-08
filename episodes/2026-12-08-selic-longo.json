@@ -1,0 +1,343 @@
+{
+  "id": "2026-12-08-selic-longo",
+  "formato": "longo",
+  "title": "O que a SELIC faz com o seu BOLSO sem você perceber",
+  "description": "Você já se perguntou por que todo mundo só fala de taxa Selic no noticiário? Descubra de um jeito simples como os juros básicos do país mexem diretamente com o seu salário, suas dívidas e seus investimentos.",
+  "tags": [
+    "taxa selic",
+    "o que é selic",
+    "educação financeira",
+    "renda fixa",
+    "poupança",
+    "mente de milhao",
+    "juros banco central",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 644,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "selic-abertura",
+      "template": "hook",
+      "narration": "Toda vez que o Banco Central se reúne, o país inteiro para pra falar de uma sigla: a taxa Selic. Mas quando você ouve essa notícia, parece conversa de engravatado que não afeta seu almoço ou o boleto no fim do mês, né? Só que é o contrário. A Selic é a mãe de todos os juros no Brasil. Ela define quanto rende o seu dinheiro guardado e quanto o banco vai te arrancar se você parcelar uma compra. Se você não entende como ela mexe com o seu bolso, você tá perdendo dinheiro todo mês sem perceber. E hoje você vai entender isso de vez.",
+      "data": {
+        "kicker": "O motor do seu dinheiro",
+        "title": "O que a SELIC faz com seu bolso",
+        "subtitle": "Como essa taxa decide se você enriquece ou se endivida no dia a dia"
+      }
+    },
+    {
+      "id": "selic-reuniao-copom",
+      "template": "counter",
+      "narration": "Segundo as notícias desta semana, o Comitê de Política Monetária abriu mais uma reunião sob expectativa do mercado em manter a Selic em treze vírgula setenta e cinco por cento ao ano. Olha que loucura esse número. Não faz muito tempo, essa taxa já esteve em apenas dois por cento ao ano. Mas por que essa gangorra acontece? Pensa comigo: a Selic funciona como o freio de mão do país. Quando a inflação sobe e tudo no mercado fica caro, o Banco Central aumenta os juros pra esfriar o consumo. Se fica caro pegar dinheiro emprestado, as pessoas compram menos e os preços são forçados a cair.",
+      "data": {
+        "label": "Taxa Selic em discussão no Copom",
+        "from": 2,
+        "to": 13.75,
+        "prefix": "",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Nível dos juros básicos discutido nas reuniões do Banco Central",
+        "badge": "SELIC"
+      }
+    },
+    {
+      "id": "selic-dois-lados-moeda",
+      "template": "split",
+      "narration": "E é aqui que mora o segredo que divide o Brasil em dois lados bem diferentes. De um lado da mesa, estão as pessoas que precisam de crédito ou vivem no rotativo. Pra quem tá endividado, Selic alta é um veneno puro: o cheque especial vira uma bola de neve e financiar um carro ou uma casa fica quase inviável. Só que, do outro lado, estão as pessoas que aprenderam a guardar dinheiro. Pra quem poupa, juros altos são uma mina de ouro. O seu dinheiro rende muito na renda fixa, com risco praticamente zero. A grande questão é: de que lado da mesa você tá sentado agora?",
+      "data": {
+        "left": {
+          "label": "Quem Pede Crédito",
+          "icon": "warning",
+          "points": [
+            "Cartão de crédito encarece",
+            "Empréstimos mais pesados",
+            "Financiamentos disparam"
+          ]
+        },
+        "right": {
+          "label": "Quem Poupa",
+          "icon": "growth",
+          "points": [
+            "Renda fixa rende muito mais",
+            "Tesouro Direto paga bem",
+            "Retorno alto sem correr risco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "selic-exemplo-carlos",
+      "template": "bars",
+      "narration": "Pra você sentir isso no bolso, pensa no caso do Carlos. Ele ralou o ano todo e conseguiu juntar dez mil reais. Como ele tinha receio de mexer com investimentos, deixou os dez mil parados na conta corrente. Com a taxa básica em mais de treze por cento ao ano, o banco do Carlos pegou essa grana dele emprestada de graça e lucrou mais de mil e trezentos reais aplicando no governo, enquanto o Carlos não ganhou nem um centavo furado. Se ele tivesse colocado numa aplicação simples atrelada à Selic, aquele lucro de mais de mil e trezentos reais teria ido direto pro bolso dele.",
+      "data": {
+        "title": "O caso do Carlos: R$ 10.000 após um ano",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Conta corrente",
+            "value": 10000,
+            "color": "red"
+          },
+          {
+            "label": "Poupança comum",
+            "value": 10617,
+            "color": "gold"
+          },
+          {
+            "label": "Renda fixa básica",
+            "value": 11375,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo ilustrativo com Selic em patamar elevado durante doze meses"
+      }
+    },
+    {
+      "id": "selic-misterio-poupanca",
+      "template": "list",
+      "narration": "Agora, você deve estar pensando: tudo bem, então é só eu botar meu dinheirinho na boa e velha poupança, certo? Errado! E aqui tá a maior armadilha de todas. Existe uma regra secreta na lei da poupança que quase ninguém conhece: quando a Selic ultrapassa oito e meio por cento ao ano, a poupança simplesmente trava o seu rendimento e começa a perder de lavada pra outras opções tão seguras quanto ela. Mas quanto você perde de verdade nessa brincadeira? E como colocar o seu dinheiro pra render o dobro sem correr risco nenhum? É isso que a gente vai calcular na ponta do lápis agora.",
+      "data": {
+        "title": "O que muda no seu bolso agora",
+        "items": [
+          "Dívidas ficam muito mais perigosas",
+          "Renda fixa rende acima da inflação",
+          "A regra oculta dos 8,5% ao ano"
+        ]
+      }
+    },
+    {
+      "id": "cena-regra-poupanca",
+      "template": "split",
+      "narration": "Olha só como a regra funciona de verdade. Desde dois mil e doze, a poupança tem duas marchas. Se a Selic tá baixa, em até oito e meio por cento ao ano, ela rende setenta por cento da Selic mais taxa referencial. Mas se a Selic passa desse teto, como acontece hoje segundo as notícias com a taxa mantida em treze vírgula setenta e cinco por cento, a poupança trava. Ela paga apenas meio por cento ao mês fixo mais taxa referencial. Isso dá cerca de seis vírgula dezessete por cento ao ano. Enquanto a taxa mãe da economia quase dobra, a sua poupança empaca no mesmo lugar.",
+      "data": {
+        "left": {
+          "label": "Selic até 8,5%",
+          "icon": "growth",
+          "points": [
+            "Rende 70% da Selic + TR",
+            "Acompanha as oscilações",
+            "Comum em juros baixos"
+          ]
+        },
+        "right": {
+          "label": "Selic acima de 8,5%",
+          "icon": "warning",
+          "points": [
+            "Trava em 0,5% ao mês + TR",
+            "Cerca de 6,17% ao ano",
+            "Perde de lavada pros juros"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-conta-dez-mil",
+      "template": "bars",
+      "narration": "Vamos colocar isso em números claros pra você ver a diferença na prática. Pensa no exemplo hipotético do Carlos, com aqueles dez mil reais guardados. Se ele deixar esse dinheiro na caderneta com a regra travada, em um ano a simulação mostra um ganho perto de seiscentos e cinquenta reais. Já numa aplicação conservadora que acompanhe a Selic de treze vírgula setenta e cinco por cento, mesmo considerando o desconto do imposto, a estimativa pode passar de mil e cem reais. É uma diferença de quase quinhentos reais apenas por entender como a regra funciona.",
+      "data": {
+        "title": "Simulação de R$ 10.000 em 1 ano",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Poupança tradicional",
+            "value": 650,
+            "color": "red"
+          },
+          {
+            "label": "Renda fixa atrelada",
+            "value": 1100,
+            "color": "green"
+          }
+        ],
+        "caption": "Valores líquidos estimados considerando Selic a 13,75% ao ano."
+      }
+    },
+    {
+      "id": "cena-efeito-tempo",
+      "template": "lineChart",
+      "narration": "E se a gente esticar essa simulação ao longo de três anos, o impacto acumulado chama ainda mais atenção. Repara no gráfico: o dinheiro na poupança sobe devagarzinho, parecendo uma escadinha cansada. Enquanto isso, uma opção conservadora que segue a Selic tende a aproveitar o efeito dos juros sobre juros no tempo. Nesse exemplo com números redondos, a diferença simulada entre as duas escolhas pode superar mil e quinhentos reais. Não é mágica nem promessa de ganho fácil, é simplesmente o efeito da matemática dos juros básicos.",
+      "data": {
+        "title": "Evolução simulada de R$ 10.000 no tempo",
+        "xLabels": [
+          "Hoje",
+          "Ano 1",
+          "Ano 2",
+          "Ano 3"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Poupança",
+            "color": "red",
+            "values": [
+              10000,
+              10650,
+              11340,
+              12080
+            ]
+          },
+          {
+            "label": "Renda Fixa Selic",
+            "color": "green",
+            "values": [
+              10000,
+              11100,
+              12320,
+              13680
+            ]
+          }
+        ],
+        "caption": "Simulação com números redondos para fins puramente ilustrativos."
+      }
+    },
+    {
+      "id": "cena-efeito-dividas",
+      "template": "counter",
+      "narration": "Agora, sabe qual é a outra ponta dessa história? É que a Selic alta beneficia quem guarda, mas pesa muito pra quem precisa tomar crédito. Toda vez que os juros básicos sobem ou ficam estacionados nas alturas, as taxas cobradas pelos bancos no cheque especial, no crediário e nos financiamentos sobem no mesmo embalo. Um valor emprestado que parecia pequeno vira uma bola de neve rapidinho. No rotativo do cartão, por exemplo, as taxas médias do mercado disparam e chegam a superar quatrocentos por cento ao ano.",
+      "data": {
+        "label": "Média de juros do cartão rotativo ao ano",
+        "from": 250,
+        "to": 440,
+        "suffix": "%",
+        "trend": "up",
+        "badge": "Atenção",
+        "caption": "Taxas médias bancárias aumentam rapidamente em ciclos de juros elevados."
+      }
+    },
+    {
+      "id": "cena-resolucao-duvida",
+      "template": "list",
+      "narration": "Lembra daquela dúvida do começo sobre buscar um retorno melhor sem complicação? A resposta é bem direta. Você não precisa inventar moda, nem entrar em especulação arriscada. Existem alternativas comuns de renda fixa tradicional que contam com proteção do governo federal ou com a cobertura das instituições financeiras para até duzentos e cinquenta mil reais. O nível de proteção é muito próximo ao da poupança, só que com rentabilidade que busca refletir a Selic. Só que muita gente ainda erra na hora de colocar isso em prática.",
+      "data": {
+        "title": "Como proteger o poder de compra do dinheiro",
+        "items": [
+          "Proteção similar ou superior à poupança",
+          "Acompanhamento mais próximo da Selic",
+          "Opções com resgate diário para emergências",
+          "Longe de especulação e promessas mirabolantes"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-erros",
+      "template": "split",
+      "narration": "E sabe qual é o primeiro tropeço? O extremo do medo ou da ganância. Muita gente deixa o dinheiro na conta corrente rendendo zero por pura inércia. Do outro lado, tem quem corre atrás de promessas mágicas que juram lucro fácil fora da realidade. Gente, isso não existe. O rendimento da renda fixa tradicional apenas acompanha a taxa básica da economia. Querer dobrar o patrimônio do dia pra noite é o caminho mais curto pra cair em armadilha.",
+      "data": {
+        "left": {
+          "label": "Inércia Total",
+          "icon": "warning",
+          "points": [
+            "Conta corrente zerada",
+            "Perda para a inflação",
+            "Dinheiro parado"
+          ]
+        },
+        "right": {
+          "label": "Ganância Cega",
+          "icon": "warning",
+          "points": [
+            "Promessas irreais",
+            "Busca de atalhos",
+            "Risco desnecessário"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-dividas",
+      "template": "bars",
+      "narration": "O segundo erro, e talvez o mais perigoso, é tentar investir carregando dívidas caras. Olha essa comparação no gráfico. Se você busca algo perto de dez ou doze por cento ao ano, mas tem parcelas no cheque especial ou no rotativo passando de duzentos por cento, a conta não fecha. É como tentar encher um balde furado. Em época de Selic alta, o mesmo juro que beneficia quem poupa é aquele que castiga pesado quem se endivida.",
+      "data": {
+        "title": "Juros ao Ano: Investir vs Endividar",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Renda Fixa Básica",
+            "value": 13,
+            "color": "green"
+          },
+          {
+            "label": "Empréstimo Pessoal",
+            "value": 55,
+            "color": "gold"
+          },
+          {
+            "label": "Rotativo Cartão",
+            "value": 250,
+            "color": "red"
+          }
+        ],
+        "caption": "Simulação ilustrativa: juros de dívidas costumam superar rendimentos."
+      }
+    },
+    {
+      "id": "cena-3-plano",
+      "template": "list",
+      "narration": "Por isso, anota um plano simples em três passos pra colocar em prática. Primeiro: estanque as dívidas caras. Renegocie o que puder e fuja do rotativo do cartão. Segundo: monte uma reserva para imprevistos com resgate diário e cobertura das instituições de até duzentos e cinquenta mil reais. Terceiro: crie o hábito de guardar todo mês, mesmo começando com trinta ou cinquenta reais. O segredo é a constância ao longo dos meses.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Eliminar dívidas com juros altos",
+          "2. Montar reserva com resgate rápido",
+          "3. Guardar com frequência mensal"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-reserva",
+      "template": "counter",
+      "narration": "E pra sentir a força do hábito, pensa nisso: guardando duzentos reais por mês com disciplina, você pode acumular ao longo do tempo uma reserva de dez mil reais ou mais. Esse colchão financeiro traz algo impagável: tranquilidade. Se a geladeira quebra ou surge um imprevisto de saúde, você não precisa se desesperar com empréstimo nem entrar no cheque especial. Você resolve à vista e segue com a vida nos trilhos.",
+      "data": {
+        "label": "Construção da Reserva de Emergência",
+        "from": 0,
+        "to": 10000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Exemplo de acumulação progressiva com aportes regulares.",
+        "badge": "Tranquilid"
+      }
+    },
+    {
+      "id": "cena-5-resumo",
+      "template": "split",
+      "narration": "Em resumo: a Selic mexe direto com a sua rotina. Quando ela está alta, financiar bens fica mais caro e comprar a prazo exige cautela redobrada para não virar bola de neve. Por outro lado, o momento pode ajudar a preservar o valor do dinheiro que você conseguiu poupar em aplicações tradicionais. Quem ignora isso perde poder de compra, mas quem entende essa engrenagem assume o controle do próprio orçamento.",
+      "data": {
+        "left": {
+          "label": "Para Quem Deve",
+          "icon": "warning",
+          "points": [
+            "Financiamentos caros",
+            "Parcelas mais pesadas",
+            "Cuidado redobrado"
+          ]
+        },
+        "right": {
+          "label": "Para Quem Poupa",
+          "icon": "growth",
+          "points": [
+            "Rendimentos atrativos",
+            "Preservação do poder de compra",
+            "Foco no longo prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-fechamento",
+      "template": "outro",
+      "narration": "Dinheiro parado perde valor todo dia, e conhecimento é o que faz a diferença. Agora me conta aqui nos comentários: onde você costuma guardar a sua reserva hoje? Quero ler sua resposta. E se esse conteúdo te ajudou a entender melhor a Selic, se inscreve no canal, porque toda semana tem vídeo direto ao ponto pra cuidar do seu bolso. Um abraço e até a próxima!",
+      "data": {
+        "title": "Assuma o controle do seu dinheiro",
+        "points": [
+          "Evite as dívidas com juros altos",
+          "Fortaleça a sua reserva de emergência",
+          "Comente: onde seu dinheiro tá hoje?"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

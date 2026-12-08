@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-08-selic-short",
+  "formato": "short",
+  "title": "Como a SELIC ALTA dobra seu rendimento sem correr risco",
+  "description": "Entenda de forma simples o que é a taxa Selic e como ela mexe nas suas dívidas e investimentos. Veja como aproveitar o momento de juros altos para fazer seu dinheiro render muito mais do que na poupança, com total segurança.",
+  "tags": [
+    "taxa selic",
+    "renda fixa",
+    "educacao financeira",
+    "investimentos",
+    "poupanca",
+    "cdi",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 118,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já reparou que todo mundo fala da Selic, mas quase ninguém explica como ela mexe no seu bolso? Fica comigo, porque entender isso vai te livrar de cair em armadilhas com o seu próprio dinheiro.",
+      "data": {
+        "kicker": "Economia descomplicada",
+        "title": "A taxa que manda no seu dinheiro",
+        "subtitle": "Como a Selic mexe no seu bolso todo dia"
+      }
+    },
+    {
+      "id": "cena-2-conceito",
+      "template": "split",
+      "narration": "Pensa na Selic como a taxa mãe de todo o país. É ela quem define se o dinheiro vai ficar mais caro ou mais barato pra circular entre os bancos, os comércios e você.",
+      "data": {
+        "left": {
+          "label": "Juros em alta",
+          "icon": "warning",
+          "points": [
+            "Crédito mais caro",
+            "Parcelas mais pesadas",
+            "Dívidas aceleram"
+          ]
+        },
+        "right": {
+          "label": "Controle",
+          "icon": "safe",
+          "points": [
+            "Freia o consumo",
+            "Segura a inflação",
+            "Equilibra os preços"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-taxa-atual",
+      "template": "counter",
+      "narration": "E olha só: segundo as notícias desta semana, o mercado prevê a Selic mantida em treze vírgula setenta e cinco por cento ao ano. Parece só número distante, né? Mas mexe em tudo.",
+      "data": {
+        "label": "Taxa Selic projetada",
+        "from": 2,
+        "to": 13.75,
+        "suffix": "% ao",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Segundo notícias desta semana",
+        "badge": "Copom"
+      }
+    },
+    {
+      "id": "cena-4-os-dois-lados",
+      "template": "split",
+      "narration": "A regra é direta: juros altos deixam qualquer financiamento, empréstimo ou fatura atrasada do cartão absurdamente mais caros. Pegar crédito agora custa uma fortuna.",
+      "data": {
+        "left": {
+          "label": "Para quem deve",
+          "icon": "warning",
+          "points": [
+            "Cartão rotativo perigoso",
+            "Empréstimos salgados",
+            "Juros contra você"
+          ]
+        },
+        "right": {
+          "label": "Para quem poupa",
+          "icon": "growth",
+          "points": [
+            "Renda fixa premiada",
+            "Retorno previsível",
+            "Juros a seu favor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-exemplo-carlos",
+      "template": "split",
+      "narration": "Imagina o Carlos, que precisou financiar cinco mil reais. Com juros altos, a taxa do banco explode e ele acaba pagando quase o dobro em parcelas sem nem sentir.",
+      "data": {
+        "left": {
+          "label": "Carlos no crédito",
+          "icon": "warning",
+          "points": [
+            "Pede R$ 5.000 no banco",
+            "Taxas disparam",
+            "Paga quase o dobro"
+          ]
+        },
+        "right": {
+          "label": "O perigo real",
+          "icon": "coin",
+          "points": [
+            "Bola de neve rápida",
+            "Compromete o salário",
+            "Custo oculto altíssimo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-exemplo-ana",
+      "template": "bars",
+      "narration": "Agora olha a Ana, com os mesmos cinco mil reais guardados. Deixar na poupança renderia uns trezentos reais num ano de exemplo. Já na renda fixa, o rendimento passa de seiscentos reais brutos.",
+      "data": {
+        "title": "Rendimento em 1 ano de R$ 5.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Poupança tradicional",
+            "value": 310,
+            "color": "red"
+          },
+          {
+            "label": "Renda fixa básica",
+            "value": 680,
+            "color": "green"
+          }
+        ],
+        "caption": "Valores ilustrativos brutos baseados na taxa atual"
+      }
+    },
+    {
+      "id": "cena-7-conclusao-pratica",
+      "template": "list",
+      "narration": "Percebeu a loucura? Quem tem dívida sangra dinheiro, mas quem investe vê a renda fixa render o dobro da poupança sem correr risco maluco. O segredo é estar do lado certo.",
+      "data": {
+        "title": "Como proteger seu bolso hoje",
+        "items": [
+          "Evite financiamentos e dívidas caras",
+          "Não deixe dinheiro parado na conta",
+          "Migre da poupança para a renda fixa"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Não seja quem sustenta o banco pagando juros altos: faça o dinheiro trabalhar pra você. Comenta aí: onde tá guardado o seu dinheiro hoje? E se isso te ajudou, se inscreve aí que toda semana tem mais.",
+      "data": {
+        "title": "Faça os juros\ntrabalharem para você",
+        "points": [
+          "Fuja do crédito caro",
+          "Aproveite a Selic na renda fixa"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
