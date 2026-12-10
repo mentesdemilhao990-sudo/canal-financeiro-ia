@@ -1,0 +1,159 @@
+{
+  "id": "2026-12-09-dividas-short",
+  "formato": "short",
+  "title": "Como quitar suas DÍVIDAS pagando bem MENOS",
+  "description": "Descubra o passo a passo prático para organizar suas contas e negociar pendências financeiras com grandes descontos. Aprenda a priorizar as dívidas certas, evitar armadilhas de juros e recuperar sua tranquilidade sem desespero.",
+  "tags": [
+    "sair das dividas",
+    "renegociar dividas",
+    "educacao financeira",
+    "limpar nome",
+    "planejamento financeiro",
+    "economia pessoal"
+  ],
+  "targetDurationSeconds": 112,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Sabe por que quase oitenta e dois por cento das famílias estão endividadas segundo as notícias? Não é só falta de grana, é pagar a conta errada primeiro. Fica comigo que eu te mostro o passo a passo pra sair do sufoco.",
+      "data": {
+        "kicker": "SAIA DO VERMELHO",
+        "title": "Quase 82% Endividados",
+        "subtitle": "O erro que faz você pagar juros sem fim"
+      }
+    },
+    {
+      "id": "cena-2-raiox",
+      "template": "list",
+      "narration": "O primeiro passo é o que muita gente pula: colocar cada dívida no papel. Anote quem é o credor, o saldo total e, principalmente, a taxa de juros de cada uma.",
+      "data": {
+        "title": "Passo 1: Raio-X das Contas",
+        "items": [
+          "Liste quem é o credor",
+          "Anote o valor total devido",
+          "Descubra a taxa de juros real"
+        ]
+      }
+    },
+    {
+      "id": "cena-3-prioridades",
+      "template": "split",
+      "narration": "Agora divide o jogo. Contas essenciais como luz e moradia são intocáveis. Já as dívidas de banco sem garantia vão direto pra fila da negociação estratégica.",
+      "data": {
+        "left": {
+          "label": "Essenciais",
+          "icon": "safe",
+          "points": [
+            "Luz e água",
+            "Moradia",
+            "Alimentação"
+          ]
+        },
+        "right": {
+          "label": "Negociáveis",
+          "icon": "warning",
+          "points": [
+            "Cartão de crédito",
+            "Cheque especial",
+            "Juros abusivos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-comparativo-juros",
+      "template": "bars",
+      "narration": "Repara na diferença: um consignado gira em vinte e cinco por cento ao ano, mas o cartão de crédito passa de quatrocentos por cento. É essa facada que devora seu salário.",
+      "data": {
+        "title": "Exemplo de juros anuais no Brasil",
+        "valueSuffix": "% a.a.",
+        "items": [
+          {
+            "label": "Consignado",
+            "value": 25,
+            "color": "green"
+          },
+          {
+            "label": "Empréstimo",
+            "value": 85,
+            "color": "gold"
+          },
+          {
+            "label": "Cartão de Crédito",
+            "value": 440,
+            "color": "red"
+          }
+        ],
+        "caption": "Valores ilustrativos baseados em médias de mercado"
+      }
+    },
+    {
+      "id": "cena-5-exemplo-pratico",
+      "template": "counter",
+      "narration": "Pensa no Marcos: devia cinco mil reais no cartão. Em vez de aceitar a primeira ligação de cobrança, ele esperou um feirão e quitou tudo à vista por mil e duzentos reais.",
+      "data": {
+        "label": "Exemplo de desconto em feirão",
+        "from": 5000,
+        "to": 1200,
+        "prefix": "R$ ",
+        "trend": "down",
+        "badge": "-76%",
+        "caption": "Dívidas antigas chegam a ter grandes abatimentos"
+      }
+    },
+    {
+      "id": "cena-6-logica-banco",
+      "template": "split",
+      "narration": "E sabe por que o banco aceita? Porque pra eles, receber uma parte é melhor do que não receber nada. Dívida atrasada perde valor na carteira de cobrança.",
+      "data": {
+        "left": {
+          "label": "O que o banco quer",
+          "icon": "coin",
+          "points": [
+            "Recuperar algum valor",
+            "Evitar prejuízo total",
+            "Limpar carteira"
+          ]
+        },
+        "right": {
+          "label": "Sua vantagem",
+          "icon": "growth",
+          "points": [
+            "Paciência na mesa",
+            "Proposta com desconto",
+            "Pagamento planejado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7-cuidados",
+      "template": "list",
+      "narration": "Mas atenção: só parcele se a parcela couber com folga no seu mês. Quebrar o acordo faz você perder o desconto e te joga de volta na estaca zero.",
+      "data": {
+        "title": "Regra de ouro do acordo",
+        "items": [
+          "Parcela que cabe no bolso",
+          "Nunca atrase a renegociação",
+          "Exija comprovante de quitação"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-fechamento",
+      "template": "outro",
+      "narration": "Dívida não se resolve com desespero, se resolve com método. Se isso te ajudou, se inscreve no canal que toda semana tem mais. Comenta aí: qual conta você vai negociar primeiro?",
+      "data": {
+        "title": "Saia das dívidas\ncom estratégia",
+        "points": [
+          "Priorize juros altos",
+          "Negocie com desconto",
+          "Proteja o seu orçamento"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

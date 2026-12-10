@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-09-dividas-longo",
+  "formato": "longo",
+  "title": "O MÉTODO para ZERAR suas dívidas mesmo ganhando pouco",
+  "description": "Quase 82% das famílias brasileiras estão endividadas hoje, mas a maioria tenta sair do vermelho do jeito errado. Descubra neste passo a passo como parar a bola de neve dos juros, organizar suas finanças e negociar com desconto real.",
+  "tags": [
+    "como sair das dividas",
+    "limpar o nome",
+    "negociar dividas",
+    "educação financeira",
+    "sair do rotativo",
+    "mente de milhao",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 638,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Se você sente que trabalha o mês inteiro só pra pagar boleto e ver o limite sumir, você não tá sozinho. Segundo as notícias desta semana, praticamente oitenta e dois por cento das famílias brasileiras estão endividadas. Ou seja: de cada dez pessoas na rua, oito tão no sufoco. Mas o pior não é dever. O pior é tentar sair do buraco usando as regras que o próprio banco criou pra te manter preso. Hoje você vai ver o método prático pra virar esse jogo, sem ilusão.",
+      "data": {
+        "kicker": "A REALIDADE BRASILEIRA",
+        "title": "SAIA DO VERMELHO",
+        "subtitle": "Como quebrar a armadilha das dívidas que pega 8 em cada 10 famílias"
+      }
+    },
+    {
+      "id": "cena-2-dados-cnc",
+      "template": "counter",
+      "narration": "Olha esse número divulgado pela Confederação Nacional do Comércio: quase oitenta e dois por cento. É o maior nível dos últimos meses. E sabe por quê? O custo de vida subiu e a primeira reação é passar o cartão. Só que o cartão de crédito não é aumento de salário. Quando você entra no rotativo, não pegou um empréstimo comum; caiu na taxa de juros mais pesada do país. E é bem aí que a armadilha começa a apertar.",
+      "data": {
+        "label": "Famílias com dívidas no Brasil",
+        "from": 75,
+        "to": 82,
+        "suffix": "%",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Dados recentes da CNC em novembro",
+        "badge": "RECORDE"
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "split",
+      "narration": "Pra ver isso na prática, pensa no Marcos. Ele ganha três mil reais por mês e sempre pagou tudo em dia. Um dia a geladeira pifou e o conserto ficou em mil reais. Sem reserva, ele passou no cartão. No mês seguinte apertou e ele pagou só o mínimo da fatura, pensando: mês que vem eu me ajeito. Sabe essa ilusão? Foi exatamente aí que a dívida começou a engolir o salário dele sem ele nem notar.",
+      "data": {
+        "left": {
+          "label": "Rotina do Marcos",
+          "icon": "safe",
+          "points": [
+            "Salário de R$ 3.000",
+            "Contas básicas em dia",
+            "Sem reserva para imprevistos"
+          ]
+        },
+        "right": {
+          "label": "O Imprevisto",
+          "icon": "warning",
+          "points": [
+            "Conserto de R$ 1.000",
+            "Pagamento do valor mínimo",
+            "Entrada no rotativo do cartão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-evolucao-divida",
+      "template": "bars",
+      "narration": "Olha a bola de neve. Aquela dívida de mil reais, em seis meses pagando só o mínimo, pulou pra três mil e duzentos reais no nosso exemplo. Mais do que o salário de um mês inteiro do Marcos! Ele não esbanjou nem comprou nada novo. Foi só o juro sobre juro devorando o dinheiro. O Marcos começou a perder o sono, achando que nunca mais teria paz financeira. Parece familiar pra você?",
+      "data": {
+        "title": "Evolução de dívida de R$ 1.000 no cartão",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mês 1 (Inicial)",
+            "value": 1000,
+            "color": "white"
+          },
+          {
+            "label": "Mês 3 (Mínimo)",
+            "value": 1800,
+            "color": "gold"
+          },
+          {
+            "label": "Mês 6 (Acúmulo)",
+            "value": 3200,
+            "color": "red"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de juros do rotativo acumulados"
+      }
+    },
+    {
+      "id": "cena-5-erros-iniciais",
+      "template": "list",
+      "narration": "No desespero, o Marcos cometeu dois erros clássicos: pegou cheque especial pra tapar o cartão e depois aceitou o primeiro acordo do banco por telefone, parcelando tudo em vinte e quatro vezes que dobravam o valor. Se você já fez isso, calma, não se culpe. O sistema joga com o seu medo. Mas tem uma ordem certa pra agir que devolve o controle pro seu bolso.",
+      "data": {
+        "title": "Os Erros Mais Comuns no Desespero",
+        "items": [
+          "Usar cheque especial para cobrir cartão",
+          "Aceitar o primeiro parcelamento por telefone",
+          "Tentar pagar tudo sem saber o valor real"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-gancho-parte-dois",
+      "template": "split",
+      "narration": "Agora vem o que ninguém te conta: tentar pagar tudo no impulso só piora as coisas. Existe um detalhe sobre como os bancos negociam dívidas antigas que pode render descontos de até noventa por cento, mas você precisa saber o momento certo. No próximo bloco, vamos abrir a conta: como listar suas dívidas, qual atacar primeiro e o que o Marcos fez pra estancar a sangria.",
+      "data": {
+        "left": {
+          "label": "Reação no Desespero",
+          "icon": "warning",
+          "points": [
+            "Pagar quem cobra mais alto",
+            "Comprometer a comida da casa",
+            "Trocar dívida sem estratégia"
+          ]
+        },
+        "right": {
+          "label": "Método Inteligente",
+          "icon": "chart",
+          "points": [
+            "Mapear custos e juros reais",
+            "Proteger o essencial primeiro",
+            "Negociar com descontos pesados"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-01-raio-x",
+      "template": "list",
+      "narration": "O primeiro passo que o Marcos deu não foi sair pagando no desespero. Foi sentar com papel e caneta pra fazer um raio-x do estrago. Ele anotou três coisas de cada conta: o valor total original, a taxa de juros e se a conta era essencial. Dívida essencial é água, luz e aluguel, o que corta sua vida se você não pagar. Já cartão e cheque especial são dívidas de consumo com juros abusivos. Quando ele viu tudo no papel, devia quatro mil e duzentos reais no total. Parece assustador, mas encarar o monstro de frente tira metade do medo. Sem esse mapa, você só atira no escuro.",
+      "data": {
+        "title": "Raio-X Financeiro",
+        "items": [
+          "1. Separar o essencial do supérfluo",
+          "2. Listar juros reais de cada contrato",
+          "3. Encarar o valor total sem ilusão"
+        ]
+      }
+    },
+    {
+      "id": "cena-02-juros-comparacao",
+      "template": "bars",
+      "narration": "Agora repara nisso: nem toda dívida tem o mesmo veneno. O Marcos queria pagar primeiro um empréstimo com um amigo que não cobrava juros, enquanto deixava rolar o rotativo do cartão e o limite da conta. Olha as taxas na tela. Enquanto um consignado ou empréstimo comum custa cerca de sessenta por cento ao ano, o cheque especial passa de cento e cinquenta por cento, e o rotativo do cartão explode passando de quatrocentos por cento ao ano. Pagar a dívida sem juros e deixar o cartão rolar é como tentar secar o chão com a torneira da pia aberta e jorrando água.",
+      "data": {
+        "title": "Juros Anuais Médios Estimados",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Consignado",
+            "value": 30,
+            "color": "green"
+          },
+          {
+            "label": "Empréstimo Pessoal",
+            "value": 60,
+            "color": "gold"
+          },
+          {
+            "label": "Cheque Especial",
+            "value": 150,
+            "color": "red"
+          },
+          {
+            "label": "Rotativo Cartão",
+            "value": 440,
+            "color": "red"
+          }
+        ],
+        "caption": "Valores ilustrativos para comparação de impacto financeiro"
+      }
+    },
+    {
+      "id": "cena-03-metodo-avalanche",
+      "template": "split",
+      "narration": "E como priorizar isso no dia a dia? Pensa comigo: se você tem quatrocentos reais sobrando e espalha cem reais pra cada dívida, você não quita nenhuma e os juros continuam engolindo seu salário. O Marcos adotou o método avalanche: garantiu as contas básicas de sobrevivência, parou de usar cartões e concentrou cada centavo sobrando pra atacar a dívida mais cara primeiro. Ao quitar o cheque especial de vez, aquele dinheiro que sumia todo mês em juros voltou pro bolso dele, criando fôlego pra liquidar o próximo boleto muito mais rápido.",
+      "data": {
+        "left": {
+          "label": "Pagar Picado",
+          "icon": "warning",
+          "points": [
+            "Espalha pouco dinheiro",
+            "Juros continuam correndo",
+            "Sensação de esforço inútil"
+          ]
+        },
+        "right": {
+          "label": "Método Focado",
+          "icon": "growth",
+          "points": [
+            "Mira na maior taxa",
+            "Estanca a sangria rápida",
+            "Libera renda pro mês seguinte"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-04-grafico-evolucao",
+      "template": "lineChart",
+      "narration": "Dá uma olhada no gráfico pra entender o poder dessa virada. Se o Marcos continuasse pagando só o mínimo do cartão e rolando o limite, a dívida de quatro mil e duzentos reais bateria quase dez mil reais em doze meses, sem ele comprar absolutamente nada novo. Já no método focado, direcionando quatrocentos reais por mês pras contas certas, a curva despenca mês a mês até zerar em menos de um ano. A conta fecha porque você para de alimentar o juro composto contra você. Não é mágica, é pura estratégia matemática.",
+      "data": {
+        "title": "Evolução da Dívida em 12 Meses",
+        "valuePrefix": "R$ ",
+        "xLabels": [
+          "Mês 1",
+          "Mês 4",
+          "Mês 8",
+          "Mês 12"
+        ],
+        "series": [
+          {
+            "label": "Pagando o Mínimo",
+            "color": "red",
+            "values": [
+              4200,
+              5600,
+              7500,
+              9800
+            ]
+          },
+          {
+            "label": "Método Estruturado",
+            "color": "green",
+            "values": [
+              4200,
+              2900,
+              1400,
+              0
+            ]
+          }
+        ],
+        "caption": "Simulação comparativa com base em amortização acelerada"
+      }
+    },
+    {
+      "id": "cena-05-negociacao-banco",
+      "template": "counter",
+      "narration": "Lembra daquela curiosidade que deixei no ar sobre os descontos de até noventa por cento? Chegou a hora da verdade. Depois de noventa a cento e oitenta dias sem pagamento, os bancos já lançam essa perda no balanço e vendem a cobrança ou entram em mutirões como os feirões de renegociação. Pra eles, receber o valor principal sem os juros abusivos é melhor do que não receber nada. O Marcos guardou quatrocentos reais e negociou uma fatura que estava em dois mil reais por exatamente esse valor à vista, quitando tudo sem pagar um centavo de juro inventado.",
+      "data": {
+        "label": "Valor Pago na Renegociação à Vista",
+        "from": 2000,
+        "to": 400,
+        "prefix": "R$ ",
+        "trend": "down",
+        "badge": "-80%",
+        "caption": "Exemplo real de desconto obtido em feirões oficiais"
+      }
+    },
+    {
+      "id": "p3-erros-comuns",
+      "template": "split",
+      "narration": "Mas olha só, nem tudo são flores nessa hora e muita gente cai em duas armadilhas pesadas. A primeira é aceitar a primeiríssima proposta que o banco faz por telefone. Eles ligam fingindo que tão te fazendo um super favor, mas jogam parcelas a perder de vista que, somadas, dão o triplo do valor original. O segundo erro clássico é assumir um acordo sem ter certeza absoluta de que a parcela cabe com folga no seu orçamento. Se você quebra um acordo de renegociação no meio do caminho, perde o desconto e volta exatamente pra estaca zero, só que ainda mais desanimado.",
+      "data": {
+        "left": {
+          "label": "Armadilha 1",
+          "icon": "warning",
+          "points": [
+            "Aceitar 1ª oferta por telefone",
+            "Parcelas a perder de vista",
+            "Pagar o triplo no final"
+          ]
+        },
+        "right": {
+          "label": "Armadilha 2",
+          "icon": "warning",
+          "points": [
+            "Acordo fora do orçamento",
+            "Quebra de renegociação",
+            "Volta imediata à estaca zero"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3-grafico-comparativo",
+      "template": "bars",
+      "narration": "Dá uma olhada nisso aqui pra entender o tamanho da cilada. O Marcos devia mil reais no início. Com os juros acumulados, o aplicativo mostrava dois mil e quatrocentos reais. Aí o banco ofereceu parcelar essa dívida em vinte e quatro vezes de cento e trinta e três reais. Parece baratinho por mês, né? Só que no total daria três mil e duzentos reais! Ele estaria pagando três vezes mais pela mesma pendência. Quando ele segurou a ansiedade, juntou dinheiro aos poucos e foi firme pra negociar a quitação à vista, fechou tudo por apenas quatrocentos reais. É por isso que ter paciência vale ouro.",
+      "data": {
+        "title": "Comparativo de Quitação (Exemplo)",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Dívida Inicial",
+            "value": 1000,
+            "color": "white"
+          },
+          {
+            "label": "Com Juros",
+            "value": 2400,
+            "color": "red"
+          },
+          {
+            "label": "Parcelamento",
+            "value": 3200,
+            "color": "gold"
+          },
+          {
+            "label": "Acordo à Vista",
+            "value": 400,
+            "color": "green"
+          }
+        ],
+        "caption": "Valores ilustrativos de renegociação com desconto"
+      }
+    },
+    {
+      "id": "p3-plano-pratico",
+      "template": "list",
+      "narration": "Pra você colocar a sua vida nos trilhos a partir de hoje, monta esse plano de quatro passos na sua cabeça. Passo um: raio-xis completo. Coloque cada centavo no papel, listando credor, taxa de juro e valor original. Passo dois: congele novos parcelamentos. Nada de cartão de crédito até tudo clarear. Passo três: crie a sua poupança da negociação. Guarde qualquer sobra, cinquenta ou cem reais, num cantinho seguro que você não mexa. E passo quatro: espere os mutirões e renegociações oficiais para ofertar o pagamento de uma vez só, exigindo desconto de verdade.",
+      "data": {
+        "title": "Plano Prático em 4 Passos",
+        "items": [
+          "1. Raio-X completo com credores e taxas",
+          "2. Congele novos parcelamentos no cartão",
+          "3. Crie a poupança da negociação",
+          "4. Aguarde feirões para quitar à vista"
+        ]
+      }
+    },
+    {
+      "id": "p3-resumo-mentalidade",
+      "template": "split",
+      "narration": "Se a gente puder resumir tudo o que conversamos até aqui em duas frases simples, seria assim: desespero alimenta o lucro dos juros, mas método devolve a sua paz. Você não precisa carregar a culpa de estar endividado quando oitenta e dois por cento dos brasileiros enfrentam o mesmo desafio. A diferença entre quem passa a vida no sufoco e quem se liberta de vez está em parar de tapar buraco com novos empréstimos e começar a jogar com estratégia. Você assume o controle da conversa, decide quando pode pagar e protege o seu sustento primeiro.",
+      "data": {
+        "left": {
+          "label": "Sem Método",
+          "icon": "warning",
+          "points": [
+            "Paga o mínimo do cartão",
+            "Pega empréstimo novo",
+            "Alimenta a bola de neve"
+          ]
+        },
+        "right": {
+          "label": "Com Método",
+          "icon": "growth",
+          "points": [
+            "Estanca os juros caros",
+            "Junta reserva de quitação",
+            "Negocia no momento certo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3-fechamento-outro",
+      "template": "outro",
+      "narration": "Agora quero muito ouvir a sua história. Qual é a dívida que mais tira o seu sono hoje: cartão de crédito, cheque especial ou empréstimo de banco? Deixa aqui nos comentários, porque trocar essa experiência ajuda todo mundo que tá na mesma luta. Lembra sempre: dívida não define quem você é, define apenas uma fase que você tem total capacidade de superar. Se esse passo a passo clareou a sua mente e te deu um rumo prático, se inscreve aí no canal que toda semana tem conversa reta pra te ajudar a cuidar melhor do seu dinheiro. Um abraço e até a próxima!",
+      "data": {
+        "title": "Sua virada financeira\ncomeça hoje",
+        "points": [
+          "Organize suas contas no papel",
+          "Junte para quitar à vista",
+          "Recupere sua tranquilidade"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

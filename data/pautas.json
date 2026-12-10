@@ -624,6 +624,28 @@
         "Como a SELIC ALTA dobra seu rendimento sem correr risco"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-09",
+      "tema": "dividas",
+      "nome": "Sair das dívidas",
+      "pontos": 11.4,
+      "manchetes": [
+        "Empresários com dívidas bancárias têm alternativas jurídicas - Portal Comunique-se",
+        "Caem endividamento e inadimplência do gaúcho, que está usando menos cartão de crédito - GZH",
+        "Endividamento das famílias brasileiras alcança 81,8% em novembro - Agência Brasil",
+        "Por que planos de estabilização da dívida falham? - Fundação Getulio Vargas",
+        "FMI cobra ajuste fiscal mais ambicioso do Brasil e faz alerta sobre dívida - VEJA"
+      ],
+      "episodios": [
+        "2026-12-09-dividas-longo",
+        "2026-12-09-dividas-short"
+      ],
+      "titulos": [
+        "O MÉTODO para ZERAR suas dívidas mesmo ganhando pouco",
+        "Como quitar suas DÍVIDAS pagando bem MENOS"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }
