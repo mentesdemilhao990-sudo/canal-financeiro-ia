@@ -646,6 +646,28 @@
         "Como quitar suas DÍVIDAS pagando bem MENOS"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-10",
+      "tema": "inflacao",
+      "nome": "Inflação",
+      "pontos": 10.8,
+      "manchetes": [
+        "Copom mantem Selic em 13,75% em meio à risco fiscal e inflação persistente - Bloomberg Línea Brasil",
+        "BC sugere Selic estável à frente com atividade fraca e IPCA alto, segundo economistas - Bloomberg Línea Brasil",
+        "2027 é um ano perdido para o Brasil, com baixo crescimento e alta inflação, diz Bank of America - Folha de S.Paulo",
+        "Copom mantém Selic em 13,75% ao ano e reforça cautela com a inflação - Portal do Agronegócio",
+        "Mercados repercutem Copom e Fed e acompanham inflação nos EUA nesta quinta - InfoMoney"
+      ],
+      "episodios": [
+        "2026-12-10-inflacao-longo",
+        "2026-12-10-inflacao-short"
+      ],
+      "titulos": [
+        "O IMPOSTO INVISÍVEL que encolhe seu carrinho no supermercado",
+        "Como a INFLAÇÃO devora seu DINHEIRO em 5 anos"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + gemini:gemini-flash-latest"
     }
   ]
 }

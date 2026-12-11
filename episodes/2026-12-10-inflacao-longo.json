@@ -1,0 +1,374 @@
+{
+  "id": "2026-12-10-inflacao-longo",
+  "formato": "longo",
+  "title": "O IMPOSTO INVISÍVEL que encolhe seu carrinho no supermercado",
+  "description": "Você já reparou que gasta o mesmo dinheiro de antes, mas sai do mercado com metade das sacolas? Entenda como a inflação corrói seu poder de compra em silêncio e o que você precisa saber para blindar o seu bolso.",
+  "tags": [
+    "inflação",
+    "poder de compra",
+    "educação financeira",
+    "supermercado",
+    "finanças pessoais",
+    "mente de milhão",
+    "economia básica"
+  ],
+  "targetDurationSeconds": 653,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você vai ao mercado com cem reais, compra quase nada e o troco mal dá pra um café. Não é impressão sua, nem culpa só do salário que não sobe. Tem um ladrão silencioso na sua carteira que você não vê, mas sente toda semana. Segundo as notícias desta semana, o Banco Central manteve a taxa Selic em treze vírgula setenta e cinco por cento ao ano por causa da inflação persistente. Mas você sabe quanto o seu dinheiro perdeu de força na prática? Fica comigo que hoje você vai entender tudo de forma simples.",
+      "data": {
+        "kicker": "O VILÃO DA SUA CARTEIRA",
+        "title": "Para Onde Foi Seu Dinheiro?",
+        "subtitle": "Por que o carrinho do mercado parece cada vez mais vazio"
+      }
+    },
+    {
+      "id": "cena-2-personagem-carlos",
+      "template": "counter",
+      "narration": "Pra entender esse estrago, pensa no Carlos. Ele ganha quatro mil reais por mês e é bem controlado. Cinco anos atrás, com essa mesma renda, ele pagava o aluguel, enchia o carrinho, pagava as contas e ainda sobrava um dinheirinho. Hoje, ganhando exatamente os mesmos quatro mil reais, a conta não fecha. O salário não caiu um centavo, mas a sensação é de um corte violento no bolso. Sabe por quê? Porque o valor do dinheiro não é o número na nota, mas o que ele consegue comprar.",
+      "data": {
+        "label": "Salário mensal do Carlos",
+        "from": 4000,
+        "to": 4000,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Mesmo número na conta, metade do poder de compra",
+        "badge": "ILUSÃO"
+      }
+    },
+    {
+      "id": "cena-3-carrinho-encolhendo",
+      "template": "bars",
+      "narration": "Olha só a conta no mercado do Carlos. Há poucos anos, uma compra básica do mês custava duzentos e cinquenta reais. Hoje, pros mesmos itens, arroz, feijão, café e produtos de limpeza, ele gasta quinhentos reais. Ele precisa do dobro pra levar as mesmas coisas. Só que a renda do trabalhador não dobrou. Quando os preços sobem mais rápido do que o ganho, você fica mais pobre trabalhando as mesmas horas. É por isso que você sente que corre numa esteira sem sair do lugar.",
+      "data": {
+        "title": "Custo da Mesma Cesta de Compras",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Compras há 5 anos",
+            "value": 250,
+            "color": "green"
+          },
+          {
+            "label": "Compras hoje",
+            "value": 500,
+            "color": "red"
+          }
+        ],
+        "caption": "Para levar o mesmo carrinho, você gasta o dobro"
+      }
+    },
+    {
+      "id": "cena-4-imposto-invisivel",
+      "template": "split",
+      "narration": "E aí vem o truque que quase ninguém percebe: a reduflação. Reparou no pacote de biscoito que tinha duzentos gramas e agora tem cento e sessenta? No sabão em pó menor e no chocolate mais fino? O preço na etiqueta parece igual, mas vem menos produto dentro. Isso é inflação pura disfarçada. Ninguém precisou assinar uma nova lei pra tirar dinheiro do seu bolso. A inflação age como um imposto invisível, cobrado direto no caixa sem você notar.",
+      "data": {
+        "left": {
+          "label": "Preço na Etiqueta",
+          "icon": "warning",
+          "points": [
+            "Preço sobe no caixa",
+            "Mesma embalagem",
+            "Pesa na hora de pagar"
+          ]
+        },
+        "right": {
+          "label": "Reduflação Oculta",
+          "icon": "coin",
+          "points": [
+            "Preço parece mantido",
+            "Menos produto no pacote",
+            "Prejuízo imperceptível"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-linha-tempo",
+      "template": "lineChart",
+      "narration": "Agora repara numa coisa ainda mais assustadora. Se você pegar mil reais e guardar numa gaveta por dez anos, daqui a dez anos você ainda tem as mesmas notas. Só que aquele dinheiro não vai comprar nem metade do que comprava antes. O dinheiro parado derrete no silêncio. E aqui entra a dúvida que pega todo mundo desprevenido: onde a maioria guarda as economias achando que está segura, mas está na realidade perdendo feio pros preços?",
+      "data": {
+        "title": "Poder de Compra Real de R$ 1.000 Parados",
+        "xLabels": [
+          "Ano 1",
+          "Ano 3",
+          "Ano 5",
+          "Ano 7",
+          "Ano 10"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Poder Real de Compra",
+            "color": "red",
+            "values": [
+              1000,
+              850,
+              720,
+              610,
+              500
+            ]
+          }
+        ],
+        "caption": "O dinheiro não sumiu, mas as compras caíram pela metade"
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-aberto",
+      "template": "list",
+      "narration": "Pensa comigo: deixar na poupança protege de verdade contra a inflação? Ou existe um jeito muito mais inteligente de fazer o seu suor render acima do custo do mercado, mesmo com pouco? Tem um mecanismo simples que blinda o patrimônio e está disponível pra qualquer brasileiro. Na próxima parte, a gente vai colocar as contas na tela pra você ver como virar esse jogo de vez.",
+      "data": {
+        "title": "As Dúvidas Que Vamos Destrinchar",
+        "items": [
+          "A poupança realmente protege contra a alta de",
+          "A conta real do dinheiro rendendo contra a",
+          "O mecanismo simples para proteger o poder de"
+        ]
+      }
+    },
+    {
+      "id": "cena-poupanca-ilusao",
+      "template": "split",
+      "narration": "Muita gente corre pra poupança achando que tá protegendo o dinheiro da inflação. Mas olha a realidade. Quando a inflação sobe, os preços sobem junto. A caderneta até rende uns trocados no fim do mês, só que quase sempre empata ou perde pro aumento do custo de vida. Você olha o extrato e vê o número subindo, mas no caixa do mercado aquele mesmo dinheiro compra menos coisas que um ano atrás. Essa é a ilusão que confunde muita gente.",
+      "data": {
+        "left": {
+          "label": "Ilusão na Conta",
+          "icon": "piggy",
+          "points": [
+            "Saldo nominal sobe",
+            "Falsa sensação de lucro",
+            "Rendimento limitado"
+          ]
+        },
+        "right": {
+          "label": "Realidade no Caixa",
+          "icon": "warning",
+          "points": [
+            "Preços sobem mais",
+            "Carrinho encolhe",
+            "Poder de compra cai"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-conta-na-tela",
+      "template": "bars",
+      "narration": "Pra ver isso na ponta do lápis, pensa numa aplicação hipotética de dez mil reais por um ano. Digamos que a inflação fique em seis por cento. Se o dinheiro render esses mesmos seis por cento, o ganho real foi zero. Agora, se esse valor estivesse numa aplicação que repõe a inflação mais uma taxa combinada de seis por cento, você terminaria o ano com onze mil e duzentos reais de saldo bruto. É uma ilustração pra você ver como a lógica funciona.",
+      "data": {
+        "title": "Simulação em 1 ano (R$ 10.000)",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Parado em Casa",
+            "value": 10000,
+            "color": "red"
+          },
+          {
+            "label": "Poupança (Ganho Zero)",
+            "value": 10600,
+            "color": "gold"
+          },
+          {
+            "label": "Com Ganho Acima",
+            "value": 11236,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo didático ilustrativo com inflação a 6% ao ano."
+      }
+    },
+    {
+      "id": "cena-grafico-tempo",
+      "template": "lineChart",
+      "narration": "E aí vem o que quase ninguém repara: o tempo amplia essa diferença. Em um ano parece pouca coisa. Mas olha o que acontece em cinco anos num exemplo simulado. O dinheiro parado ou rendendo mixaria vai ficando pra trás. Enquanto a inflação acumulada corrói o poder de compra de quem não se mexe, uma aplicação com rendimento acima da inflação busca preservar o valor lá na frente. No gráfico dá pra ver bem essa distância aumentando.",
+      "data": {
+        "title": "Poder de Compra em 5 Anos (R$ 10.000)",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Simulação com Ganho Real",
+            "color": "green",
+            "values": [
+              11200,
+              12500,
+              14000,
+              15700,
+              17600
+            ]
+          },
+          {
+            "label": "Simulação sem Proteção",
+            "color": "red",
+            "values": [
+              9400,
+              8800,
+              8300,
+              7800,
+              7300
+            ]
+          }
+        ],
+        "caption": "Exemplo simulado comparando correção hipotética da inflação."
+      }
+    },
+    {
+      "id": "cena-conceito-juro-real",
+      "template": "counter",
+      "narration": "O conceito central aqui se chama juro real. Sabe o que significa? É o quanto o seu dinheiro rende DEPOIS de descontar toda a subida dos preços. Se a inflação foi de cinco por cento e o investimento rendeu dez por cento no total, o seu ganho de fato não foi dez. O ganho real foi de aproximadamente cinco por cento. É apenas esse pedaço que passa da inflação que realmente protege o seu poder de compra com o passar do tempo.",
+      "data": {
+        "label": "Cálculo do Ganho Real Estimado",
+        "from": 10,
+        "to": 5,
+        "suffix": "%",
+        "trend": "down",
+        "caption": "Rendimento bruto de 10% menos 5% de inflação no exemplo.",
+        "badge": "Ganho Real"
+      }
+    },
+    {
+      "id": "cena-revelacao-mecanismo",
+      "template": "list",
+      "narration": "E lembra da curiosidade que deixei no ar? Que mecanismo é esse que ajuda a defender o patrimônio? São os investimentos atrelados à inflação, como títulos que seguem o IPCA mais uma taxa combinada. Nessa estrutura, a proposta é repor a inflação oficial do período e somar uma taxa prefixada se levado até o vencimento. Se os preços do mercado sobem no período, a correção do título acompanha esse índice oficial.",
+      "data": {
+        "title": "Como Funciona a Estrutura IPCA+",
+        "items": [
+          "Repõe o índice oficial de inflação",
+          "Soma uma taxa prefixada no prazo",
+          "Foco em manter poder de compra",
+          "Acessível em valores baixos"
+        ]
+      }
+    },
+    {
+      "id": "cena-transicao-pratica",
+      "template": "split",
+      "narration": "Percebe a virada de chave? Em vez de só lamentar o preço do carrinho subindo, você entende que suas reservas precisam buscar um rendimento acima do custo de vida. Mas atenção: nenhum investimento é mágico e existem regras bem específicas sobre prazos e oscilações do mercado. Se você saca na hora errada, pode até ter perdas. E são justamente esses erros comuns que a gente vai desvendar agora na sequência.",
+      "data": {
+        "left": {
+          "label": "Sem Estratégia",
+          "icon": "warning",
+          "points": [
+            "Dinheiro perde valor",
+            "Poder de compra encolhe",
+            "Prejuízo silencioso"
+          ]
+        },
+        "right": {
+          "label": "Com Estratégia",
+          "icon": "growth",
+          "points": [
+            "Busca ganho real",
+            "Foco no longo prazo",
+            "Proteção contra alta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erros-mais-comuns",
+      "template": "list",
+      "narration": "O primeiro grande erro é o desespero de tentar se defender da inflação caindo em promessas milagrosas. Quando os preços sobem rápido, muita gente se ilude com ofertas mirabolantes de lucro fácil todo mês. Isso simplesmente não existe. O segundo erro é aplicar todo o dinheiro num papel de prazo longo, mas precisar da grana no mês seguinte. Se você resgata antes da data combinada, a oscilação do mercado pode te fazer perder dinheiro. E o terceiro erro é esquecer das taxas e dos impostos, que corroem boa parte do seu ganho real sem você nem perceber.",
+      "data": {
+        "title": "Erros comuns ao tentar se proteger",
+        "items": [
+          "Acreditar em promessas de ganhos fáceis",
+          "Resgatar antes do prazo com oscilação",
+          "Ignorar taxas altas e impostos no caminho"
+        ]
+      }
+    },
+    {
+      "id": "comparativo-prazos",
+      "template": "split",
+      "narration": "Olha só a diferença prática entre essas duas estratégias. Quem pensa no curto prazo precisa priorizar estabilidade e resgate imediato. É a reserva de emergência, aquele valor pra imprevistos, que precisa estar disponível de um dia pro outro com alta previsibilidade. Já quem pensa no futuro, daqui a cinco ou dez anos, pode avaliar prazos mais longos atrelados à inflação. Se você leva o título até o vencimento, recebe a taxa contratada para aquele período. O perigo nunca foi o investimento em si, mas sim misturar o dinheiro do aluguel com a reserva do futuro.",
+      "data": {
+        "left": {
+          "label": "Curto Prazo",
+          "icon": "safe",
+          "points": [
+            "Foco total em liquidez diária",
+            "Alta previsibilidade do saldo",
+            "Reserva para imprevistos do mês"
+          ]
+        },
+        "right": {
+          "label": "Longo Prazo",
+          "icon": "growth",
+          "points": [
+            "Busca de juro real acima da inflação",
+            "Retorno contratado no vencimento",
+            "Objetivos para daqui a vários anos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "grafico-poder-compra",
+      "template": "bars",
+      "narration": "Pra enxergar o tamanho dessa diferença na prática, pensa num exemplo hipotético de dez anos com dez mil reais. Se a inflação média for de cinco por cento ao ano e esse dinheiro ficar parado na conta corrente, o seu poder de compra cai quase pela metade, valendo perto de seis mil e cem reais em termos reais. Agora, se esse mesmo valor render a inflação mais cinco por cento de juro real todo ano, o seu poder de compra não só se preserva, como praticamente dobra no período, chegando a mais de dezesseis mil reais de valor real. É essa a força de colocar o tempo pra trabalhar a seu favor.",
+      "data": {
+        "title": "Poder de compra real em 10 anos",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Dinheiro parado",
+            "value": 6100,
+            "color": "red"
+          },
+          {
+            "label": "Poupança média",
+            "value": 9200,
+            "color": "gold"
+          },
+          {
+            "label": "Inflação + 5% real",
+            "value": 16300,
+            "color": "green"
+          }
+        ],
+        "caption": "Simulação hipotética com valor inicial de R$ 10.000"
+      }
+    },
+    {
+      "id": "passo-a-passo-protecao",
+      "template": "list",
+      "narration": "E pra colocar a casa em ordem a partir de hoje, você só precisa de um plano simples em três passos. Primeiro passo: monte sua reserva básica em aplicações com liquidez diária e foco em estabilidade, pra você não se endividar em emergências. Segundo passo: comece a destinar uma parte das sobras mensais para títulos que busquem inflação mais uma taxa prefixada, sempre respeitando a data de vencimento. Terceiro passo: revise sua rotina de compras, pesquisando alternativas e marcas no supermercado, porque economizar no carrinho é o primeiro rendimento que entra no seu bolso.",
+      "data": {
+        "title": "Plano prático em 3 passos",
+        "items": [
+          "1. Reserva estável com liquidez diária",
+          "2. Títulos com juro real para o longo prazo",
+          "3. Controle de compras e substituição no mercado"
+        ]
+      }
+    },
+    {
+      "id": "fechamento-resumo",
+      "template": "outro",
+      "narration": "Em resumo: a inflação é silenciosa e encolhe o seu poder de compra todos os dias se você ficar de braços cruzados. A saída não envolve mágica nem promessas milagrosas, envolve método: buscar estabilidade no curto prazo e rentabilidade real no longo prazo. Agora me conta aqui embaixo nos comentários: você já sentiu seu carrinho encolher neste ano? Qual foi o item que mais subiu na sua cidade? Deixa seu comentário aí, e se esse conteúdo te ajudou a enxergar as coisas com mais clareza, se inscreve aí no canal porque toda semana tem vídeo novo pra te ajudar a cuidar do seu dinheiro.",
+      "data": {
+        "title": "Proteja seu bolso\nda inflação",
+        "points": [
+          "Dinheiro parado perde valor real todo dia",
+          "Busque sempre rentabilidade com ganho real",
+          "Respeite os prazos dos seus objetivos"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

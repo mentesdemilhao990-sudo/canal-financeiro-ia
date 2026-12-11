@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-10-inflacao-short",
+  "formato": "short",
+  "title": "Como a INFLAÇÃO devora seu DINHEIRO em 5 anos",
+  "description": "Você sente que trabalha o mesmo tanto, mas o salário compra cada vez menos no mercado? Entenda como a inflação corrói seu poder de compra em silêncio e descubra como proteger o seu dinheiro de forma simples.",
+  "tags": [
+    "inflacao",
+    "poder de compra",
+    "educacao financeira",
+    "financas pessoais",
+    "renda fixa",
+    "ipca",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 126,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você sente que ganha a mesma coisa, mas a sacola do mercado vem cada vez mais vazia? Seu dinheiro tá encolhendo em silêncio. Fica comigo que eu vou te mostrar essa conta e como se defender.",
+      "data": {
+        "kicker": "O LADRÃO SILENCIOSO",
+        "title": "Seu dinheiro tá valendo MENOS?",
+        "subtitle": "Entenda por que a conta do mercado só aumenta todo mês"
+      }
+    },
+    {
+      "id": "cena-2-split",
+      "template": "split",
+      "narration": "Pensa comigo: a inflação não é só o preço subir. É a sua nota perdendo poder. Anos atrás, cem reais enchiam um carrinho. Hoje, essa mesma nota mal cobre o básico da semana. A nota é igual, o valor sumiu.",
+      "data": {
+        "left": {
+          "label": "10 Anos Atrás",
+          "icon": "piggy",
+          "points": [
+            "R$ 100 enchia o carrinho",
+            "Preços mais previsíveis"
+          ]
+        },
+        "right": {
+          "label": "Hoje",
+          "icon": "warning",
+          "points": [
+            "R$ 100 mal dá pro básico",
+            "Mesma nota, menos sacolas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-counter",
+      "template": "counter",
+      "narration": "Imagina o Marcos. Ele guardou mil reais na gaveta por cinco anos. Com uma inflação ilustrativa de seis por cento ao ano, hoje esse valor compra o equivalente a só setecentos e quarenta reais.",
+      "data": {
+        "label": "Poder de compra de R$ 1.000 em 5 anos",
+        "from": 1000,
+        "to": 740,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Exemplo ilustrativo com inflação de 6% ao ano",
+        "badge": "-26%"
+      }
+    },
+    {
+      "id": "cena-4-bars",
+      "template": "bars",
+      "narration": "Olha o estrago: o Marcos ainda tem a mesma nota na mão, mas perdeu mais de um quarto do poder de compra! Dinheiro parado apodrece sem ninguém encostar nele. Só eu acho isso um absurdo?",
+      "data": {
+        "title": "R$ 1.000 após 5 anos na gaveta",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Valor nominal",
+            "value": 1000,
+            "color": "white"
+          },
+          {
+            "label": "Poder real de compra",
+            "value": 740,
+            "color": "red"
+          }
+        ],
+        "caption": "A inflação comeu 26% do seu poder de compra"
+      }
+    },
+    {
+      "id": "cena-5-linechart",
+      "template": "lineChart",
+      "narration": "E em dez anos a perda passa de quarenta por cento. As notícias desta semana mostram juros altos pra tentar conter a inflação. Deixar dinheiro parado na conta é perder feio dessa conta.",
+      "data": {
+        "title": "Queda do poder de compra de R$ 1.000",
+        "xLabels": [
+          "Ano 0",
+          "Ano 3",
+          "Ano 5",
+          "Ano 10"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Poder de compra real",
+            "color": "red",
+            "values": [
+              1000,
+              840,
+              740,
+              550
+            ]
+          }
+        ],
+        "caption": "Com 6% de inflação anual, metade do valor vai embora"
+      }
+    },
+    {
+      "id": "cena-6-split",
+      "template": "split",
+      "narration": "Repara só: quem gasta tudo ou deixa na gaveta vê o padrão de vida despencar. Já quem investe em opções seguras que pagam a inflação mais uma taxa, consegue proteger cada centavo do salário.",
+      "data": {
+        "left": {
+          "label": "Dinheiro parado",
+          "icon": "warning",
+          "points": [
+            "Perde poder de compra",
+            "Salário rende menos",
+            "Custo de vida engole"
+          ]
+        },
+        "right": {
+          "label": "Dinheiro protegido",
+          "icon": "growth",
+          "points": [
+            "Repõe a inflação",
+            "Ganha rendimento real",
+            "Preserva patrimônio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7-list",
+      "template": "list",
+      "narration": "Pra se proteger, faça duas coisas simples: tire a reserva da conta corrente e busque títulos seguros que rendam acima da inflação. Assim seu poder de compra continua firme ao longo dos anos.",
+      "data": {
+        "title": "Como proteger seu dinheiro",
+        "items": [
+          "1. Tirar a reserva da conta corrente",
+          "2. Buscar opções indexadas à inflação",
+          "3. Revisar gastos antes que aumentem"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Defender seu dinheiro é defender o seu suor. Se isso te ajudou, se inscreve aí que toda semana tem mais. E comenta aí embaixo: o que você mais sentiu subir de preço no mercado esse ano?",
+      "data": {
+        "title": "Proteja seu poder\nde compra!",
+        "points": [
+          "Dinheiro parado perde valor todo dia",
+          "Busque proteção contra a inflação",
+          "Defenda o seu esforço"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
