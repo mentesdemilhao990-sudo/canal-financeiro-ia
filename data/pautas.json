@@ -668,6 +668,27 @@
         "Como a INFLAÇÃO devora seu DINHEIRO em 5 anos"
       ],
       "modelo": "gemini:gemini-3.8-flash + gemini:gemini-flash-latest"
+    },
+    {
+      "data": "2026-12-11",
+      "tema": "salario-minimo",
+      "nome": "Salário mínimo e poder de compra",
+      "pontos": 11,
+      "manchetes": [
+        "Como é calculado o salário mínimo? Entenda as regras que definem o reajuste anual - VEJA",
+        "Salário mínimo pode subir para R$ 1.743 em 2027; entenda o cálculo - Times Brasil | CNBC",
+        "Salário mínimo deve chegar a R$1.743 em 2027; entenda o cálculo - Estadão",
+        "Novo salário mínimo de 2027 é confirmado com aumento acima da inflação - Revista Fórum"
+      ],
+      "episodios": [
+        "2026-12-11-salario-minimo-longo",
+        "2026-12-11-salario-minimo-short"
+      ],
+      "titulos": [
+        "SALÁRIO MÍNIMO sobe, mas por que seu CARRINHO encolhe?",
+        "Como ORGANIZAR seu DINHEIRO ganhando um salário mínimo"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

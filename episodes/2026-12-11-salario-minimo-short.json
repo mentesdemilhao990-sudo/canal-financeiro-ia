@@ -1,0 +1,162 @@
+{
+  "id": "2026-12-11-salario-minimo-short",
+  "formato": "short",
+  "title": "Como ORGANIZAR seu DINHEIRO ganhando um salário mínimo",
+  "description": "O salário mínimo sobe, mas o custo de vida parece subir ainda mais rápido. Descubra a regra simples das 3 gavetas para organizar as finanças quando a renda é apertada e pare de passar aperto antes do fim do mês.",
+  "tags": [
+    "salário mínimo",
+    "educação financeira",
+    "organizar dinheiro",
+    "renda apertada",
+    "economizar dinheiro",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 117,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Saiu nas notícias que o salário mínimo pode chegar a mil setecentos e quarenta e três reais até dois mil e vinte e sete. Só que quando o salário sobe, parece que o custo de vida sobe antes, né?",
+      "data": {
+        "kicker": "RENDA APERTADA",
+        "title": "Salário Mínimo e Fim do Mês",
+        "subtitle": "Como fazer o dinheiro durar até o dia trinta"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "counter",
+      "narration": "Segundo as notícias desta semana, essa previsão depende da inflação e da economia. Só que esperar por aumento não paga o boleto de amanhã. A mudança real começa na forma como você gasta hoje.",
+      "data": {
+        "label": "Projeção do salário mínimo até 2027",
+        "from": 1412,
+        "to": 1743,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Segundo projeções econômicas recentes",
+        "badge": "Notícia"
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "split",
+      "narration": "Pensa comigo no Carlos. Ele ganha um salário mínimo e gasta no improviso: paga a conta que vence primeiro e torce pra sobrar algo no fim do mês. O resultado? O dinheiro some no dia dez.",
+      "data": {
+        "left": {
+          "label": "No Improviso",
+          "icon": "warning",
+          "points": [
+            "Paga o que vence primeiro",
+            "Não sabe pra onde o dinheiro vai",
+            "Conta zera antes do dia dez"
+          ]
+        },
+        "right": {
+          "label": "Com Método",
+          "icon": "safe",
+          "points": [
+            "Divide antes de gastar",
+            "Cria teto para despesas",
+            "Garante o mês inteiro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "A virada acontece quando dividimos a grana em três partes: setenta por cento pro essencial, vinte por cento pra dívidas ou reserva de emergência, e dez por cento pra você respirar.",
+      "data": {
+        "title": "A Regra das Três Gavetas",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Básico essencial",
+            "value": 70,
+            "color": "gold"
+          },
+          {
+            "label": "Reserva ou dívidas",
+            "value": 20,
+            "color": "green"
+          },
+          {
+            "label": "Gastos livres",
+            "value": 10,
+            "color": "white"
+          }
+        ],
+        "caption": "Divisão ideal para orçamentos justos"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "list",
+      "narration": "Se o essencial passar de setenta por cento, o alarme tem que tocar. É hora de caçar desperdícios: pesquisar marcas no mercado, economizar energia e renegociar pacotes de celular.",
+      "data": {
+        "title": "Como Proteger o Básico",
+        "items": [
+          "Trocar marcas caras no supermercado",
+          "Cortar gastos invisíveis de luz e água",
+          "Renegociar planos de celular e internet"
+        ]
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "counter",
+      "narration": "Parece pouco, mas guardar trinta ou cinquenta reais todo mês cria um colchão que te livra de entrar no cheque especial quando um remédio aperta ou o botijão de gás acaba.",
+      "data": {
+        "label": "Economia mensal em pequenos ajustes",
+        "from": 0,
+        "to": 50,
+        "prefix": "R$ ",
+        "suffix": "/mês",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Soma R$ 600 no ano para emergências",
+        "badge": "Reserva"
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "split",
+      "narration": "Controlar dinheiro com renda apertada não é deixar de viver, é decidir o destino de cada centavo em vez de ficar se perguntando pra onde ele foi embora sem você nem ver.",
+      "data": {
+        "left": {
+          "label": "Sem Direção",
+          "icon": "warning",
+          "points": [
+            "Fuga para juros e rotativo",
+            "Insegurança constante",
+            "Sensação de aperto eterno"
+          ]
+        },
+        "right": {
+          "label": "Com Destino",
+          "icon": "growth",
+          "points": [
+            "Gastos com limite prévio",
+            "Proteção contra imprevistos",
+            "Clareza e tranquilidade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Comenta aí: como tá a divisão do seu salário hoje? E se esse vídeo abriu seus olhos, se inscreve aí no canal que toda semana tem conversa sincera sobre dinheiro.",
+      "data": {
+        "title": "O segredo não é quanto entra,\né como você organiza.",
+        "points": [
+          "Separe o básico no início do mês",
+          "Guarde mesmo que pareça pouco"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

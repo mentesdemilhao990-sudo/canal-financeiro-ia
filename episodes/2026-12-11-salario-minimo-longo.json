@@ -1,0 +1,346 @@
+{
+  "id": "2026-12-11-salario-minimo-longo",
+  "formato": "longo",
+  "title": "SALÁRIO MÍNIMO sobe, mas por que seu CARRINHO encolhe?",
+  "description": "Você já teve a sensação de que o salário mínimo sobe na carteira, mas na hora de passar no caixa do supermercado o dinheiro parece comprar menos do que antes? Neste vídeo, vamos desvendar como organizar o orçamento com a renda apertada e virar esse jogo.",
+  "tags": [
+    "salario minimo",
+    "poder de compra",
+    "educacao financeira",
+    "orcamento familiar",
+    "organizacao financeira",
+    "como economizar",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 651,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-abertura",
+      "template": "hook",
+      "narration": "Você já reparou que toda vez que o salário mínimo sobe, parece que o pacote de café, o litro de leite e o quilo do arroz sobem duas vezes mais rápido? Segundo as notícias desta semana, o salário mínimo pode chegar a mil setecentos e quarenta e três reais até dois mil e vinte e sete por causa das regras de reajuste. Parece um bom salto, né? Mas deixa eu te fazer uma pergunta bem sincera: quando o dinheiro cai na conta, você sente mesmo que a sua vida melhorou ou parece que o carrinho do supermercado só encolhe a cada ano?",
+      "data": {
+        "kicker": "PODER DE COMPRA REAL",
+        "title": "Salário sobe, carrinho encolhe",
+        "subtitle": "Por que o dinheiro no papel parece não acompanhar a vida real?"
+      }
+    },
+    {
+      "id": "cena-2-ilusao-nominal",
+      "template": "split",
+      "narration": "Essa sensação não é coisa da sua cabeça. Tem uma diferença brutal entre ter mais cédulas na mão e ter capacidade real de encher a despensa. Quando o piso sobe no papel, a maioria das pessoas comemora, achando que agora vai sobrar uma folga. Só que as contas essenciais de água, luz, gás e comida não esperam nem um mês para ajustar a tabela. E aí vem a parte que ninguém te conta: o aumento muitas vezes só cobre o buraco que a alta dos preços já cavou nos doze meses anteriores.",
+      "data": {
+        "left": {
+          "label": "O que você vê",
+          "icon": "coin",
+          "points": [
+            "Valor maior no extrato",
+            "Sensação de alívio temporário",
+            "Promessa de folga no mês"
+          ]
+        },
+        "right": {
+          "label": "O que acontece",
+          "icon": "warning",
+          "points": [
+            "Mercado já remarcou preços",
+            "Contas básicas subiram antes",
+            "Poder de compra continua igual"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "counter",
+      "narration": "Pensa comigo no caso do Marcos. Ele trabalha como estoquista e recebe hoje um salário mínimo limpo na conta, perto de mil e quatrocentos reais por mês. No último reajuste, o salário dele subiu cerca de cem reais. No primeiro dia do mês, o Marcos pensou: caramba, finalmente vou conseguir guardar cinquenta reais e trocar o meu tênis surrado. Mas repara numa coisa impressionante que aconteceu no primeiro sábado do mês quando ele pisou no mercado para fazer a compra básica do mês.",
+      "data": {
+        "label": "Gasto com alimentação essencial",
+        "from": 600,
+        "to": 780,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "A mesma cesta de itens básicos ficou mais pesada no bolso do Marcos",
+        "badge": "Subiu"
+      }
+    },
+    {
+      "id": "cena-4-orcamento-apertado",
+      "template": "bars",
+      "narration": "Aquela mesma compra de itens básicos que antes custava seiscentos reais pulou para quase oitocentos reais. Só na alimentação e nos produtos de limpeza foram embora quase duzentos reais a mais. Quando o Marcos somou quatrocentos reais de aluguel compartilhado, duzentos reais entre condução e luz, adivinha só o que sobrou dos cem reais de aumento? Sobrou zero. Na verdade, faltou dinheiro antes do dia vinte. E sabe por que isso acontece com milhões de brasileiros todos os dias?",
+      "data": {
+        "title": "Distribuição da renda de Marcos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Alimentação básica",
+            "value": 780,
+            "color": "red"
+          },
+          {
+            "label": "Aluguel e moradia",
+            "value": 400,
+            "color": "gold"
+          },
+          {
+            "label": "Contas e condução",
+            "value": 220,
+            "color": "white"
+          }
+        ],
+        "caption": "Total de gastos essenciais consumindo 100% da renda mensal"
+      }
+    },
+    {
+      "id": "cena-5-a-armadilha",
+      "template": "list",
+      "narration": "Isso acontece porque quem ganha um piso salarial gasta quase todo o orçamento com três coisas que sobem em ritmos muito diferentes da média oficial: comida na mesa, abrigo e transporte. Quando o reajuste chega, ele usa índices médios que misturam itens que você nem consome, como passagem aérea e eletrônicos caros. Só que no prato de arroz e feijão, o impacto é imediato e dolorido. Só eu acho um absurdo culparem o trabalhador dizendo que ele não sabe gastar quando a conta básica já consome cem por cento do que entra?",
+      "data": {
+        "title": "O peso real do custo de vida",
+        "items": [
+          "Alimentação consome mais de 50% da renda",
+          "Contas fixas não aceitam negociação fácil",
+          "Índices médios não refletem o prato do brasileiro",
+          "Falta de margem para qualquer imprevisto"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-gancho",
+      "template": "split",
+      "narration": "Mas aqui está a grande charada que poucos entendem. O Marcos achava que a única saída era esperar o próximo reajuste do governo em dois mil e vinte e sete para respirar. Só que existe um detalhe escondido na rotina dele, um vazamento silencioso que rouba quase cento e cinquenta reais todo santo mês sem ele notar. E se você ganha um salário mínimo ou renda apertada, é bem provável que esteja cometendo exatamente o mesmo deslize agora. Na próxima parte, eu vou te mostrar na ponta do lápis onde está esse ralo e o passo a passo exato para estancar essa sangria.",
+      "data": {
+        "left": {
+          "label": "A ilusão do Marcos",
+          "icon": "warning",
+          "points": [
+            "Esperar reajuste anual",
+            "Achar que ganha pouco demais",
+            "Aceitar terminar no vermelho"
+          ]
+        },
+        "right": {
+          "label": "A virada de chave",
+          "icon": "growth",
+          "points": [
+            "Mapear o ralo invisível",
+            "Destravar margem na marra",
+            "Blindar o poder de compra"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-1-raio-x",
+      "template": "split",
+      "narration": "Olha só, quando a grana tá curta, qualquer erro de cálculo vira uma bola de neve. O Marcos pegou o contracheque dele e fez o que quase todo mundo faz: pagou o aluguel, pagou a luz, foi ao mercado e deixou o restante na conta corrente achando que ia sobrar. Só que quando você não dá nome para cada centavo antes do mês começar, o dinheiro simplesmente evapora. Pensa comigo: se você ganha cerca de mil e quatrocentos reais líquidos, gastar cinquenta reais sem ver representa quase quatro por cento de todo o seu trabalho do mês. É muita coisa para passar despercebida.",
+      "data": {
+        "left": {
+          "label": "Sem Planejamento",
+          "icon": "warning",
+          "points": [
+            "Paga contas no susto",
+            "Renda evapora em poucos dias",
+            "Sensação de aperto constante"
+          ]
+        },
+        "right": {
+          "label": "Com Método Real",
+          "icon": "growth",
+          "points": [
+            "Destino certo para cada real",
+            "Menos surpresas na conta",
+            "Meta de pequena sobra"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-projecao-salario",
+      "template": "lineChart",
+      "narration": "E agora repara numa coisa que saiu nas manchetes recentes. O governo estima que o salário mínimo pode chegar a mil setecentos e quarenta e três reais em dois mil e vinte e sete, por conta da fórmula que junta a inflação mais o crescimento da economia. Só que você não pode sentar no sofá e esperar dois ou três anos para sua vida melhorar. Se a comida e o transporte subirem no mesmo ritmo, o poder de compra continua exatamente no mesmo lugar. A diferença real não é quanto você recebe na teoria, mas quanto do seu dinheiro fica protegido no final do mês.",
+      "data": {
+        "title": "Projeção do Salário Mínimo até 2027",
+        "xLabels": [
+          "2024",
+          "2025",
+          "2026",
+          "2027"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Salário Estimado",
+            "color": "green",
+            "values": [
+              1412,
+              1509,
+              1620,
+              1743
+            ]
+          }
+        ],
+        "caption": "Estimativas oficiais segundo notícias recentes"
+      }
+    },
+    {
+      "id": "cena-3-divisao-realista",
+      "template": "bars",
+      "narration": "Pra mudar isso de verdade, a regra de ouro pra quem ganha salário mínimo precisa ser adaptada à nossa realidade. Esquece aquela regra bonita de livro gringo de guardar trinta por cento, porque isso não funciona na vida real da maioria dos brasileiros. O desenho mais realista funciona assim: oitenta por cento vai para necessidades básicas inevitáveis, como moradia, comida e transporte. Quinze por cento fica para despesas pessoais e emergências do mês. E cinco por cento, mesmo que sejam apenas setenta reais, vai direto para criar o seu primeiro colchão de segurança.",
+      "data": {
+        "title": "Divisão Prática para Renda Apertada",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Básico e Moradia",
+            "value": 80,
+            "color": "white"
+          },
+          {
+            "label": "Despesas do Mês",
+            "value": 15,
+            "color": "gold"
+          },
+          {
+            "label": "Reserva Inicial",
+            "value": 5,
+            "color": "green"
+          }
+        ],
+        "caption": "Adaptação realista para quem ganha piso salarial"
+      }
+    },
+    {
+      "id": "cena-4-armadilha-parcelas",
+      "template": "split",
+      "narration": "E aqui vem um ponto que ninguém te conta. Quando a renda aperta, muita gente corre para o cartão de crédito achando que parcelar em dez vezes de trinta reais resolve o problema. Só que dez parcelas de trinta reais viram trezentos reais da sua renda futura já comprometidos antes mesmo do mês nascer. Em vez de comprar prazo, você comprou uma coleira no próprio pescoço. O Marcos tinha três comprinhas bobas no cartão que pareciam inofensivas, mas que juntas travavam quase um quinto da renda livre dele sem ele nem lembrar o que tinha comprado.",
+      "data": {
+        "left": {
+          "label": "Parcelar sem Ver",
+          "icon": "warning",
+          "points": [
+            "Parcelas pequenas se acumulam",
+            "Renda do mês seguinte presa",
+            "Juros embutidos silenciosos"
+          ]
+        },
+        "right": {
+          "label": "Compra Planejada",
+          "icon": "safe",
+          "points": [
+            "Gasto com valor total à vista",
+            "Salário livre no mês que vem",
+            "Paz mental e controle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-vazamento-revelado",
+      "template": "counter",
+      "narration": "Lembra daquela curiosidade que deixei no ar sobre o vazamento silencioso de cento e cinquenta reais que o Marcos tinha? Pois é, agora vamos responder. Não era o cafezinho na padaria e nem o aluguel. O ralo dele eram duas coisas que passam batidas: uma tarifa mensal de cesta bancária de quarenta e cinco reais numa conta que poderia ser totalmente gratuita por lei, mais cem reais em pequenos juros de parcelamento e compras picadas de aplicativo de entrega na pressa da semana. Cento e cinquenta reais por mês somam quase dois mil reais jogados fora em um ano.",
+      "data": {
+        "label": "Ralo Invisível no Ano",
+        "from": 0,
+        "to": 1800,
+        "prefix": "R$ ",
+        "trend": "down",
+        "badge": "O VAZAMENT",
+        "caption": "Tarifas desnecessárias e pequenos juros acumulados em doze meses"
+      }
+    },
+    {
+      "id": "erros-comuns-renda",
+      "template": "split",
+      "narration": "E é justamente tentando tapar esse buraco que a maioria comete os dois piores erros quando a renda aperta. O primeiro é parcelar a feira do mês no cartão de crédito. Se você parcela a comida de hoje em três vezes, mês que vem você vai precisar comer de novo, só que com a fatura anterior cobrando a conta. O segundo erro é encarar o limite do cheque especial como se fosse aumento de salário. Esse dinheiro do banco custa os juros mais caros do país e vira uma armadilha quase impossível de sair se você não cortar logo no início.",
+      "data": {
+        "left": {
+          "label": "Armadilha 1",
+          "icon": "warning",
+          "points": [
+            "Parcelar comida no cartão",
+            "Acumula faturas nos meses seguintes",
+            "Gera dívida sobre consumo básico"
+          ]
+        },
+        "right": {
+          "label": "Armadilha 2",
+          "icon": "warning",
+          "points": [
+            "Usar cheque especial como renda",
+            "Juros altíssimos todo mês",
+            "Cria ilusão de saldo disponível"
+          ]
+        }
+      }
+    },
+    {
+      "id": "economia-anual-ralos",
+      "template": "counter",
+      "narration": "Agora, olha o que acontece quando você faz o oposto e fecha essas torneiras abertas. Lembra dos cento e cinquenta reais que o Marcos eliminou entre tarifas inúteis e despesas por impulso? Se você pegar exatamente esse valor e guardar todo mês numa conta segura rendendo juros básicos, no fim de doze meses você não tem zero, você junta quase dois mil reais limpos. Para quem ganha salário mínimo, isso é mais do que um décimo terceiro salário inteiro de proteção no bolso.",
+      "data": {
+        "label": "Fôlego recuperado em 12 meses",
+        "from": 0,
+        "to": 1800,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Eliminando tarifas e gastos fantasmas todo mês",
+        "badge": "+1 salário"
+      }
+    },
+    {
+      "id": "plano-passos-simples",
+      "template": "list",
+      "narration": "Pra você colocar isso em prática a partir de hoje, o plano se resume em três passos diretos. Passo um: peça a cesta de serviços essenciais gratuita no seu banco pelo próprio aplicativo, sem pagar um centavo de taxa. Passo dois: faça compras de alimentos com lista fechada e em atacadarejos, trocando marcas caras por opções de boa qualidade. E passo três: separe qualquer valor, mesmo que sejam trinta ou cinquenta reais, no mesmo dia em que o salário cai na conta, antes de pagar qualquer outra coisa.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Ativar conta com serviços essenciais gratuitos",
+          "2. Lista fechada e compras em atacadarejo",
+          "3. Guardar a partir de R$ 30 assim que o salário"
+        ]
+      }
+    },
+    {
+      "id": "grafico-distribuicao",
+      "template": "bars",
+      "narration": "O objetivo desse método não é fazer mágica nem prometer milagre, é recuperar o seu poder de escolha. Dá uma olhada nessa divisão ideal para um salário enxuto. Quando você trava os custos essenciais em até setenta por cento, reserva dez por cento para criar sua tranquilidade e usa os vinte por cento restantes para despesas do dia a dia, a inflação do mercado para de te derrubar a cada ida ao caixa.",
+      "data": {
+        "title": "Distribuição para Renda Apertada",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Gastos Fixos Essenciais",
+            "value": 70,
+            "color": "gold"
+          },
+          {
+            "label": "Dia a Dia e Família",
+            "value": 20,
+            "color": "white"
+          },
+          {
+            "label": "Reserva de Emergência",
+            "value": 10,
+            "color": "green"
+          }
+        ],
+        "caption": "Estrutura equilibrada para proteger o poder de compra"
+      }
+    },
+    {
+      "id": "resumo-e-fechamento",
+      "template": "outro",
+      "narration": "Resumindo tudo: o salário mínimo sobe no papel, mas a sua inflação pessoal só diminui quando você estanca os pequenos vazamentos e assume o comando do seu dinheiro. Se esse passo a passo te ajudou a enxergar as coisas com mais clareza, se inscreve aí no canal que toda semana tem conversa prática assim. E agora me conta aqui embaixo nos comentários: qual é a despesa que mais tem pesado no seu orçamento este mês?",
+      "data": {
+        "title": "Assuma o controle da sua renda\ne proteja seu bolso",
+        "points": [
+          "Elimine tarifas e compras por impulso",
+          "Pague a si mesmo logo no primeiro dia",
+          "Comente qual despesa mais pesa hoje"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
