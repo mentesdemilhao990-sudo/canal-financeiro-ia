@@ -1,6 +1,6 @@
 # 📊 Painel · Mente de Milhão
 
-_Atualizado em 11/12/2026, 23:51 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
+_Atualizado em 12/12/2026, 15:30 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
 
 ## Chaves de segurança
 
