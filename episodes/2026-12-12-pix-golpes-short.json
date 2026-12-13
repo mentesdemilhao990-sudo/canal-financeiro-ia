@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-12-pix-golpes-short",
+  "formato": "short",
+  "title": "Os 3 GOLPES de PIX mais comuns e como se proteger",
+  "description": "Recebeu mensagem de parente pedindo dinheiro urgente? Cuidado com as armadilhas mais comuns no Pix. Veja como criminosos agem e aprenda a configurar limites de segurança no seu aplicativo para blindar sua conta.",
+  "tags": [
+    "golpe do pix",
+    "segurança financeira",
+    "educação financeira",
+    "pix seguro",
+    "mente de milhao",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 117,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Recebeu mensagem no zap com foto de parente pedindo dinheiro urgente? Não transfere nada. Esse é o golpe mais comum do país. Fica comigo até o fim pra aprender a blindar sua conta agora.",
+      "data": {
+        "kicker": "Alerta de segurança",
+        "title": "Golpe do Pix no Zap",
+        "subtitle": "Não transfira antes de ver isto"
+      }
+    },
+    {
+      "id": "cena-2-exemplo",
+      "template": "split",
+      "narration": "Pensa no Marcos. O celular apitou com a foto da filha pedindo mil e quinhentos reais pra pagar uma conta. No susto, ele mandou. Pouco depois ligou pra ela e viu que era golpe. Dinheiro perdido.",
+      "data": {
+        "left": {
+          "label": "Na Pressão",
+          "icon": "warning",
+          "points": [
+            "Foto de familiar no zap",
+            "Pedido urgente de R$ 1.500",
+            "Transferiu no desespero"
+          ]
+        },
+        "right": {
+          "label": "Com Calma",
+          "icon": "safe",
+          "points": [
+            "Ligou no número antigo",
+            "Checou a história por voz",
+            "Prejuízo zero evitado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-iscas",
+      "template": "list",
+      "narration": "Eles usam três iscas: a falsa emergência de parentes, links falsos de promoções e avisos de benefícios do governo. Se tem pressa ou dinheiro fácil demais, desconfie na hora.",
+      "data": {
+        "title": "As 3 Iscas Mais Comuns",
+        "items": [
+          "Falso parente com número novo",
+          "Links com promoções falsas",
+          "Avisos falsos de dinheiro a receber"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-velocidade",
+      "template": "counter",
+      "narration": "Sabe por que a pressa? Em trinta segundos o dinheiro pula pra outras contas e some. Depois que você confirma com a sua senha, é quase impossível o banco estornar o valor.",
+      "data": {
+        "label": "Tempo para o valor sumir",
+        "from": 0,
+        "to": 30,
+        "suffix": " seg",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "O dinheiro é repassado para várias contas",
+        "badge": "Velocidade"
+      }
+    },
+    {
+      "id": "cena-5-limites",
+      "template": "bars",
+      "narration": "A saída tá nas configurações do banco. Se você deixa o limite livre em dez mil reais, o risco é total. Se você trava em trezentos reais pra sua rotina, o prejuízo fica controlado.",
+      "data": {
+        "title": "Limite Diário no Aplicativo",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Limite Livre Padrão",
+            "value": 10000,
+            "color": "red"
+          },
+          {
+            "label": "Limite Travado Seguro",
+            "value": 300,
+            "color": "green"
+          }
+        ],
+        "caption": "Travar limites impede perdas graves"
+      }
+    },
+    {
+      "id": "cena-6-regras-banco",
+      "template": "lineChart",
+      "narration": "À noite o limite padrão cai pra mil reais. E pra aumentar o limite no aplicativo, o banco demora de vinte e quatro a quarenta e oito horas. Esse tempo existe de propósito pra te proteger.",
+      "data": {
+        "title": "Espera para Subir Limite",
+        "xLabels": [
+          "Pedido",
+          "12h",
+          "24h",
+          "48h"
+        ],
+        "valueSuffix": "h",
+        "series": [
+          {
+            "label": "Prazo de Segurança",
+            "color": "gold",
+            "values": [
+              0,
+              12,
+              24,
+              48
+            ]
+          }
+        ],
+        "caption": "A janela de espera evita golpes sob pressão"
+      }
+    },
+    {
+      "id": "cena-7-prevencao",
+      "template": "list",
+      "narration": "Regras de ouro: parente pediu Pix de número novo? Ligue no número antigo dele. Nunca clique em links estranhos e reduza agora mesmo o seu limite diário no aplicativo.",
+      "data": {
+        "title": "3 Passos de Proteção",
+        "items": [
+          "Ligue no número oficial do parente",
+          "Nunca clique em links por mensagem",
+          "Reduza seu limite diário no banco"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-fechamento",
+      "template": "outro",
+      "narration": "Comenta aí: já tentaram mandar esse golpe pra você? E se essa dica te ajudou a proteger seu dinheiro, se inscreve aí que toda semana tem mais.",
+      "data": {
+        "title": "Proteja sua conta hoje\nEvite armadilhas",
+        "points": [
+          "Desconfie de pedidos com pressa",
+          "Configure as travas do seu app"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "2026-12-12-pix-golpes-longo",
+  "formato": "longo",
+  "title": "Golpes do PIX: Como não PERDER seu dinheiro em segundos",
+  "description": "O Pix facilitou a nossa rotina, mas virou a ferramenta favorita dos golpistas. Entenda como funciona a engenharia social por trás das falsas centrais e saiba o que fazer para blindar a sua conta antes que seja tarde demais.",
+  "tags": [
+    "golpe do pix",
+    "falsa central",
+    "segurança financeira",
+    "educação financeira",
+    "fraudes bancárias",
+    "mente de milhão",
+    "como se proteger"
+  ],
+  "targetDurationSeconds": 666,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você digita a senha, clica em confirmar e, em dois segundos, o dinheiro que você suou o mês inteiro pra juntar simplesmente desaparece. Dá um arrepio só de pensar, né? O Pix facilitou demais a nossa vida, isso é fato. Só que essa velocidade virou o prato cheio de criminosos cada vez mais profissionais. Se você acha que golpe só pega quem é desatento ou idoso, olha, você tá correndo perigo agora mesmo. E hoje você vai descobrir como desarmar essas armadilhas antes de perder um centavo sequer.",
+      "data": {
+        "kicker": "ALERTA FINANCEIRO",
+        "title": "Seu Pix Está Seguro?",
+        "subtitle": "Como criminosos esvaziam contas em segundos sem invadir o banco"
+      }
+    },
+    {
+      "id": "cena-2-caso-marcos",
+      "template": "counter",
+      "narration": "Pensa comigo na história do Marcos. Ele tem trinta e cinco anos, ganha três mil reais por mês e passou meses juntando dois mil reais de reserva de emergência na conta. Numa terça-feira à tarde, no meio da correria, o celular dele apitou com uma notificação idêntica à do banco. Dizia que uma transferência suspeita de mil e quinhentos reais tinha acabado de ser autorizada e pedia pra ele ligar com urgência se não reconhecesse. Na hora, bateu aquele desespero gelado no peito.",
+      "data": {
+        "label": "Saldo da reserva do Marcos",
+        "from": 2000,
+        "to": 0,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Reserva de meses perdida em menos de 5 minutos",
+        "badge": "Prejuízo"
+      }
+    },
+    {
+      "id": "cena-3-falsa-central",
+      "template": "bars",
+      "narration": "Com medo de ficar no prejuízo, o Marcos ligou pro número na hora. Do outro lado da linha, uma atendente educada, com barulho de escritório ao fundo. A mulher confirmou o nome dele, acertou o começo do CPF e disse que, pra cancelar a cobrança, ele precisava transferir o saldo pra uma conta de segurança temporária. No impulso do pânico, ele fez o Pix de dois mil reais. Em menos de cinco minutos, a reserva inteira dele simplesmente sumiu do mapa.",
+      "data": {
+        "title": "Golpes Mais Frequentes com Pix",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Falsa Central",
+            "value": 42,
+            "color": "red"
+          },
+          {
+            "label": "Falso Parente",
+            "value": 31,
+            "color": "gold"
+          },
+          {
+            "label": "Falso Benefício",
+            "value": 27,
+            "color": "white"
+          }
+        ],
+        "caption": "Engenharia social lidera fraudes no Brasil"
+      }
+    },
+    {
+      "id": "cena-4-engenharia-social",
+      "template": "split",
+      "narration": "E por que alguém consciente cai nisso? Porque o golpista não invade o sistema do banco, ele invade a sua cabeça. É a tal da engenharia social. O banco de verdade nunca vai te ligar pedindo pra fazer Pix de segurança ou estorno. Mas o criminoso joga pesado no medo: ele faz você acreditar que tem trinta segundos pra não perder tudo. Quando o desespero assume o volante, a razão desliga e você faz exatamente o que o golpista quer.",
+      "data": {
+        "left": {
+          "label": "Banco Real",
+          "icon": "safe",
+          "points": [
+            "Nunca pede Pix de estorno",
+            "Não liga exigindo transferências",
+            "Atende no chat do próprio app"
+          ]
+        },
+        "right": {
+          "label": "Falso Atendente",
+          "icon": "warning",
+          "points": [
+            "Gera pânico imediato",
+            "Pede transferência de teste",
+            "Pressiona por rapidez na ação"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-iscas-do-momento",
+      "template": "list",
+      "narration": "E essas iscas tão por todo lado. Segundo as notícias desta semana, golpistas tão usando falsos avisos de benefícios do governo e até a prova de vida do Instituto Nacional do Seguro Social pra roubar dinheiro das pessoas. Eles aproveitam compras de última hora e temas do momento pra criar historinhas perfeitas. O enredo muda a cada semana, mas o gatilho da urgência pra fazer você agir sem pensar é sempre exatamente o mesmo.",
+      "data": {
+        "title": "Iscas Mais Usadas do Momento",
+        "items": [
+          "Falso Pix de benefício ou auxílio MEI",
+          "Falsa prova de vida do INSS por mensagem",
+          "Compra de Natal não reconhecida por SMS",
+          "Falso parente com número novo no WhatsApp"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-gancho",
+      "template": "split",
+      "narration": "Agora repara numa coisa: como se proteger se os criminosos já sabem até o seu CPF? Existe uma regra de ouro de apenas três palavras que desmonta qualquer falsa central no primeiro segundo de conversa. E melhor ainda: tem uma trava simples escondida no aplicativo do seu banco que impede esse tipo de transferência, mesmo no susto. No próximo bloco, você vai ver o passo a passo exato pra ativar essa proteção e nunca mais ser passado pra trás.",
+      "data": {
+        "left": {
+          "label": "Regra de Ouro",
+          "icon": "safe",
+          "points": [
+            "A frase de 3 palavras contra golpes",
+            "Desmonta a falsa central na hora"
+          ]
+        },
+        "right": {
+          "label": "Trava no App",
+          "icon": "growth",
+          "points": [
+            "Configuração nativa no banco",
+            "Bloqueia saques sob pressão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-1-gatilhos",
+      "template": "bars",
+      "narration": "Pra gente virar esse jogo, você precisa entender a mecânica da fraude. O golpista não tem superpoderes. Ele usa três gatilhos mentais básicos: urgência, autoridade e medo. Quando ele diz que sua conta tá sendo invadida agora, seu cérebro entra em modo de pânico e você para de raciocinar com calma. Em média, mais de setenta por cento dos golpes funcionam puramente pelo desespero da vítima, e não por falha tecnológica. É aí que você entrega o código ou faz o envio voluntário. Se você quebrar essa pressa fabricada, o criminoso perde completamente o controle sobre a situação.",
+      "data": {
+        "title": "Origem das Perdas em Golpes",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pressão e urgência",
+            "value": 72,
+            "color": "red"
+          },
+          {
+            "label": "Falha em senhas",
+            "value": 18,
+            "color": "gold"
+          },
+          {
+            "label": "Invasão do sistema",
+            "value": 10,
+            "color": "white"
+          }
+        ],
+        "caption": "A maioria dos golpes explora o susto, não o aplicativo."
+      }
+    },
+    {
+      "id": "cena-2-divisao-limites",
+      "template": "split",
+      "narration": "E o primeiro escudo prático tá na palma da sua mão, mas quase ninguém usa direito: a gestão de limites do aplicativo. Pensa comigo: se você fica o dia todo na rua trabalhando, por que o seu aplicativo tem autorização pra transferir cinco mil reais num único instante? Não faz sentido nenhum. O ideal é manter dois mundos separados. Um limite bem baixinho pra movimentar na rua, tipo cem ou duzentos reais, e deixar o dinheiro de verdade protegido pra compras planejadas em casa. Se você sofrer um golpe ou ameaça na rua, o prejuízo fica travado no mínimo.",
+      "data": {
+        "left": {
+          "label": "Limite na Rua",
+          "icon": "safe",
+          "points": [
+            "Até R$ 200 diários",
+            "Gastos essenciais",
+            "Proteção contra sustos",
+            "Risco controlado"
+          ]
+        },
+        "right": {
+          "label": "Limite Livre",
+          "icon": "warning",
+          "points": [
+            "Acima de R$ 5.000",
+            "Sem trava de segurança",
+            "Alvo fácil em coação",
+            "Prejuízo imediato"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-impacto-limite",
+      "template": "counter",
+      "narration": "Olha só a diferença na prática. O Marcos, da história que eu te contei, tinha limite diário de cinco mil reais liberado sem nem perceber. Bastou uma ligação criminosa de quinze minutos pra ele transferir quatro mil reais de uma vez só da reserva dele. Agora, se o limite diário dele estivesse configurado em quinhentos reais, o aplicativo teria bloqueado a transação na hora. Ele teria tomado um susto na hora, claro, mas teria salvo três mil e quinhentos reais suados do salário. É uma trava simples que muda o jogo.",
+      "data": {
+        "label": "Economia de Marcos com limite ativo",
+        "from": 0,
+        "to": 3500,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "O valor que teria ficado seguro na conta com a trava de limite.",
+        "badge": "Protegido"
+      }
+    },
+    {
+      "id": "cena-4-limite-noturno",
+      "template": "bars",
+      "narration": "E tem um detalhe que virou notícia nesta semana: a regra do limite noturno. Por padrão, a maioria dos bancos limita transferências entre oito da noite e seis da manhã em no máximo mil reais. E olha que interessante: se você tentar aumentar esse limite pelo aplicativo, o banco leva de vinte e quatro a quarenta e oito horas pra aprovar a mudança. Esse tempo de espera não é burocracia à toa, é uma proteção pensada pra te dar tempo de respirar e quebrar a pressa dos bandidos.",
+      "data": {
+        "title": "Tempo para Subir Limite no App",
+        "valueSuffix": "h",
+        "items": [
+          {
+            "label": "Prazo mínimo",
+            "value": 24,
+            "color": "gold"
+          },
+          {
+            "label": "Prazo máximo",
+            "value": 48,
+            "color": "green"
+          }
+        ],
+        "caption": "Notícia da semana: o tempo obrigatório evita transferências por impulso."
+      }
+    },
+    {
+      "id": "cena-5-regra-de-ouro",
+      "template": "split",
+      "narration": "Lembra daquela regra de três palavras que eu prometi no bloco passado pra desmontar o golpe da falsa central? Anota aí: desligue e ligue. É só isso. O atendente disse que sua conta foi bloqueada? Desligue na cara dele. Não confirme dados, não digite senha e não faça transferência de teste. Em seguida, pegue o telefone oficial que tá impresso no verso do seu cartão e ligue você mesmo pro banco. Nenhum atendente honesto vai se ofender por você querer desligar e checar pelos canais oficiais.",
+      "data": {
+        "left": {
+          "label": "O que fazer",
+          "icon": "safe",
+          "points": [
+            "Desligue a chamada",
+            "Ligue no verso do cartão",
+            "Cheque o app com calma",
+            "Mantenha o controle"
+          ]
+        },
+        "right": {
+          "label": "O que o golpe quer",
+          "icon": "warning",
+          "points": [
+            "Que você fique na linha",
+            "Confirme senhas ou tokens",
+            "Faça Pix de segurança",
+            "Aja sem respirar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-erros-comuns",
+      "template": "split",
+      "narration": "Agora repara no erro mais comum que as pessoas cometem: achar que golpe só acontece com quem é desatento. Os fraudadores usam tecnologia pra mascarar até o número de telefone que aparece na sua tela, simulando exatamente o número oficial da sua agência. O segundo erro fatal é a pressa. Eles criam um falso senso de emergência, dizendo que se você não agir em cinco minutos, sua conta vai ser zerada. Toda vez que alguém te pressionar com um prazo curto pra transferir dinheiro ou confirmar senha, respire fundo. Essa pressa não é sua, é a pressa do golpista.",
+      "data": {
+        "left": {
+          "label": "Táticas do Golpe",
+          "icon": "warning",
+          "points": [
+            "Número falso idêntico ao banco",
+            "Urgência forçada de minutos",
+            "Pressão psicológica intensa"
+          ]
+        },
+        "right": {
+          "label": "Sua Postura",
+          "icon": "safe",
+          "points": [
+            "Desligar a ligação na hora",
+            "Ignorar a falsa urgência",
+            "Checar no aplicativo oficial"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-se-caiu-tempo",
+      "template": "counter",
+      "narration": "Mas e se o pior acontecer e você ou alguém próximo acabar transferindo o dinheiro? O tempo de reação é a única coisa que separa a perda total da chance de recuperar o valor. Existe um recurso criado pelo Banco Central chamado Mecanismo Especial de Devolução, o famoso MED. Quando você aciona o seu banco nos primeiros minutos, a instituição do golpista recebe um aviso imediato pra bloquear aquele saldo antes que os criminosos façam dezenas de saques fracionados.",
+      "data": {
+        "label": "Janela Crítica para Acionar o Banco (Minutos)",
+        "from": 120,
+        "to": 15,
+        "suffix": " min",
+        "trend": "down",
+        "caption": "Quanto mais rápido acionar o MED, maior a chance de bloqueio",
+        "badge": "Urgente"
+      }
+    },
+    {
+      "id": "cena-o-que-fazer-se-cair",
+      "template": "bars",
+      "narration": "E olha só a ordem exata do que fazer numa emergência dessas. Primeiro passo: contate o atendimento oficial do seu banco pelo aplicativo e exija a abertura de uma contestação via MED. Segundo passo: registre o boletim de ocorrência online na delegacia eletrônica do seu estado, anexando o comprovante com a chave do destinatário. E terceiro passo: avise a instituição financeira para onde o dinheiro foi enviado. Quanto mais cedo esse triângulo de avisos acontecer, menor a margem pros criminosos esvaziarem a conta receptora.",
+      "data": {
+        "title": "Passos Imediatos Pós-Golpe",
+        "valuePrefix": "Passo ",
+        "items": [
+          {
+            "label": "Acionar MED no Banco",
+            "value": 1,
+            "color": "red"
+          },
+          {
+            "label": "Boletim de Ocorrência",
+            "value": 2,
+            "color": "gold"
+          },
+          {
+            "label": "Notificar Banco de",
+            "value": 3,
+            "color": "green"
+          }
+        ],
+        "caption": "Aja rápido para aumentar as chances de reaver o dinheiro"
+      }
+    },
+    {
+      "id": "cena-checklist-blindagem",
+      "template": "list",
+      "narration": "Pra você não precisar passar por esse sufoco, aqui vai o seu plano de ação em quatro passos práticos pra blindar sua vida financeira hoje mesmo. Passo um: reduza agora o limite noturno do seu aplicativo pra cem ou duzentos reais. Passo dois: cadastre contatos de confiança pra transferências maiores que exijam prazo de aprovação. Passo três: nunca clique em links de supostos prêmios ou atualizações de cadastro recebidos por mensagem. E passo quatro: memorize a regra de desligar e ligar de volta pro número do cartão.",
+      "data": {
+        "title": "Plano de Blindagem do seu Pix",
+        "items": [
+          "Reduzir limite noturno para o mínimo",
+          "Cadastrar contatos de confiança",
+          "Jamais clicar em links por SMS ou Zap",
+          "Regra de ouro: Desligue e você mesmo ligue"
+        ]
+      }
+    },
+    {
+      "id": "cena-resumo-definitivo",
+      "template": "split",
+      "narration": "Resumindo tudo o que vimos hoje: nenhum funcionário de banco jamais vai te ligar pedindo pra fazer um Pix de cancelamento ou transferência de segurança. Isso simplesmente não existe no sistema financeiro. Quem tem o controle da sua conta é você, e a sua maior defesa não é nenhum antivírus caro, mas sim a calma de nunca tomar decisões financeiras sob pressão de ninguém. Guardar o seu dinheiro exige trabalho duro, e proteger esse dinheiro exige apenas atenção e método.",
+      "data": {
+        "left": {
+          "label": "O Banco NUNCA Faz",
+          "icon": "warning",
+          "points": [
+            "Não pede Pix de teste",
+            "Não pede senha por ligação",
+            "Não manda motoboy buscar cartão"
+          ]
+        },
+        "right": {
+          "label": "Você SEMPRE Faz",
+          "icon": "safe",
+          "points": [
+            "Mantém limites baixos no app",
+            "Usa canais oficiais de contato",
+            "Confere o nome do recebedor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-fechamento",
+      "template": "outro",
+      "narration": "E você, já recebeu alguma ligação suspeita tentando aplicar esse tipo de golpe da falsa central? Deixa aqui nos comentários como foi essa abordagem, porque o seu relato pode alertar outra pessoa e evitar que mais uma família caia nessa armadilha. Se esse conteúdo te ajudou a entender como se proteger de verdade, se inscreve no canal pra continuar aprendendo a cuidar bem do seu dinheiro toda semana. Te vejo no próximo vídeo!",
+      "data": {
+        "title": "Proteja seu dinheiro \ne compartilhe conhecimento",
+        "points": [
+          "Deixe seu relato nos comentários",
+          "Ajuste seus limites no app hoje",
+          "Vídeos novos toda semana"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

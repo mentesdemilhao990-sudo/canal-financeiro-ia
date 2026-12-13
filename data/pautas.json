@@ -689,6 +689,28 @@
         "Como ORGANIZAR seu DINHEIRO ganhando um salário mínimo"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-12",
+      "tema": "pix-golpes",
+      "nome": "Golpes financeiros e Pix",
+      "pontos": 9,
+      "manchetes": [
+        "Prova de vida do INSS vira isca de golpe após as eleições - Mobills",
+        "Polícia de Portugal alerta jovens sobre fraude bancária - The Portugal News",
+        "Pix MEI de R$ 5 mil vai priorizar mulheres que faturam até R$ 40,5 mil; veja quando começa - Jornal DCI",
+        "Compras de Natal de última hora exigem atenção contra golpes online - A Gazeta News",
+        "Pix MEI de até R$ 5 mil: quem poderá receber o dinheiro do governo - UOL Economia"
+      ],
+      "episodios": [
+        "2026-12-12-pix-golpes-longo",
+        "2026-12-12-pix-golpes-short"
+      ],
+      "titulos": [
+        "Golpes do PIX: Como não PERDER seu dinheiro em segundos",
+        "Os 3 GOLPES de PIX mais comuns e como se proteger"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }
