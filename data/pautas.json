@@ -711,6 +711,28 @@
         "Os 3 GOLPES de PIX mais comuns e como se proteger"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-13",
+      "tema": "black-friday",
+      "nome": "Black Friday sem cair em armadilha",
+      "pontos": 10.1,
+      "manchetes": [
+        "Que horas será o sorteio do BBB? Acompanhe o anúncio dos vencedores da promoção",
+        "Moradora de Itatim tenta vaga no BBB 2",
+        "BBB no Gshow: acompanhe o horário do sorteio e anúncio dos vencedores",
+        "DEU MERDA NO BOLSO: ITEM MAIS VENDIDO DA BLACK FRIDAY, PAPEL HIGIÊNICO TERÁ NOVO IMPOSTO NO GOVERNO LULA - Diário 360",
+        "O DINHEIRO TÁ APARECENDO! KKK FLAMENGO AUMENTA VERBA PARA CONTRATAR, MAS A MELHOR OPÇÃO É FAZER SCOUT! GARAHTA 50% DE DESCONTO NO WORKSHOP MÉTODO PAPARAZZO! LINK NA BIO, DESTAQUE E NOS STORIES! - Instagram"
+      ],
+      "episodios": [
+        "2026-12-13-black-friday-longo",
+        "2026-12-13-black-friday-short"
+      ],
+      "titulos": [
+        "Como não ser ENGANADO na BLACK FRIDAY e salvar seu bolso",
+        "O GOLPE da BLACK FRIDAY que devora seu salário em janeiro"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

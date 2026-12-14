@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-13-black-friday-short",
+  "formato": "short",
+  "title": "O GOLPE da BLACK FRIDAY que devora seu salário em janeiro",
+  "description": "Descubra como fugir dos falsos descontos e da armadilha das parcelas acumuladas na Black Friday. Aprenda a pesquisar preços com inteligência e comece o ano sem carregar dívidas desnecessárias.",
+  "tags": [
+    "black friday",
+    "educação financeira",
+    "planejamento financeiro",
+    "finanças pessoais",
+    "parcelamento",
+    "dívidas",
+    "mente de milhão"
+  ],
+  "targetDurationSeconds": 115,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você já comprou algo pela metade do dobro na Black Friday e só viu o rombo na fatura? Todo ano é a mesma armadilha: promoções que parecem incríveis, mas só servem pra ferrar com o seu janeiro.",
+      "data": {
+        "kicker": "CILADA NO CARRINHO",
+        "title": "A FARSA DA BLACK FRIDAY",
+        "subtitle": "Como não cair no conto da metade do dobro"
+      }
+    },
+    {
+      "id": "cena-2-aumento-previo",
+      "template": "counter",
+      "narration": "Olha o caso do Marcos. Ele queria uma televisão de dois mil reais. Mas no início do mês a loja subiu o valor pra dois mil e seiscentos, só pra fingir um desconto depois.",
+      "data": {
+        "label": "Preço da TV maquiado na véspera",
+        "from": 2000,
+        "to": 2600,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Subida artificial de preço antes de novembro"
+      }
+    },
+    {
+      "id": "cena-3-falso-desconto",
+      "template": "split",
+      "narration": "Chegou na promoção e anunciaram a mesma televisão por dois mil e cem. Ou seja: ele achou que economizou quinhentos reais, mas pagou cem reais a mais que em setembro. Absurdo, né?",
+      "data": {
+        "left": {
+          "label": "Preço em Setembro",
+          "icon": "safe",
+          "points": [
+            "Valor real: R$ 2.000",
+            "Preço original da loja"
+          ]
+        },
+        "right": {
+          "label": "Falsa Promoção",
+          "icon": "warning",
+          "points": [
+            "Anunciado por R$ 2.100",
+            "Prejuízo real de R$ 100"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-acumulo-parcelas",
+      "template": "bars",
+      "narration": "E aí vem o segundo perigo: parcelar tudo. O Marcos dividiu a tevê e mais duas comprinhas. Sem perceber, já comprometeu setecentos reais do salário pelos próximos dez meses.",
+      "data": {
+        "title": "Fatura comprometida nos próximos 10 meses",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "TV parcelada",
+            "value": 210,
+            "color": "white"
+          },
+          {
+            "label": "Compras por impulso",
+            "value": 490,
+            "color": "red"
+          },
+          {
+            "label": "Parcela mensal total",
+            "value": 700,
+            "color": "gold"
+          }
+        ],
+        "caption": "Parcelas pequenas viram uma bola de neve"
+      }
+    },
+    {
+      "id": "cena-5-custos-escondidos",
+      "template": "split",
+      "narration": "Outro golpe invisível é o frete dobrado e o parcelamento com juros disfarçados. No final das contas, aquele produto baratíssimo custa quase o dobro do que você planejou.",
+      "data": {
+        "left": {
+          "label": "Prometido na Loja",
+          "icon": "coin",
+          "points": [
+            "Desconto atrativo na tela",
+            "Parcelas que parecem leves"
+          ]
+        },
+        "right": {
+          "label": "Surpresa no Caixa",
+          "icon": "warning",
+          "points": [
+            "Frete superfaturado",
+            "Juros embutidos a prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-regras-praticas",
+      "template": "list",
+      "narration": "Pra fugir disso, siga duas regras simples: sempre consulte o histórico de preço dos últimos seis meses e espere vinte e quatro horas antes de clicar no botão de pagar.",
+      "data": {
+        "title": "Regras de ouro antifraude",
+        "items": [
+          "Consulte o histórico de 6 meses",
+          "Espere 24 horas antes de comprar",
+          "Evite parcelar compras do dia a dia"
+        ]
+      }
+    },
+    {
+      "id": "cena-7-reflexao-economia",
+      "template": "split",
+      "narration": "Lembra sempre: cinquenta por cento de desconto em algo inútil ainda é cinquenta por cento de desperdício. Economia de verdade é não comprar o que você não precisa.",
+      "data": {
+        "left": {
+          "label": "Desconto em",
+          "icon": "warning",
+          "points": [
+            "Comprou por empolgação",
+            "50% de dinheiro jogado fora"
+          ]
+        },
+        "right": {
+          "label": "Economia de Verdade",
+          "icon": "growth",
+          "points": [
+            "Decisão pensada com calma",
+            "100% do dinheiro protegido"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8-fechamento-cta",
+      "template": "outro",
+      "narration": "Quer entrar o ano novo no azul? Compre com a cabeça, não por impulso. Comenta aí: já caiu nessa do falso desconto? Se isso te ajudou, se inscreve aí que toda semana tem mais!",
+      "data": {
+        "title": "Proteja seu bolso\nem janeiro",
+        "points": [
+          "Pesquise o histórico de preços",
+          "Fuja de parcelas longas",
+          "Gaste apenas com planejamento"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "id": "2026-12-13-black-friday-longo",
+  "formato": "longo",
+  "title": "Como não ser ENGANADO na BLACK FRIDAY e salvar seu bolso",
+  "description": "A Black Friday promete descontos inacreditáveis, mas muitas vezes entrega a famosa metade do dobro e faturas intermináveis. Descubra como blindar suas finanças, identificar armadilhas comerciais e comprar só o que realmente vale a pena.",
+  "tags": [
+    "black friday",
+    "planejamento financeiro",
+    "falso desconto",
+    "cartao de credito",
+    "dicas de compras",
+    "economia domestica",
+    "educacao financeira"
+  ],
+  "targetDurationSeconds": 643,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já comprou algo na promoção achando que estava fazendo o melhor negócio da sua vida e, duas semanas depois, descobriu que pagou o dobro do preço normal? Pensa comigo: todo final de ano é a mesma coisa. As propagandas piscam na sua tela, o cronômetro com contagem regressiva cria um desespero repentino e parece que se você não passar o cartão agora, vai perder a chance do século. Só que, na maioria das vezes, o único que realmente ganha nessa história não é o seu bolso.",
+      "data": {
+        "kicker": "ALERTA DE PROMOÇÃO",
+        "title": "Metade do Dobro?",
+        "subtitle": "Como identificar as armadilhas da Black Friday antes de pagar"
+      }
+    },
+    {
+      "id": "cena-2-ilusao",
+      "template": "split",
+      "narration": "A verdade é que criaram um verdadeiro espetáculo psicológico pra fazer você gastar o que não tem. De um lado, a promessa tentadora de produtos premium com até oitenta por cento de abatimento. Do outro, a realidade dura de preços que sobem de fininho meses antes só pra voltarem ao valor original no dia do evento. Aquele sentimento de urgência não passa de um truque de vendas desenhado pra desligar o seu raciocínio crítico e ligar o impulso automático de compra.",
+      "data": {
+        "left": {
+          "label": "A Ilusão",
+          "icon": "growth",
+          "points": [
+            "Até 80% de desconto",
+            "Últimas unidades",
+            "Oportunidade única"
+          ]
+        },
+        "right": {
+          "label": "A Realidade",
+          "icon": "warning",
+          "points": [
+            "Preço inflado antes",
+            "Estoque encalhado",
+            "Pressão psicológica"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-concreto",
+      "template": "bars",
+      "narration": "Quer ver como isso funciona na prática? Imagina o Marcos, um cara trabalhador que ganha três mil reais por mês. Em setembro, ele viu uma televisão que queria muito custando dois mil reais. Em outubro, o anúncio misteriosamente subiu pra dois mil e oitocentos reais. Quando chegou a grande sexta-feira de promoções, o cartaz gritava um mega desconto de oitocentos reais, anunciando a TV por exatamente dois mil reais. Marcos achou que economizou horrores, mas na verdade não levou um centavo de vantagem real.",
+      "data": {
+        "title": "O Histórico do Preço da TV",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Setembro",
+            "value": 2000,
+            "color": "white"
+          },
+          {
+            "label": "Outubro",
+            "value": 2800,
+            "color": "red"
+          },
+          {
+            "label": "Black Friday",
+            "value": 2000,
+            "color": "gold"
+          }
+        ],
+        "caption": "Desconto maquiado: o famoso preço pela metade do dobro."
+      }
+    },
+    {
+      "id": "cena-4-parcelamento",
+      "template": "counter",
+      "narration": "E aí vem a segunda parte da armadilha, que é ainda mais perigosa: a ilusão das parcelas baixinhas. Como o Marcos não tinha dois mil reais à vista, o vendedor ofereceu parcelar a compra em doze vezes de duzentos e vinte reais sem juros aparentes. Olha só a conta: doze vezes de duzentos e vinte dá dois mil seiscentos e quarenta reais. São seiscentos e quarenta reais a mais jogados no lixo só pelo parcelamento embutido. Uma dívida que vai arrastar o orçamento dele até o final do ano seguinte.",
+      "data": {
+        "label": "Custo Final Parcelado",
+        "from": 2000,
+        "to": 2640,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "12x de R$ 220 geram R$ 640 a mais sem você perceber",
+        "badge": "+32%"
+      }
+    },
+    {
+      "id": "cena-5-efeito-cascata",
+      "template": "list",
+      "narration": "Agora soma isso a um celular novo, uma sanduicheira e alguns presentes de fim de ano. O que pareciam parcelinhas inofensivas de cinquenta ou cem reais vira uma bola de neve de oitocentos reais todo mês na fatura do cartão. Isso compromete quase um terço do salário do Marcos logo nos primeiros meses do ano novo, justamente na época em que chegam as contas pesadas como matrícula escolar, seguro e impostos. É o clássico efeito cascata que quebra qualquer trabalhador.",
+      "data": {
+        "title": "O Efeito Cascata das Parcelas",
+        "items": [
+          "Parcelas pequenas parecem inofensivas",
+          "Fatura consome até um terço da renda",
+          "Colisão direta com os impostos de janeiro",
+          "Desconto falso se transforma em dívida cara"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade",
+      "template": "split",
+      "narration": "Só que existe um detalhe curioso que as grandes lojas escondem a sete chaves: existe um dia específico da semana e um item corriqueiro que eles usam de isca pra fazer você comprar produtos que nem estavam baratos de verdade. Você sabe qual é esse gatilho psicológico? Calma, que a gente já vai desvendar esse segredo e mostrar a matemática exata pra você blindar o seu bolso e comprar só o que realmente compensa.",
+      "data": {
+        "left": {
+          "label": "A Isca Secreta",
+          "icon": "coin",
+          "points": [
+            "Produtos isca com margem zero",
+            "Frete camuflado no pacote",
+            "Gatilho da oportunidade"
+          ]
+        },
+        "right": {
+          "label": "A Blindagem",
+          "icon": "safe",
+          "points": [
+            "Rastreamento de preços",
+            "Cálculo do valor real à vista",
+            "Método da pausa consciente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-1-metade-do-dobro",
+      "template": "lineChart",
+      "data": {
+        "title": "Histórico de Preço: TV 50 Polegadas",
+        "xLabels": [
+          "Set",
+          "Out",
+          "Início Nov",
+          "Black"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Preço Anunciado",
+            "color": "red",
+            "values": [
+              2000,
+              2300,
+              2600,
+              2100
+            ]
+          }
+        ],
+        "caption": "Preço inflacionado antes para simular desconto"
+      },
+      "narration": "Pra não cair no conto do vigário, o primeiro passo é entender a velha tática da metade do dobro. Olha o que acontece nos bastidores. Dois meses antes da data, aquele televisor de dois mil reais começa a subir devagarzinho, sem ninguém notar. Vai pra dois mil e trezentos em outubro e chega a dois mil e seiscentos no começo de novembro. Aí, na sexta-feira, colocam uma faixa chamativa: de dois mil e seiscentos por dois mil e cem. Parece uma pechincha de quinhentos reais de desconto, mas na verdade você tá pagando cem reais a mais do que o preço normal de dois meses atrás."
+    },
+    {
+      "id": "cena-2-juros-embutidos",
+      "template": "counter",
+      "data": {
+        "label": "Preço Parcelado vs Preço Real à Vista",
+        "from": 1800,
+        "to": 2400,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Diferença de 600 reais embutida no parcelamento"
+      },
+      "narration": "O segundo passo é desmascarar o parcelamento sem juros. Muita gente acha que pagar em dez vezes de duzentos e quarenta reais dá no mesmo que pagar à vista. Mas repara numa coisa: pagando no pix ou no boleto, a mesma loja costuma vender por mil e oitocentos reais. Essa diferença de seiscentos reais é juro embutido que o lojista repassou pra você na surdina. Quando você acumula três ou quatro compras achando que não tem acréscimo, tá jogando centenas de reais pelo ralo todo mês sem perceber."
+    },
+    {
+      "id": "cena-3-acumulo-parcelas",
+      "template": "bars",
+      "data": {
+        "title": "Parcelas de Impulso no Salário",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "TV Nova",
+            "value": 240,
+            "color": "red"
+          },
+          {
+            "label": "Celular",
+            "value": 180,
+            "color": "red"
+          },
+          {
+            "label": "Fritadeira",
+            "value": 90,
+            "color": "gold"
+          },
+          {
+            "label": "Roupas e Tênis",
+            "value": 110,
+            "color": "gold"
+          }
+        ],
+        "caption": "Total de R$ 620 por mês comprometidos na fatura"
+      },
+      "narration": "E olha o estrago disso no dia a dia do Marcos. Ele viu quatro promoções: TV em parcelas de duzentos e quarenta, celular de cento e oitenta, fritadeira de noventa e roupas por cento e dez reais. Olhando cada uma sozinha, parece mixaria que cabe no bolso de quem ganha três mil reais. Só que quando soma tudo, são seiscentos e vinte reais todo santo mês na fatura. Isso representa mais de vinte por cento do salário dele travado por quase um ano inteiro com coisas que nem eram prioridade."
+    },
+    {
+      "id": "cena-4-filtros-praticos",
+      "template": "list",
+      "data": {
+        "title": "Os 3 Filtros Anti-Cilada",
+        "items": [
+          "Lista fechada com teto máximo de gastos",
+          "Consulta de histórico nos comparadores",
+          "Regra das 24 horas antes do pagamento"
+        ]
+      },
+      "narration": "Pra virar esse jogo, aplique três filtros antes de comprar. Primeiro: faça uma lista fechada do que você realmente precisa, com um teto máximo de gastos. Segundo: use comparadores online e cheque o histórico dos últimos seis meses pra ver se o desconto é real. E terceiro: adote a regra das vinte e quatro horas. Colocou no carrinho? Espere um dia inteiro antes de pagar. Se a vontade passar no dia seguinte, era só a emoção do momento querendo roubar seu dinheiro."
+    },
+    {
+      "id": "cena-5-resposta-curiosidade",
+      "template": "split",
+      "data": {
+        "left": {
+          "label": "A Isca Barata",
+          "icon": "warning",
+          "points": [
+            "Papel higiênico e limpeza",
+            "Preço de custo na quinta à noite",
+            "Faz você cadastrar cartão e app"
+          ]
+        },
+        "right": {
+          "label": "O Golpe Real",
+          "icon": "chart",
+          "points": [
+            "Notificações de produtos caros",
+            "Gatilho de urgência com contador",
+            "Gasto por impulso sem planejar"
+          ]
+        }
+      },
+      "narration": "Lembra da curiosidade sobre a isca das lojas? Pois é, segundo as notícias desta semana sobre o varejo, o item mais vendido da Black Friday não é celular, é papel higiênico e itens de limpeza. As redes vendem produtos do dia a dia a preço de custo na quinta-feira à noite com um objetivo: fazer você baixar o aplicativo e cadastrar o cartão. Aí, quando você entra pra economizar dez reais no básico, a loja te empurra uma promoção relâmpago e você gasta centenas de reais por impulso."
+    },
+    {
+      "id": "cena-1-erros-comuns",
+      "template": "split",
+      "narration": "E é exatamente por causa dessa pressa que muita gente comete erros graves nessa época. O primeiro é focar apenas na porcentagem do desconto e não no preço final. Cem reais de desconto num item desnecessário não é economia de cem reais, é gasto inútil. O segundo erro clássico é esquecer do frete. Quantas vezes você já viu um produto pela metade do preço anunciado, mas com a entrega custando o dobro do normal? A loja transfere a margem pro transporte e você nem percebe a pegadinha.",
+      "data": {
+        "left": {
+          "label": "Armadilha Comum",
+          "icon": "warning",
+          "points": [
+            "Focar só na porcentagem anunciada",
+            "Ignorar frete superfaturado",
+            "Comprar só porque parece barato"
+          ]
+        },
+        "right": {
+          "label": "Olhar Consciente",
+          "icon": "safe",
+          "points": [
+            "Avaliar o preço final com entrega",
+            "Checar real necessidade do item",
+            "Comparar custo total em outras lojas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-armadilha-parcelas",
+      "template": "list",
+      "narration": "Só que o pior de todos os erros é comprometer o limite futuro com pequenas parcelas. Dividir cinco compras de trinta reais em dez vezes parece inofensivo, mas amarra uma fatia do seu salário até o fim do ano que vem. E logo depois vem janeiro, com impostos de carro e de casa, material escolar e matrículas. Se você já entra no ano novo com a renda sufocada por parcelinhas de novembro, qualquer emergência simples acaba te jogando direto no rotativo do cartão.",
+      "data": {
+        "title": "Os Maiores Vilões de Novembro",
+        "items": [
+          "Microparcelas que acumulam no cartão",
+          "Faturas estendidas por até 12 meses",
+          "Chegada de IPVA e IPTU em janeiro",
+          "Falta de reserva para imprevistos"
+        ]
+      }
+    },
+    {
+      "id": "cena-3-impacto-orcamento",
+      "template": "bars",
+      "narration": "Dá uma olhada nessa comparação real pro mês de janeiro. Quem se empolga nas promoções de fim de ano chega a comprometer sessenta por cento do salário só juntando as parcelas da Black Friday com os impostos de começo de ano. Por outro lado, quem mantém o foco e só gasta o que guardou reserva apenas vinte por cento da renda pra essas despesas. A grande diferença não é quanto você ganha todo mês, mas quanto do seu futuro você entrega de mão beijada pro comércio.",
+      "data": {
+        "title": "Compromisso da Renda em Janeiro",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Compra por Impulso",
+            "value": 60,
+            "color": "red"
+          },
+          {
+            "label": "Compra Planejada",
+            "value": 20,
+            "color": "green"
+          }
+        ],
+        "caption": "Porcentagem média da renda comprometida com faturas e despesas sazonais"
+      }
+    },
+    {
+      "id": "cena-4-plano-pratico",
+      "template": "list",
+      "narration": "Pra você não cair nessas armadilhas, adote este plano simples em três passos. Primeiro passo: regra das vinte e quatro horas. Bateu aquela vontade incontrolável de comprar? Espere um dia inteiro antes de passar o cartão. Segundo passo: consulte ferramentas gratuitas que mostram o histórico de preços dos últimos seis meses, pra confirmar se o desconto é de verdade. E terceiro passo: determine um teto de gastos fechado em dinheiro e pague à vista, fugindo dos parcelamentos longos.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Espere 24h para esfriar o impulso",
+          "2. Cheque o histórico de preços de 6 meses",
+          "3. Defina um teto máximo e pague à vista"
+        ]
+      }
+    },
+    {
+      "id": "cena-5-resumo-mentalidade",
+      "template": "split",
+      "narration": "Pra resumir tudo o que conversamos: a Black Friday só funciona a seu favor se você já precisava do produto, comparou o valor ao longo dos meses e tem o dinheiro na mão sem se endividar. Se você não precisava daquele item na semana passada, cinquenta por cento de desconto continua sendo dinheiro jogado fora. Saber dizer não pra um anúncio atraente é o que realmente separa quem constrói patrimônio de quem vive pagando fatura.",
+      "data": {
+        "left": {
+          "label": "Comprador Impulsivo",
+          "icon": "coin",
+          "points": [
+            "Cria novas necessidades na hora",
+            "Acredita no desconto aparente",
+            "Trabalha para pagar parcelas"
+          ]
+        },
+        "right": {
+          "label": "Consumidor",
+          "icon": "growth",
+          "points": [
+            "Segue lista de prioridades",
+            "Monitora preços com antecedência",
+            "Preserva a tranquilidade financeira"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-fechamento-cta",
+      "template": "outro",
+      "narration": "Agora diz pra mim nos comentários: qual foi a maior furada que você já comprou numa promoção achando que tava fazendo um baita negócio? Quero muito ver a sua história por aqui. E se essas dicas te ajudaram a abrir os olhos e proteger o seu dinheiro, se inscreve aí no canal que toda semana tem conteúdo prático pra transformar sua vida financeira. Um abraço bem forte e até o próximo vídeo!",
+      "data": {
+        "title": "Proteja seu Bolso\nNesta Black Friday",
+        "points": [
+          "Compre apenas o que planejou",
+          "Fuja das armadilhas de parcelamento",
+          "Mantenha seu orçamento protegido"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
