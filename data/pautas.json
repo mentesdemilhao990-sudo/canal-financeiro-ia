@@ -733,6 +733,25 @@
         "O GOLPE da BLACK FRIDAY que devora seu salário em janeiro"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-15",
+      "tema": "cdb-lci-lca",
+      "nome": "CDB, LCI e LCA",
+      "pontos": 7,
+      "manchetes": [
+        "Vale correr para garantir LCI, LCA, CRI e CRA isentas até 31 de dezembro? Especialistas comentam e fazem as contas - Seu Dinheiro",
+        "Santander prevê desaceleração da economia em 2027 e mantém renda fixa como principal aposta - Folha de S.Paulo",
+        "Saiba quando começam a valer as regras de tributação da LCI e LCA - CBN",
+        "Onde investir em 2027? XP aposta na renda fixa e recomenda cautela com Bolsa brasileira - Jornal do Comércio"
+      ],
+      "episodios": [
+        "2026-12-15-cdb-lci-lca-longo"
+      ],
+      "titulos": [
+        "CDB contra LCI: Qual rende mais de VERDADE no seu bolso?"
+      ],
+      "modelo": "gemini:gemini-flash-latest + gemini:gemini-3.8-flash"
     }
   ]
 }

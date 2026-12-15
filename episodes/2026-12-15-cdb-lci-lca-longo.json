@@ -1,0 +1,360 @@
+{
+  "id": "2026-12-15-cdb-lci-lca-longo",
+  "formato": "longo",
+  "title": "CDB contra LCI: Qual rende mais de VERDADE no seu bolso?",
+  "description": "Você abre o aplicativo do banco e vê um CDB pagando cento e dez por cento e uma LCI pagando noventa por cento. Qual escolher? Entenda as regras do leão, a proteção do FGC e o cálculo real para nunca mais deixar dinheiro na mesa.",
+  "tags": [
+    "cdb ou lci",
+    "renda fixa iniciantes",
+    "como investir cdb",
+    "lca vale a pena",
+    "imposto de renda cdb",
+    "fgc garantia",
+    "investimento seguro"
+  ],
+  "targetDurationSeconds": 708,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você abre o aplicativo do banco, decide sair da poupança e dá de cara com uma sopa de letrinhas: CDB, LCI, LCA. Aí você vê um CDB oferecendo cento e dez por cento e, logo embaixo, uma LCI oferecendo noventa por cento. Parece óbvio escolher o maior número, né? Mas é exatamente aí que muita gente boa cai numa armadilha silenciosa e perde dinheiro todo mês sem nem desconfiar. Fica comigo porque hoje você vai entender como fazer essa conta em trinta segundos pra colocar o máximo de dinheiro no seu bolso com total segurança.",
+      "data": {
+        "kicker": "RENDA FIXA DESCOMPLICADA",
+        "title": "Qual rende mais?",
+        "subtitle": "A armadilha do número maior que todo mundo cai"
+      }
+    },
+    {
+      "id": "cena-2-contexto-agora",
+      "template": "split",
+      "narration": "E por que isso importa tanto agora? Saiu em tudo quanto é jornal esta semana que os grandes analistas continuam apontando a renda fixa como o porto seguro mais rentável do momento. Ao mesmo tempo, todo mundo anda comentando sobre possíveis mudanças nas regras de isenção de imposto das LCIs e LCAs. O mercado tá agitado e quem não entender a diferença agora vai acabar pagando imposto à toa ou travando dinheiro quando não podia. De um lado temos o tradicional CDB, do outro as letras imobiliárias e do agronegócio.",
+      "data": {
+        "left": {
+          "label": "CDB Tradicional",
+          "icon": "growth",
+          "points": [
+            "Empréstimo ao banco",
+            "Paga Imposto de Renda",
+            "Muitas opções diárias"
+          ]
+        },
+        "right": {
+          "label": "LCI e LCA",
+          "icon": "safe",
+          "points": [
+            "Setor imobiliário/agro",
+            "Isento de IR para você",
+            "Prazos de carência"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "bars",
+      "narration": "Pra você ver como isso funciona na vida real, pensa comigo no caso do Marcos. Ele juntou dez mil reais com muito suor trabalhando de carteira assinada. O Marcos queria fazer esse dinheiro render pra montar a reserva dele. Ele viu na tela duas opções do mesmo banco: um CDB pagando cem por cento da taxa de juros básica e uma LCI pagando oitenta e cinco por cento. Olhando rápido, qualquer pessoa desatenta falaria: vai no cem por cento, Marcos, é quinze a mais. Mas olha o que acontece quando a gente coloca o fator imposto na jogada.",
+      "data": {
+        "title": "A Escolha do Marcos (R$ 10.000)",
+        "valuePrefix": "",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "CDB na Tela",
+            "value": 100,
+            "color": "gold"
+          },
+          {
+            "label": "LCI na Tela",
+            "value": 85,
+            "color": "green"
+          }
+        ],
+        "caption": "Qual dessas taxas realmente coloca mais lucro no bolso?"
+      }
+    },
+    {
+      "id": "cena-4-a-mordida-do-leao",
+      "template": "counter",
+      "narration": "Aqui tá o grande segredo que quase ninguém te explica: o CDB sofre a mordida do leão do Imposto de Renda. Se o Marcos resgatar o dinheiro em seis meses, o governo pega de volta vinte e dois e meio por cento apenas sobre o rendimento. Ou seja, daqueles cem por cento brutos que brilhavam na tela do aplicativo, sobram na prática pouco mais de setenta e sete por cento líquidos. O número bonito da vitrine derrete antes de cair na conta corrente.",
+      "data": {
+        "label": "Alíquota máxima de IR no CDB curto",
+        "from": 0,
+        "to": 22.5,
+        "prefix": "",
+        "suffix": "%",
+        "decimals": 1,
+        "trend": "up",
+        "caption": "Desconto direto sobre o lucro em prazos de até 180 dias",
+        "badge": "Imposto"
+      }
+    },
+    {
+      "id": "cena-5-a-garantia-comum",
+      "template": "split",
+      "narration": "Aí você pode pensar: se a LCI não paga imposto nenhum, ela é mais arriscada que o CDB? E a resposta é um sonoro não. Os dois investimentos contam rigorosamente com a mesma muralha de segurança: o Fundo Garantidor de Créditos. Se o banco que emitiu o título quebrar, o fundo garante até duzentos e cinquenta mil reais por pessoa e por instituição financeira. Tanto no CDB quanto na LCI e na LCA, você tem o mesmo teto de proteção contra calote.",
+      "data": {
+        "left": {
+          "label": "Garantia CDB",
+          "icon": "piggy",
+          "points": [
+            "Coberto pelo FGC",
+            "Até R$ 250 mil",
+            "Mesma segurança"
+          ]
+        },
+        "right": {
+          "label": "Garantia LCI/LCA",
+          "icon": "piggy",
+          "points": [
+            "Coberto pelo FGC",
+            "Até R$ 250 mil",
+            "Mesma segurança"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-em-aberto",
+      "template": "list",
+      "narration": "Agora repara numa coisa intrigante. Se a LCI é isenta de imposto e tem a mesmíssima segurança do CDB, por que então os investidores mais experientes não colocam todo o dinheiro deles somente em LCI e LCA? Tem uma pegadinha escondida nas letrinhas miúdas do contrato que pode travar o seu dinheiro no dia em que você mais precisar de uma emergência médica ou do conserto do carro. E na próxima parte eu vou te mostrar a conta exata na tela pra nunca mais cair nessa.",
+      "data": {
+        "title": "O que você precisa descobrir antes de aplicar",
+        "items": [
+          "A pegadinha da liquidez e do prazo de carência",
+          "A fórmula rápida para comparar taxas desiguais",
+          "O cálculo real de rendimento na sua conta"
+        ]
+      }
+    },
+    {
+      "id": "cena-01-conta-imposto",
+      "template": "split",
+      "narration": "Vamos colocar a mão na massa e fazer essa conta juntos. Pensa comigo: quando você vê um CDB pagando cem por cento do CDI, parece maravilhoso, né? Só que o leão da Receita Federal fica ali esperando pra morder um pedaço do seu ganho. Já a LCI e a LCA não pagam nada de imposto. Elas chegam limpinhas no seu bolso. Então, uma LCI que oferece noventa por cento pode render mais do que um CDB de cem por cento. O segredo não é olhar a taxa que o banco estampa em letras garrafais, mas sim o dinheiro líquido que sobra de verdade na sua conta depois do imposto.",
+      "data": {
+        "left": {
+          "label": "CDB 100% CDI",
+          "icon": "warning",
+          "points": [
+            "Paga Imposto de Renda",
+            "Morde até 22,5% do lucro",
+            "Rendimento bruto na tela"
+          ]
+        },
+        "right": {
+          "label": "LCI 90% CDI",
+          "icon": "growth",
+          "points": [
+            "Zero de imposto para você",
+            "Isenção total para pessoa física",
+            "Rendimento 100% no seu bolso"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-02-equivalencia",
+      "template": "counter",
+      "narration": "E aí vem a regra de ouro que os especialistas usam e quase ninguém ensina. Pra uma aplicação de até um ano, onde o imposto do CDB morde vinte por cento do seu rendimento, uma LCI de oitenta e cinco por cento do CDI já empata com um CDB de cento e seis por cento. Se a LCI pagar noventa por cento, o CDB precisaria render mais de cento e doze por cento do CDI pra valer a pena. Olha só que loucura: um número que parece menor na vitrine do aplicativo acaba colocando muito mais dinheiro no seu bolso no fim das contas.",
+      "data": {
+        "label": "CDB necessário para empatar com LCI a 90%",
+        "from": 90,
+        "to": 112.5,
+        "prefix": "",
+        "suffix": "% CDI",
+        "decimals": 1,
+        "trend": "up",
+        "caption": "Prazo de 1 ano com desconto de 20% de IR",
+        "badge": "EQUIVALE"
+      }
+    },
+    {
+      "id": "cena-03-grafico-tabela-ir",
+      "template": "lineChart",
+      "narration": "Agora repara como o tempo joga a favor de quem tem paciência. A mordida do imposto no CDB segue uma escadinha regressiva. Se você resgata o dinheiro em até seis meses, o governo fica com vinte e dois e meio por cento do seu lucro. Entre seis meses e um ano, cai pra vinte por cento. Entre um e dois anos, fica em dezessete e meio. E só depois de dois anos inteiros atinge a taxa mínima de quinze por cento. Ou seja, quanto mais tempo o dinheiro dorme no CDB, menor é o pedaço que o governo arranca do seu rendimento.",
+      "data": {
+        "title": "Alíquota do Imposto de Renda no CDB",
+        "xLabels": [
+          "6 meses",
+          "1 ano",
+          "2 anos",
+          "2 anos+"
+        ],
+        "valuePrefix": "",
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "Imposto sobre o rendimento",
+            "color": "red",
+            "values": [
+              22.5,
+              20,
+              17.5,
+              15
+            ]
+          }
+        ],
+        "caption": "O imposto diminui conforme o prazo aumenta"
+      }
+    },
+    {
+      "id": "cena-04-exemplo-marcos",
+      "template": "bars",
+      "narration": "Lembra do Marcos que a gente viu lá no começo, com os dez mil reais dele guardados? Vamos simular essa grana rendendo por um ano inteiro, considerando uma taxa ilustrativa de dez por cento ao ano. No CDB de cem por cento, ele teria um rendimento bruto de mil reais, mas pagaria duzentos reais de imposto, sobrando oitocentos reais limpos. Numa LCI de noventa por cento, o lucro seria de novecentos reais direto no bolso dele. São cem reais a mais sem fazer nenhum esforço extra, apenas escolhendo a opção certa pro mesmo prazo.",
+      "data": {
+        "title": "Lucro líquido de R$ 10.000 em 1 ano (exemplo)",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "CDB 100% (líquido)",
+            "value": 800,
+            "color": "white"
+          },
+          {
+            "label": "LCI 90% (isento)",
+            "value": 900,
+            "color": "green"
+          },
+          {
+            "label": "Imposto no CDB",
+            "value": 200,
+            "color": "red"
+          }
+        ],
+        "caption": "Simulação ilustrativa com CDI a 10% ao ano"
+      }
+    },
+    {
+      "id": "cena-05-revelacao-pegadinha",
+      "template": "split",
+      "narration": "Mas agora segura aí, porque chegou a hora de responder a grande pergunta que deixamos no ar: se a LCI rende mais líquido e tem a mesma proteção do fundo garantidor, por que não colocar todo o salário nela? Aqui tá a pegadinha que pega muita gente desprevenida: a carência. O CDB diário permite que você retire o dinheiro a qualquer minuto, inclusive no fim de semana. Já a LCI e a LCA exigem um prazo mínimo em que você fica de mãos atadas, proibido de resgatar nem um centavo sequer, mesmo numa urgência grave.",
+      "data": {
+        "left": {
+          "label": "CDB com Liquidez",
+          "icon": "safe",
+          "points": [
+            "Resgate a qualquer momento",
+            "Ideal para emergências",
+            "Dinheiro na conta no mesmo dia"
+          ]
+        },
+        "right": {
+          "label": "LCI e LCA",
+          "icon": "warning",
+          "points": [
+            "Carência mínima obrigatória",
+            "Dinheiro preso por meses",
+            "Sem resgate antes do prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-06-carencia-decisao",
+      "template": "list",
+      "narration": "Entendeu a diferença brutal? Se você coloca a sua reserva de emergência numa LCI e o carro quebra no mês seguinte, você simplesmente não consegue tirar o dinheiro pra pagar a oficina. Por isso, os investidores experientes separam as coisas com clareza: a reserva do dia a dia fica no CDB com liquidez diária, e o dinheiro com data certa pra ser usado vai pra LCI e LCA buscando mais rentabilidade. Mas atenção, porque existem três erros clássicos que a maioria comete ao tentar montar essa divisão, e é exatamente sobre eles que vamos falar agora.",
+      "data": {
+        "title": "Como separar seu dinheiro na prática",
+        "items": [
+          "Reserva de emergência: CDB com resgate diário",
+          "Objetivos de médio prazo: LCI ou LCA sem imposto",
+          "Atenção total ao prazo de carência do contrato"
+        ]
+      }
+    },
+    {
+      "id": "erros-mais-comuns",
+      "template": "list",
+      "narration": "O primeiro erro é travar todo o seu dinheiro numa LCI ou LCA sem ter montado antes uma reserva de emergência com resgate imediato. Se pintar uma urgência médica ou um conserto na sua casa, você fica de mãos atadas porque o dinheiro tá preso na carência do banco. O segundo erro é olhar só pra taxa bruta e se iludir com a porcentagem maior. Um CDB que promete cento e dez por cento do CDI parece muito melhor à primeira vista do que uma LCI de noventa por cento, mas quando você desconta o imposto de renda, a LCI muitas vezes coloca mais dinheiro limpo no seu bolso. Não caia nessa armadilha visual.",
+      "data": {
+        "title": "Os 2 erros que custam caro",
+        "items": [
+          "Prender dinheiro sem reserva de emergência",
+          "Olhar só a taxa bruta sem calcular o imposto",
+          "Ignorar a carência mínima de resgate"
+        ]
+      }
+    },
+    {
+      "id": "erro-limite-fgc",
+      "template": "counter",
+      "narration": "E o terceiro erro, que muita gente que já tem mais patrimônio comete, é esquecer o teto do Fundo Garantidor de Créditos. Tanto o CDB quanto a LCI e a LCA contam com a mesma segurança, mas a proteção cobre até duzentos e cinquenta mil reais por pessoa e por instituição financeira. Se você colocar trezentos mil reais no mesmo banco e a instituição passar por apuros, cinquenta mil reais ficam completamente desprotegidos. A regra aqui é simples: nunca passe desse teto num único banco, mesmo que a taxa oferecida pareça irresistível.",
+      "data": {
+        "label": "Limite de proteção por instituição",
+        "from": 0,
+        "to": 250000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Cobertura do Fundo Garantidor de Créditos",
+        "badge": "FGC"
+      }
+    },
+    {
+      "id": "plano-pratico-passos",
+      "template": "bars",
+      "narration": "Pra colocar tudo isso em prática sem quebrar a cabeça, segue este roteiro de três passos. Primeiro: monte a sua base com um CDB que tenha liquidez diária, garantindo de três a seis meses do seu custo de vida intactos. Segundo: o dinheiro de planos com data marcada, como uma viagem ou trocar de carro daqui a um ou dois anos, você direciona pra LCI ou LCA buscando isenção de imposto e retorno líquido maior. Terceiro: sempre faça a comparação usando a tabela do imposto de renda antes de assinar qualquer aplicação. Não tem mistério quando você tem método.",
+      "data": {
+        "title": "Como dividir sua renda fixa",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Reserva Imediata",
+            "value": 30,
+            "color": "gold"
+          },
+          {
+            "label": "Metas com Prazo",
+            "value": 50,
+            "color": "green"
+          },
+          {
+            "label": "Prazo Longo",
+            "value": 20,
+            "color": "white"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de distribuição do dinheiro"
+      }
+    },
+    {
+      "id": "resumo-cdb-vs-lci",
+      "template": "split",
+      "narration": "Vamos fazer aquele resumo rápido pra você nunca mais esquecer. De um lado, você tem o CDB com liquidez diária: ele tem imposto regressivo, mas te dá a liberdade absoluta de resgatar o dinheiro em qualquer dia útil quando você mais precisar. Do outro lado, você tem a LCI e a LCA: elas não pagam nada de imposto de renda, o que faz seu dinheiro render muito mais, só que cobram em troca a paciência de deixar a grana guardada até o vencimento. Nenhum é melhor que o outro em tudo. Cada um serve pra uma missão diferente da sua vida.",
+      "data": {
+        "left": {
+          "label": "CDB com Liquidez",
+          "icon": "safe",
+          "points": [
+            "Resgate imediato a qualquer dia",
+            "Paga imposto regressivo",
+            "Perfeito para reserva rápida"
+          ]
+        },
+        "right": {
+          "label": "LCI e LCA com Prazo",
+          "icon": "coin",
+          "points": [
+            "Totalmente isento de imposto",
+            "Dinheiro preso na carência",
+            "Ideal para metas com data certa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-canal",
+      "template": "outro",
+      "narration": "Investir bem não é sobre achar uma fórmula mágica, e sim sobre colocar a ferramenta certa no lugar certo. Agora me conta aqui nos comentários: olhando pra sua situação hoje, o que faz mais sentido pro seu bolso? A flexibilidade do CDB com liquidez diária ou a isenção de imposto de uma boa LCI? Deixa sua opinião aí embaixo que eu quero saber. E se essa aula clareou suas ideias e te ajudou a cuidar melhor do seu dinheiro suado, se inscreve aí no canal que toda semana tem vídeo novo pra fazer sua grana render mais. Um abraço e até a próxima!",
+      "data": {
+        "title": "Domine seu dinheiro\ne faça render mais",
+        "points": [
+          "CDB para emergências imediatas",
+          "LCI e LCA para rentabilidade limpa",
+          "Sempre compare o rendimento líquido"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
