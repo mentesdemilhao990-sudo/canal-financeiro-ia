@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-16-orcamento-50-30-20-short",
+  "formato": "short",
+  "title": "O SEGREDO dos 3 potes para o dinheiro SOBRAR",
+  "description": "Aprenda um método simples para organizar seu orçamento mensal e fazer o dinheiro sobrar sem abrir mão de viver bem. Descubra como aplicar essa divisão prática no seu salário mesmo se a renda estiver apertada. Organize seus gastos e construa sua reserva com tranquilidade.",
+  "tags": [
+    "orcamento pessoal",
+    "educacao financeira",
+    "guardar dinheiro",
+    "organizacao financeira",
+    "financas pessoais",
+    "reserva de emergencia"
+  ],
+  "targetDurationSeconds": 110,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Você trabalha trinta dias e uma semana depois do pagamento a conta já tá zerada? O erro tá em tentar guardar o que sobra. Hoje você vai aprender a dividir seu salário do jeito certo.",
+      "data": {
+        "kicker": "SEU SALÁRIO SUMIU?",
+        "title": "A REGRA DOS 3 POTES",
+        "subtitle": "Como dividir seu salário todo mês"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "split",
+      "narration": "Tem gente que ganha pouco e guarda, enquanto quem ganha muito vive no aperto. A diferença é simples: quem organiza divide o dinheiro no dia que ele cai, em vez de esperar o fim do mês.",
+      "data": {
+        "left": {
+          "label": "Sem Método",
+          "icon": "warning",
+          "points": [
+            "Gasta tudo primeiro",
+            "Tenta guardar o que sobra",
+            "Conta zerada no dia 10"
+          ]
+        },
+        "right": {
+          "label": "Com Método",
+          "icon": "safe",
+          "points": [
+            "Divide no dia do pagamento",
+            "Gasta com limite definido",
+            "Dinheiro guardado todo mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "list",
+      "narration": "O método cinquenta, trinta, vinte divide seu salário em três gavetas: metade pras contas básicas, trinta por cento pro seu lazer e vinte por cento pro seu futuro financeiro.",
+      "data": {
+        "title": "A Regra 50-30-20",
+        "items": [
+          "50% para necessidades básicas",
+          "30% para desejos e estilo de vida",
+          "20% para construir o futuro"
+        ]
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "Imagina o Carlos, que ganha três mil reais. Mil e quinhentos vão pras despesas essenciais, novecentos pro lazer e seiscentos reais vão direto pra reserva dele.",
+      "data": {
+        "title": "Exemplo: Salário de R$ 3.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "50% Necessidades",
+            "value": 1500,
+            "color": "white"
+          },
+          {
+            "label": "30% Estilo de Vida",
+            "value": 900,
+            "color": "gold"
+          },
+          {
+            "label": "20% Futuro",
+            "value": 600,
+            "color": "green"
+          }
+        ],
+        "caption": "Divisão proporcional para manter as contas no azul"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "split",
+      "narration": "Essencial é aluguel, luz e mercado. Já o lazer é o passeio e a pizza. Você não precisa zerar a diversão pra juntar dinheiro, só precisa respeitar o teto de gastos.",
+      "data": {
+        "left": {
+          "label": "50% Essencial",
+          "icon": "safe",
+          "points": [
+            "Aluguel e contas da casa",
+            "Supermercado básico",
+            "Transporte e remédios"
+          ]
+        },
+        "right": {
+          "label": "30% Lazer",
+          "icon": "piggy",
+          "points": [
+            "Passeios e delivery",
+            "Assinaturas e streaming",
+            "Diversão sem culpa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "counter",
+      "narration": "E olha a força dos vinte por cento: guardando seiscentos reais todo mês, em um ano o Carlos junta sete mil e duzentos reais pra nunca mais ficar no sufoco.",
+      "data": {
+        "label": "Reserva Guardada em 1 Ano",
+        "from": 0,
+        "to": 7200,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "12 meses",
+        "caption": "R$ 600 ao mês criam a sua tranquilidade"
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "list",
+      "narration": "Tá muito apertado pra guardar vinte por cento agora? Sem crise! Começa com dez ou até cinco por cento. O segredo é o costume de guardar antes de gastar.",
+      "data": {
+        "title": "Se o Orçamento Estiver Apertado",
+        "items": [
+          "Comece com 5% ou 10% para o futuro",
+          "Ajuste as fatias à sua realidade atual",
+          "O hábito vale muito mais que o valor"
+        ]
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Comenta aí: quanto por cento do seu salário você consegue guardar hoje? Se esse método te ajudou, se inscreve no canal que toda semana tem dica prática pra você!",
+      "data": {
+        "title": "Assuma o CONTROLE\ndo seu dinheiro",
+        "points": [
+          "Divida assim que receber",
+          "Guarde antes de gastar",
+          "Viva em paz com suas contas"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

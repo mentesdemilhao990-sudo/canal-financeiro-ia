@@ -752,6 +752,28 @@
         "CDB contra LCI: Qual rende mais de VERDADE no seu bolso?"
       ],
       "modelo": "gemini:gemini-flash-latest + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-16",
+      "tema": "orcamento-50-30-20",
+      "nome": "Orçamento 50-30-20",
+      "pontos": 10.1,
+      "manchetes": [
+        "Governo propõe retirar R$ 1 bilhão do Farmácia Popular em projeto do Orçamento de 2027",
+        "Governo propõe remanejar R$ 17,9 bilhões do Orçamento de 2027, com redução de verbas do PAC, Pé-de-Meia e Farmácia Popular",
+        "Pé-de-Meia, Farmácia Popular, saúde indígena e PAC: onde o governo propôs reduzir orçamento em 2027",
+        "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi - Agência Brasil",
+        "Energia elétrica sobe, pressiona o IPCA de novembro e impacta o orçamento das famílias - Portal 93 - Portal 93"
+      ],
+      "episodios": [
+        "2026-12-16-orcamento-50-30-20-longo",
+        "2026-12-16-orcamento-50-30-20-short"
+      ],
+      "titulos": [
+        "Como DIVIDIR seu SALÁRIO todo mês com a regra 50-30-20",
+        "O SEGREDO dos 3 potes para o dinheiro SOBRAR"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }

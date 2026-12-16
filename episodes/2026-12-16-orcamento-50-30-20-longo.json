@@ -1,0 +1,356 @@
+{
+  "id": "2026-12-16-orcamento-50-30-20-longo",
+  "formato": "longo",
+  "title": "Como DIVIDIR seu SALÁRIO todo mês com a regra 50-30-20",
+  "description": "Descubra como organizar sua renda sem complicação usando o método 50-30-20. Entenda por que seu salário parece sumir antes do fim do mês e aprenda a separar seus gastos essenciais, lazer e futuro de um jeito prático.",
+  "tags": [
+    "regra 50 30 20",
+    "organizar salario",
+    "orcamento pessoal",
+    "educacao financeira",
+    "como economizar",
+    "planejamento financeiro",
+    "financas descomplicadas"
+  ],
+  "targetDurationSeconds": 623,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-abertura",
+      "template": "hook",
+      "narration": "Você piscou no quinto dia útil, pagou duas contas básicas e metade do seu salário simplesmente evaporou. Dá uma sensação horrível de trabalhar o mês inteiro só pra ver o dinheiro escorrer pelo ralo, né? A verdade é que a maioria das pessoas não gasta mal porque quer, mas porque nunca ensinaram uma divisão simples que realmente funciona na vida real. Hoje eu vou te mostrar a regra cinquenta, trinta, vinte, um método direto ao ponto que organiza o seu bolso de vez.",
+      "data": {
+        "kicker": "MÉTODO SIMPLES",
+        "title": "Para onde foi seu salário?",
+        "subtitle": "Aprenda a regra 50-30-20 na prática"
+      }
+    },
+    {
+      "id": "cena-2-contexto",
+      "template": "list",
+      "narration": "E olha só por que falar disso agora é tão urgente: segundo as notícias desta semana, a conta de luz subiu e tá pressionando ainda mais o custo de vida das famílias brasileiras. Quando a energia sobe, o mercado encarece, o transporte pesa e o orçamento aperta sem você mudar nada na sua rotina. Se você não tiver um plano claro pra cada nota que entra na sua conta, qualquer imprevisto vira uma bola de neve. É por isso que você precisa de uma regra clara pra se defender.",
+      "data": {
+        "title": "Por que o aperto aumentou?",
+        "items": [
+          "Conta de energia mais cara no mês",
+          "Alimentação pressionando o orçamento",
+          "Imprevistos virando dívidas caras"
+        ]
+      }
+    },
+    {
+      "id": "cena-3-personagem",
+      "template": "counter",
+      "narration": "Pra você entender onde mora o perigo, pensa comigo no caso do Marcos. Ele ganha três mil reais líquidos por mês. O Marcos não é de esbanjar, não vive em festa cara nem compra roupa de marca todo dia. Mesmo assim, chega no dia vinte e cinco e a conta dele tá zerada. O Marcos achava que precisava cortar o cafezinho ou parar de almoçar com os amigos de trabalho, mas o buraco na verdade era outro bem mais profundo.",
+      "data": {
+        "label": "Salário líquido mensal do Marcos",
+        "from": 0,
+        "to": 3000,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "Exemplo",
+        "caption": "Trabalha o mês todo mas vê a conta zerar antes do dia 30"
+      }
+    },
+    {
+      "id": "cena-4-diagnostico",
+      "template": "bars",
+      "narration": "Quando fomos colocar os gastos do Marcos na ponta do lápis, olha o susto: só com aluguel, luz, água e supermercado básico, ele já tava gastando dois mil e duzentos reais por mês. Isso dá mais de setenta por cento de tudo o que ele ganha só pra sobreviver. Aí sobravam oitocentos reais pro resto. Qualquer saidinha de fim de semana ou remédio de farmácia já jogava o Marcos direto pro cheque especial. O problema dele não era o lazer, era a estrutura toda desequilibrada.",
+      "data": {
+        "title": "Como o Marcos gastava R$ 3.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Básico (casa e comida)",
+            "value": 2200,
+            "color": "red"
+          },
+          {
+            "label": "Lazer e extras",
+            "value": 800,
+            "color": "gold"
+          },
+          {
+            "label": "Reserva guardada",
+            "value": 0,
+            "color": "white"
+          }
+        ],
+        "caption": "Mais de 70% comprometido só com custos fixos essenciais"
+      }
+    },
+    {
+      "id": "cena-5-introducao-regra",
+      "template": "split",
+      "narration": "E é aqui que entra a mágica da regra cinquenta, trinta, vinte. Ela não foi criada pra te proibir de viver, mas pra devolver o controle da sua grana. A ideia é fatiar o seu salário líquido em três caixinhas bem definidas: cinquenta por cento pras necessidades básicas, trinta por cento pro seu estilo de vida e vinte por cento pro seu futuro financeiro. Parece bonito no papel, mas calma que tem um detalhe que quase todo mundo erra na hora de classificar esses gastos.",
+      "data": {
+        "left": {
+          "label": "O jeito comum",
+          "icon": "warning",
+          "points": [
+            "Paga contas sem teto fixo",
+            "Gasta o que sobra sem rumo",
+            "Nunca sobra nada pro futuro"
+          ]
+        },
+        "right": {
+          "label": "Regra 50-30-20",
+          "icon": "safe",
+          "points": [
+            "50% para necessidades",
+            "30% para desejos pessoais",
+            "20% para suas metas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-gancho",
+      "template": "list",
+      "narration": "E sabe qual é a maior cilada de quem tenta aplicar essa divisão pela primeira vez? É confundir necessidade com desejo pessoal. Tem um gasto específico do dia a dia que nove em cada dez pessoas juram de pés juntos que é necessidade básica, mas que na verdade tá na caixinha errada devorando o salário em silêncio. No próximo bloco, a gente vai abrir a matemática exata na tela, separar item por item e te mostrar como fazer essa conta caber certinho no seu bolso.",
+      "data": {
+        "title": "O que vem a seguir",
+        "items": [
+          "O erro clássico de classificação",
+          "A matemática exata na tela",
+          "Como adaptar se o seu custo fixo passar de 50%"
+        ]
+      }
+    },
+    {
+      "id": "introducao-cilada",
+      "template": "split",
+      "narration": "E sabe qual é a maior cilada de quem tenta aplicar essa divisão pela primeira vez? É confundir necessidade com desejo pessoal. Tem um gasto específico do dia a dia que nove em cada dez pessoas juram de pés juntos que é necessidade básica, mas que na verdade tá na caixinha errada devorando o salário em silêncio.",
+      "data": {
+        "left": {
+          "label": "Necessidades",
+          "points": [
+            "Aluguel",
+            "Energia"
+          ]
+        },
+        "right": {
+          "label": "Desejos pessoais",
+          "points": [
+            "Celular novo",
+            "Sessão no cinema"
+          ]
+        }
+      }
+    },
+    {
+      "id": "necessidade-vs-desejo",
+      "template": "split",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Ela pensa que precisa gastar tudo num celular novo e sessão de cinema, mas na verdade. Ei, vamos ver no gráfico qual parte do salário da Ana é pra necessidades e qual pra desejo pessoal. Olha só: um real. quinhentos pra necessidades e um real. duzentos pra desejo.",
+      "data": {
+        "left": {
+          "label": "Necessidades",
+          "points": [
+            "Aluguel R$ 600",
+            "Energia R$ 300"
+          ]
+        },
+        "right": {
+          "label": "Desejos pessoais",
+          "points": [
+            "Celular novo R$ 800",
+            "Sessão de cinema R$ 400"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regra-50-30-20",
+      "template": "counter",
+      "narration": "A regra cinquenta-trinta-vinte é simples: cinquenta por cento pra necessidades, trinta por cento pra desejos pessoais e vinte por cento pra investimentos. Olha só o que a gente faz com os um real. oitocentos restantes do salário da Ana. Deixando de lado o celular novo e sessão de cinema, novecentos reais vão para necessidades (aluguel + energia), quinhentos e quarenta reais pra desejo pessoal e trezentos e sessenta reais pra investimentos.",
+      "data": {
+        "label": "Divisão do salário da Ana",
+        "from": 1800,
+        "to": 1800,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "50% pra necessidades, 30% pra desejo pessoal e 20% pra investimentos.",
+        "badge": "Regra 50-3"
+      }
+    },
+    {
+      "id": "necessidades",
+      "template": "bars",
+      "narration": "Vou te mostrar exatamente onde estão essas necessidades. Aqui temos seiscentos reais pra aluguel e trezentos reais pra energia, totalizando os novecentos reais de necessidades. E olha só: sessenta por cento do salário da Ana vai para isso. É uma porcentagem enorme que pode te deixar sem dinheiro no bolso.",
+      "data": {
+        "title": "Necessidades do salário da Ana",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Aluguel",
+            "value": 600,
+            "color": "gold"
+          },
+          {
+            "label": "Energia",
+            "value": 300,
+            "color": "red"
+          }
+        ],
+        "caption": "60% do salário da Ana vão para aluguel e energia. Isso pode te deixar sem grana."
+      }
+    },
+    {
+      "id": "desejos-pessoais",
+      "template": "bars",
+      "narration": "Agora, o desejo pessoal. Olha só os quinhentos e quarenta reais que Ana gastou em coisas que gostaria de ter. E aí vem a pergunta: eles são realmente necessidades? Pensa comigo: vale a pena gastar tanto dinheiro nisso? Ou você poderia economizar e investir esses trezentos e sessenta reais para o futuro?",
+      "data": {
+        "title": "Desejos pessoais do salário da Ana",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Celular novo",
+            "value": 800,
+            "color": "gold"
+          },
+          {
+            "label": "Sessão de cinema",
+            "value": 400,
+            "color": "red"
+          }
+        ],
+        "caption": "54% do salário da Ana foram gastos nesses desejos pessoais. Você faria isso?"
+      }
+    },
+    {
+      "id": "investimentos",
+      "template": "bars",
+      "narration": "E por último, os trezentos e sessenta reais que Ana economizou pra investir. Isso é incrível! Olha só como a regra cinquenta-trinta-vinte pode te ajudar a organizar o dinheiro e garantir uma renda extra no futuro. Agora, vamos ver como essa divisão caber certinho no seu bolso. Vem comigo nessa conta!",
+      "data": {
+        "title": "Investimentos do salário da Ana",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Investimentos",
+            "value": 360,
+            "color": "gold"
+          },
+          {
+            "label": "Renda extra para o amanh",
+            "value": 20,
+            "color": "white"
+          }
+        ],
+        "caption": "Os R$ 360 economizados podem ser investidos e gerar renda extra. Vamos ver como!"
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "list",
+      "narration": "E aí, você viu como a regra cinquenta-trinta-vinte pode te ajudar? Resumindo: cinquenta por cento pra necessidades (aluguel e energia), trinta por cento pra desejo pessoal (coisas que gosta) e vinte por cento pra investimentos. Agora, é só colocar esses cálculos no seu orçamento e ver o poder dessa regra na prática.",
+      "data": {
+        "title": "Resumo da regra 50-30-20",
+        "items": [
+          "50% pra necessidades (aluguel e energia)",
+          "30% pra desejo pessoal (coisas que gosta)",
+          "20% pra investimentos"
+        ]
+      }
+    },
+    {
+      "id": "erros-necessidade-desejo",
+      "template": "split",
+      "narration": "Só que na vida real, tem uma pegadinha que faz muita gente desistir logo no segundo mês: confundir necessidade básica com desejo disfarçado. Pensa comigo: comer é uma necessidade indiscutível, mas pedir comida por aplicativo três vezes na semana porque bateu preguiça de cozinhar já entra nos trinta por cento do lazer. Ter internet em casa pra trabalhar ou estudar é essencial, mas pagar pelo plano mais caro só por vaidade não é. Quando você mascara um capricho dizendo que é necessidade, estoura o teto dos cinquenta por cento e a conta não fecha.",
+      "data": {
+        "left": {
+          "label": "Necessidade Real",
+          "icon": "safe",
+          "points": [
+            "Supermercado básico",
+            "Moradia e contas de energia",
+            "Transporte para o trabalho"
+          ]
+        },
+        "right": {
+          "label": "Desejo Disfarçado",
+          "icon": "warning",
+          "points": [
+            "Delivery por comodidade",
+            "Planos de assinatura caros",
+            "Compras por impulso"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erro-pagar-futuro",
+      "template": "counter",
+      "narration": "Outro erro clássico é esperar sobrar dinheiro no fim do mês pra guardar os vinte por cento. Olha só: nunca vai sobrar. O segredo que muda o jogo é pagar o seu futuro primeiro. Assim que o pagamento cair na conta, você já separa essa fatia antes de qualquer outra despesa. Se você ganha três mil reais e guarda vinte por cento todo mês, que são seiscentos reais, em apenas um ano você acumula sete mil e duzentos reais sem contar os rendimentos. Olha a diferença que isso faz na sua tranquilidade e na segurança da sua família!",
+      "data": {
+        "label": "Reserva acumulada em 1 ano (R$ 600/mês)",
+        "from": 0,
+        "to": 7200,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "20% ao mês",
+        "caption": "Total guardado em 12 meses antes dos juros renderem"
+      }
+    },
+    {
+      "id": "adaptacao-orcamento",
+      "template": "bars",
+      "narration": "Agora, você pode estar pensando: mas a conta de luz subiu, o mercado tá caro e minhas despesas essenciais já passam de metade do salário. O que eu faço? Calma, a regra cinquenta, trinta, vinte não é uma camisa de força. Se a sua realidade hoje é mais apertada, você pode começar adaptando pro modelo setenta, vinte, dez. Setenta por cento pras contas essenciais, vinte por cento pro seu estilo de vida e dez por cento guardados. O importante não é a perfeição no primeiro mês, e sim criar o hábito de nunca gastar tudo o que ganha.",
+      "data": {
+        "title": "Adaptação para orçamentos apertados",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Necessidades",
+            "value": 70,
+            "color": "red"
+          },
+          {
+            "label": "Estilo de Vida",
+            "value": 20,
+            "color": "gold"
+          },
+          {
+            "label": "Futuro",
+            "value": 10,
+            "color": "green"
+          }
+        ],
+        "caption": "Comece com 70/20/10 e ajuste aos poucos até o 50/30/20"
+      }
+    },
+    {
+      "id": "passo-a-passo-pratico",
+      "template": "list",
+      "narration": "Pra você colocar tudo isso em prática a partir de hoje sem se enrolar, segue esse passo a passo simples. Primeiro: anote tudo o que você gasta durante trinta dias, seja num caderno ou no bloco de notas do celular. Segundo: separe os gastos nessas três categorias pra enxergar onde o dinheiro tá vazando. Terceiro: assim que receber o próximo salário, transfira os seus vinte por cento logo no primeiro dia. E quarto: ajuste os seus boletos e compras pra caberem nos cinquenta e trinta por cento sem usar o limite da conta nem cartão.",
+      "data": {
+        "title": "Plano prático em 4 passos",
+        "items": [
+          "1. Anote todos os gastos por 30 dias",
+          "2. Separe em necessidades, desejos e futuro",
+          "3. Pague o seu futuro no dia do pagamento",
+          "4. Ajuste suas contas fixas e variáveis"
+        ]
+      }
+    },
+    {
+      "id": "fechamento-e-cta",
+      "template": "outro",
+      "narration": "Dominar o seu dinheiro não é sobre cortar o cafezinho ou viver uma vida sem graça, mas sobre ter clareza de onde cada centavo tá indo pra construir a sua liberdade. Fazendo essa divisão certinha, você dorme com a cabeça tranquila sabendo que as contas estão pagas, você aproveitou a vida e ainda construiu o seu futuro. Agora me conta aqui nos comentários: olhando pros seus gastos hoje, qual dessas três partes costuma estourar o orçamento todo mês? E se esse conteúdo te ajudou, se inscreve aí no canal que toda semana tem vídeo novo pra virar a chave da sua mente financeira.",
+      "data": {
+        "title": "Assuma o controle do seu salário todo mês",
+        "points": [
+          "50% Necessidades básicas em dia",
+          "30% Desejos e estilo de vida sem culpa",
+          "20% Investimentos e liberdade futura"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
