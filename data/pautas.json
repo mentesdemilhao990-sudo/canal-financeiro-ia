@@ -774,6 +774,25 @@
         "O SEGREDO dos 3 potes para o dinheiro SOBRAR"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-16",
+      "tema": "volta-as-aulas",
+      "nome": "Gastos de começo de ano",
+      "pontos": 4.8,
+      "manchetes": [
+        "Vale antecipar o pagamento do IPVA e do IPTU 2027? - GZH",
+        "Para onde vai o meu dinheiro? Economia no material escolar começa dentro de casa com reaproveitamento de itens - O Estado Online"
+      ],
+      "episodios": [
+        "2026-12-16-volta-as-aulas-longo",
+        "2026-12-16-volta-as-aulas-short"
+      ],
+      "titulos": [
+        "Como VENCER os GASTOS de janeiro sem se afundar em dívidas",
+        "Como SOBREVIVER ao COMBO de janeiro sem pedir empréstimo"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

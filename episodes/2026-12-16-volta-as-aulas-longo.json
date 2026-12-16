@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-16-volta-as-aulas-longo",
+  "formato": "longo",
+  "title": "Como VENCER os GASTOS de janeiro sem se afundar em dívidas",
+  "description": "IPVA, IPTU e material escolar chegam juntos todo começo de ano e pesam no bolso. Descubra como se organizar, entender se vale a pena parcelar ou pagar à vista e proteger seu orçamento sem desespero.",
+  "tags": [
+    "gastos de começo de ano",
+    "ipva e iptu",
+    "material escolar",
+    "planejamento financeiro",
+    "educação financeira",
+    "economizar dinheiro",
+    "contas de janeiro"
+  ],
+  "targetDurationSeconds": 640,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "p1-cena-1",
+      "template": "hook",
+      "narration": "Todo começo de ano é a mesma história. O ano mal começou, a gente ainda tá com a cabeça nas férias, e de repente chega aquele combo destruidor de boletos: imposto sobre carro, imposto sobre a casa, matrícula, uniforme, lista infinita de material escolar. Parece que caiu um meteoro no bolso do brasileiro, né? Só que tem uma coisa que ninguém fala: janeiro não é surpresa pra ninguém. O calendário não mudou. Então por que todo ano esse mês quebra tanta gente trabalhadora? Se você quer parar de passar esse sufoco e entender como virar o jogo agora, fica comigo até o fim deste vídeo.",
+      "data": {
+        "kicker": "O PESADELO DE JANEIRO",
+        "title": "O Combo de Começo de Ano",
+        "subtitle": "IPVA, IPTU e material escolar sem desespero"
+      }
+    },
+    {
+      "id": "p1-cena-2",
+      "template": "split",
+      "narration": "Olha só o que acontece na prática com a maioria das famílias. Em dezembro, entra o décimo terceiro salário e parece que a vida financeira finalmente respirou aliviada. A gente compra os presentes, faz a ceia de fim de ano e aproveita. Só que aí chega a primeira semana de janeiro, e o que era alívio vira desespero. De um lado, as contas normais da casa que continuam vencendo todo mês. Do outro lado, essa avalanche de despesas anuais concentradas em menos de trinta dias. O resultado é aquela sensação sufocante de já começar o ano devendo pro banco.",
+      "data": {
+        "left": {
+          "label": "Dezembro Ilusório",
+          "icon": "coin",
+          "points": [
+            "Décimo terceiro na conta",
+            "Festas e presentes",
+            "Sensação de alívio"
+          ]
+        },
+        "right": {
+          "label": "Janeiro Real",
+          "icon": "warning",
+          "points": [
+            "IPVA e IPTU vencendo",
+            "Material e matrículas",
+            "Fatura pesada do cartão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p1-cena-3",
+      "template": "bars",
+      "narration": "Pra gente enxergar o tamanho do problema, pensa comigo no caso do Carlos. Ele ganha um salário de quatro mil reais por mês e cuida das contas com todo cuidado. Mas em janeiro, além do aluguel e do supermercado, chegam as contas de início de ano. O imposto do carro dele veio em mil e quinhentos reais. O imposto da casa veio em oitocentos reais. E a lista de material escolar com uniforme da filha ficou em mil e duzentos reais. Somando só esses três boletos, são três mil e quinhentos reais de uma vez só. É quase o salário inteiro dele que some num estalo de dedos.",
+      "data": {
+        "title": "O Combo de Começo de Ano do Carlos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "IPVA",
+            "value": 1500,
+            "color": "red"
+          },
+          {
+            "label": "IPTU",
+            "value": 800,
+            "color": "gold"
+          },
+          {
+            "label": "Material Escolar",
+            "value": 1200,
+            "color": "white"
+          }
+        ],
+        "caption": "Total extra: R$ 3.500 no mesmo mês"
+      }
+    },
+    {
+      "id": "p1-cena-4",
+      "template": "counter",
+      "narration": "E aí vem aquele aperto no peito: como é que alguém que ganha quatro mil reais consegue pagar três mil e quinhentos de gastos extras sem se endividar? É por isso que muita gente cai direto na armadilha do parcelamento sem planejamento ou, pior ainda, no rotativo do cartão de crédito. Se o Carlos empurra essa conta de três mil e quinhentos reais pro rotativo, em apenas seis meses essa dívida pode saltar pra mais de cinco mil e seiscentos reais por causa dos juros abusivos. Dá pra entender o desespero de tanta família que não consegue dormir à noite?",
+      "data": {
+        "label": "Dívida de R$ 3.500 no rotativo em 6 meses",
+        "from": 3500,
+        "to": 5650,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Juros do rotativo devoram o orçamento",
+        "badge": "Alerta"
+      }
+    },
+    {
+      "id": "p1-cena-5",
+      "template": "list",
+      "narration": "Só que existe uma saída inteligente pra esse pesadelo, e ela começa desarmando as armadilhas clássicas. A primeira grande dúvida é sempre: vale a pena pagar tudo à vista pra pegar aquele descontinho de três a cinco por cento, ou é melhor parcelar sem juros? E tem mais: você sabia que existe um desses três vilões de janeiro que faz as famílias gastarem até o dobro do que precisavam, simplesmente por um hábito inocente que quase todo mundo comete na papelaria? A gente vai desvendar essa conta exata agora mesmo, passo a passo.",
+      "data": {
+        "title": "As Grandes Dúvidas de Janeiro",
+        "items": [
+          "Pagar à vista com desconto ou parcelar?",
+          "De onde tirar o dinheiro sem aperto?",
+          "O erro que dobra o custo do material",
+          "O método pra não sofrer no próximo ano"
+        ]
+      }
+    },
+    {
+      "id": "analise-a-vista-parcelado",
+      "template": "split",
+      "narration": "Vamos começar pela dúvida dos impostos: pagar à vista com desconto ou parcelar sem juros? A regra é clara: se você já tem o dinheiro separado e o abatimento for atraente, vale a pena pagar de uma vez. Mas olha o perigo: isso só funciona se você não for zerar a sua reserva financeira. Se pagar à vista fizer faltar dinheiro pro básico e você tiver que entrar no limite da conta ou no rotativo do cartão, esse pequeno desconto vira um prejuízo enorme logo em seguida.",
+      "data": {
+        "left": {
+          "label": "Pagar à Vista",
+          "icon": "safe",
+          "points": [
+            "Desconto de 3% a 5%",
+            "Exige reserva já montada",
+            "Risco de desfalcar o caixa"
+          ]
+        },
+        "right": {
+          "label": "Parcelar sem Juros",
+          "icon": "coin",
+          "points": [
+            "Mantém dinheiro na mão",
+            "Sem acréscimo de juros",
+            "Protege o fluxo mensal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conta-desconto-real",
+      "template": "bars",
+      "narration": "Pensa comigo num imposto de dois mil reais com três por cento de desconto. O abatimento dá exatamente sessenta reais. Faz sentido secar a sua conta no começo do mês só pra economizar sessenta reais? Se o parcelamento for sem juros, muitas vezes é melhor manter o dinheiro seguro e pagar as parcelas com a renda que entra a cada mês. Desconto só é vantagem quando você já se planejou pra ele e continua com fôlego financeiro.",
+      "data": {
+        "title": "Imposto de R$ 2.000: À Vista vs Parcelado",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Cota única (3% desc.)",
+            "value": 1940,
+            "color": "green"
+          },
+          {
+            "label": "Parcelado em 5x",
+            "value": 2000,
+            "color": "gold"
+          }
+        ],
+        "caption": "Diferença de apenas R$ 60 no valor total"
+      }
+    },
+    {
+      "id": "armadilha-do-cheque-especial",
+      "template": "counter",
+      "narration": "E sabe por que isso é perigoso? Porque os juros do cheque especial passam facilmente de oito por cento ao mês. Se você economizou três por cento no imposto, mas precisou cobrir despesas básicas com o limite da conta, aquela economia de sessenta reais é engolida em poucos dias pelos juros do banco. A grande prioridade em janeiro não é caçar desconto a todo custo, mas sim proteger a sua segurança e não criar novas dívidas.",
+      "data": {
+        "label": "Juros do cheque especial ao mês",
+        "from": 0,
+        "to": 8.5,
+        "suffix": "%",
+        "decimals": 1,
+        "trend": "up",
+        "badge": "Cuidado",
+        "caption": "Engole qualquer desconto de imposto em poucos dias"
+      }
+    },
+    {
+      "id": "metodo-material-escolar",
+      "template": "list",
+      "narration": "Agora vamos pro segundo vilão de janeiro: o material escolar. O primeiro passo pra economizar é fazer uma auditoria em casa antes de ir às compras. Mochila, estojo, tesoura, régua e lápis do ano passado quase sempre podem ser reaproveitados. O segundo passo é se juntar com outros pais da escola pra comprar itens básicos em atacado. Comprando caixas fechadas de cadernos ou canetas, o valor por unidade cai bastante.",
+      "data": {
+        "title": "Passos para Gastar Menos no Material",
+        "items": [
+          "Auditar itens usados em casa antes de comprar",
+          "Fazer compras coletivas em lojas de atacado",
+          "Evitar levar as crianças para a papelaria"
+        ]
+      }
+    },
+    {
+      "id": "resposta-curiosidade-personagem",
+      "template": "bars",
+      "narration": "E lembra da curiosidade sobre o hábito inocente que dobra o gasto na papelaria? A resposta é simples: comprar material com personagem da moda. Olha essa comparação: um caderno simples custa cerca de dez reais. O mesmíssimo caderno, só que com a capa do desenho ou filme famoso, pula pra trinta e cinco reais. É o mesmo papel, a mesma utilidade, mas custa mais que o triplo. Multiplique isso por vários cadernos e o estrago tá feito.",
+      "data": {
+        "title": "Preço de Caderno Espiral de 200 Folhas",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Capa básica neutra",
+            "value": 10,
+            "color": "green"
+          },
+          {
+            "label": "Capa de personagem",
+            "value": 35,
+            "color": "red"
+          }
+        ],
+        "caption": "O mesmo papel custa mais do que o triplo pela estampa"
+      }
+    },
+    {
+      "id": "impacto-final-material",
+      "template": "split",
+      "narration": "Repara só na diferença. Uma lista completa com itens de marca licenciada bate facilmente seiscentos reais. Já a mesma lista com produtos neutros e reaproveitando itens de casa cai pra cerca de duzentos e oitenta reais. São mais de trezentos reais de economia direta no seu bolso. Juntando essa postura no material com a decisão certa nos impostos, o peso do mês diminui pela metade.",
+      "data": {
+        "left": {
+          "label": "Compra por Impulso",
+          "icon": "warning",
+          "points": [
+            "Itens de personagens da moda",
+            "Comprado sem pesquisar antes",
+            "Custo total: R$ 600"
+          ]
+        },
+        "right": {
+          "label": "Compra Consciente",
+          "icon": "growth",
+          "points": [
+            "Itens básicos de capa neutra",
+            "Reaproveitamento de casa",
+            "Custo total: R$ 280"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3-erros-comuns",
+      "template": "split",
+      "narration": "Só que mesmo entendendo isso, muita gente cai em três armadilhas clássicas que botam tudo a perder. O primeiro erro é achar que pagar tudo à vista é sempre a melhor escolha, mesmo que isso deixe a sua conta bancária zerada. Pensa comigo: adianta economizar sessenta reais de desconto no imposto se na semana que vem você precisar entrar no limite da conta e pagar oitenta de juros? Não adianta nada. O segundo erro grave é empurrar o problema pro cartão de crédito em doze parcelas sem anotar. Janeiro do ano seguinte chega, e você ainda tá pagando a mochila do ano passado.",
+      "data": {
+        "left": {
+          "label": "Erro Comum",
+          "icon": "warning",
+          "points": [
+            "Zerar reserva por desconto pequeno",
+            "Entrar no cheque especial",
+            "Parcelar mochila em doze vezes"
+          ]
+        },
+        "right": {
+          "label": "Escolha Certa",
+          "icon": "safe",
+          "points": [
+            "Manter reserva de segurança",
+            "Parcelar sem juros se faltar caixa",
+            "Compras conscientes e anotadas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3-grafico-impacto",
+      "template": "bars",
+      "narration": "E olha o tamanho desse estrago quando a gente coloca na ponta do lápis. Se você acumula os boletos de janeiro no rotativo do cartão, uma conta de dois mil reais vira facilmente mais de quatro mil reais até o fim do ano. Por outro lado, quem se planeja e distribui esse valor ao longo dos meses paga exatamente o valor original, sem alimentar o banco com juros abusivos. Dá uma olhada na tela e repara na diferença gritante entre deixar a bola de neve rolar ou assumir o controle do seu dinheiro agora mesmo.",
+      "data": {
+        "title": "Impacto de uma conta de R$ 2.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Planejado sem juros",
+            "value": 2000,
+            "color": "green"
+          },
+          {
+            "label": "Bola de neve no rotativo",
+            "value": 4200,
+            "color": "red"
+          }
+        ],
+        "caption": "O descontrole com juros pode mais que dobrar o custo inicial das contas"
+      }
+    },
+    {
+      "id": "p3-plano-pratico",
+      "template": "list",
+      "narration": "Pra você nunca mais passar por esse sufoco, aqui tá o plano prático em quatro passos simples. Primeiro: faça o levantamento real de todos os custos de início de ano, somando impostos, matrículas e material. Segundo: se você já tem a reserva e o desconto vale a pena, quite à vista; se não tem, parcele sem juros no carnê da prefeitura ou do estado, nunca no rotativo. Terceiro: faça compras escolares com lista fechada e sem crianças. E quarto: comece hoje a guardar um doze avos desse total todo mês pra bancar o próximo janeiro.",
+      "data": {
+        "title": "Plano em 4 passos para janeiro",
+        "items": [
+          "1. Somar todos os custos previstos",
+          "2. Pagar à vista só com reserva intacta",
+          "3. Compras escolares com lista fechada",
+          "4. Guardar um doze avos da conta todo mês"
+        ]
+      }
+    },
+    {
+      "id": "p3-reserva-mensal",
+      "template": "counter",
+      "narration": "Essa última dica é o verdadeiro segredo de quem nunca se aperta no começo do ano. Se os seus gastos de janeiro deram três mil reais, não tente tirar essa quantia inteira do salário de uma vez só. Divide esse valor por doze meses. Isso dá exatamente duzentos e cinquenta reais por mês guardados a partir de fevereiro. Quando o próximo ano chegar, você vai ter os três mil reais prontos na conta, rendendo juros a seu favor em vez de pagar taxa pro banco. Parece simples, e realmente é, só exige constância.",
+      "data": {
+        "label": "Total acumulado para o próximo janeiro",
+        "from": 0,
+        "to": 3000,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Poupando R$ 250 por mês de fevereiro a janeiro",
+        "badge": "Planejado"
+      }
+    },
+    {
+      "id": "p3-resumo-fechamento",
+      "template": "outro",
+      "narration": "Resumindo o que vimos hoje: janeiro não precisa ser o mês do desespero. Você desarma essa bomba escolhendo com calma entre desconto e parcelamento sem juros, pesquisando o material escolar com foco no que é essencial e criando o hábito de diluir esses custos ao longo do ano inteiro. Agora me conta aqui nos comentários: como tão os seus boletos de começo de ano? Você conseguiu pagar à vista ou teve que parcelar? E se esse vídeo te ajudou a clarear as ideias, se inscreve no canal que toda semana tem conteúdo direto ao ponto pra você.",
+      "data": {
+        "title": "Janeiro sob controle:\no seu ano sem sufoco",
+        "points": [
+          "Avalie desconto contra parcelamento",
+          "Economize no material essencial",
+          "Guarde uma fatia todo mês"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

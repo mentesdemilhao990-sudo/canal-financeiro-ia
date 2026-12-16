@@ -1,0 +1,175 @@
+{
+  "id": "2026-12-16-volta-as-aulas-short",
+  "formato": "short",
+  "title": "Como SOBREVIVER ao COMBO de janeiro sem pedir empréstimo",
+  "description": "IPVA, IPTU e material escolar não precisam virar uma bola de neve de dívidas. Aprenda a avaliar se compensa pagar à vista ou parcelado, como cortar gastos no material escolar e o método para nunca mais passar sufoco no começo do ano.",
+  "tags": [
+    "finanças pessoais",
+    "gastos de janeiro",
+    "ipva",
+    "iptu",
+    "material escolar",
+    "economia doméstica",
+    "orçamento"
+  ],
+  "targetDurationSeconds": 122,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Todo começo de ano é o mesmo sufoco: IPVA, IPTU e material escolar chegam juntos. Sem plano, seu salário some antes do dia dez. Mas dá pra encarar esse combo sem dívida, e eu te mostro a conta agora.",
+      "data": {
+        "kicker": "Gastos de Janeiro",
+        "title": "Sobreviva ao Combo",
+        "subtitle": "IPVA, IPTU e escola sem sufoco"
+      }
+    },
+    {
+      "id": "cena-2-split",
+      "template": "split",
+      "narration": "O maior erro é parcelar tudo no susto. Quando você empurra essas contas sem pensar, janeiro dura o ano inteiro. Só que nem todo boleto deve ser pago do mesmo jeito, olha só.",
+      "data": {
+        "left": {
+          "label": "No Desespero",
+          "icon": "warning",
+          "points": [
+            "Parcela tudo no cartão",
+            "Paga juros desnecessários",
+            "Dívida dura o ano todo"
+          ]
+        },
+        "right": {
+          "label": "Com Estratégia",
+          "icon": "safe",
+          "points": [
+            "Analisa descontos reais",
+            "Reaproveita materiais",
+            "Planejamento mensal"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-counter",
+      "template": "counter",
+      "narration": "Pensa no Carlos. Ele ganha três mil e quinhentos reais e recebeu dois mil e quatrocentos em boletos. Se ele vacilar no rotativo do cartão, essa dívida explode pra mais de três mil reais.",
+      "data": {
+        "label": "Dívida se enrolar no rotativo",
+        "from": 2400,
+        "to": 3200,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Gastos de R$ 2.400 viram bola de neve",
+        "badge": "Cuidado"
+      }
+    },
+    {
+      "id": "cena-4-split",
+      "template": "split",
+      "narration": "Sobre IPVA e IPTU: só pague à vista se o desconto for alto e você tiver o valor sem zerar a reserva. Se o desconto for baixo e não tiver juros, parcelar com o dinheiro rendendo compensa bem mais.",
+      "data": {
+        "left": {
+          "label": "Pagar à Vista",
+          "icon": "coin",
+          "points": [
+            "Desconto atrativo",
+            "Sem parcelas no ano",
+            "Não zera sua reserva"
+          ]
+        },
+        "right": {
+          "label": "Parcelar sem Juros",
+          "icon": "growth",
+          "points": [
+            "Desconto baixo ou nulo",
+            "Preserva o caixa",
+            "Saldo rende guardado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-bars",
+      "template": "bars",
+      "narration": "Já no material escolar, a economia começa em casa, como saiu nas notícias. Reaproveitar estojo e mochila e comprar itens básicos no atacado corta a conta fácil de oitocentos pra quatrocentos reais.",
+      "data": {
+        "title": "Custo Médio do Material",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Comprando tudo novo",
+            "value": 800,
+            "color": "red"
+          },
+          {
+            "label": "Reaproveitando itens",
+            "value": 400,
+            "color": "green"
+          }
+        ],
+        "caption": "Economia de até 50% reaproveitando em casa"
+      }
+    },
+    {
+      "id": "cena-6-linechart",
+      "template": "lineChart",
+      "narration": "E o segredo pro próximo ano é ratear. Se a conta de janeiro é dois mil e quatrocentos reais, guardando duzentos por mês desde fevereiro você chega no fim do ano com tudo pago e sem estresse.",
+      "data": {
+        "title": "Reserva Antecipada do Início do Ano",
+        "xLabels": [
+          "Fev",
+          "Abr",
+          "Jun",
+          "Ago",
+          "Out",
+          "Dez"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Guardando R$ 200/mês",
+            "color": "green",
+            "values": [
+              200,
+              600,
+              1000,
+              1400,
+              1800,
+              2400
+            ]
+          }
+        ],
+        "caption": "R$ 200 mensais cobrem o início do ano"
+      }
+    },
+    {
+      "id": "cena-7-list",
+      "template": "list",
+      "narration": "O plano prático: avalie o desconto do imposto, reaproveite o material escolar que já tem em casa e comece o rateio mensal pro ano que vem já no mês que vem.",
+      "data": {
+        "title": "3 Passos Contra o Sufoco",
+        "items": [
+          "Avalie desconto de IPTU e IPVA",
+          "Reaproveite materiais escolares",
+          "Comece o rateio mensal em fevereiro"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Janeiro não precisa tirar sua paz se você tiver método. Comenta aí: você paga esses impostos à vista ou parcelado? Se isso te ajudou, se inscreve no canal que toda semana tem mais.",
+      "data": {
+        "title": "Janeiro sob controle\nsem dívidas",
+        "points": [
+          "Compare à vista vs parcelado",
+          "Olhe o armário antes de gastar",
+          "Rateie os custos durante o ano"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
