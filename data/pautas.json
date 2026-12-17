@@ -793,6 +793,23 @@
         "Como SOBREVIVER ao COMBO de janeiro sem pedir empréstimo"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-17",
+      "tema": "diversificacao",
+      "nome": "Diversificação",
+      "pontos": 4.8,
+      "manchetes": [
+        "Este investimento oferece diversificação, renda fixa com menos IR e exposição a big techs e IA - Seu Dinheiro",
+        "Fundos de alocação ajudam a diversificar em meio à volatilidade - Valor Econômico"
+      ],
+      "episodios": [
+        "2026-12-17-diversificacao-longo"
+      ],
+      "titulos": [
+        "O PERIGO invisível que pode DESTRUIR sua reserva financeira"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }

@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-17-diversificacao-longo",
+  "formato": "longo",
+  "title": "O PERIGO invisível que pode DESTRUIR sua reserva financeira",
+  "description": "Você passou anos economizando e colocou tudo no mesmo lugar achando que estava seguro? Entenda por que a falta de diversificação é o maior risco para o seu patrimônio e como evitar o erro que já fez muita gente perder quase metade do que guardou.",
+  "tags": [
+    "diversificação",
+    "investimentos",
+    "educação financeira",
+    "reserva de emergência",
+    "finanças pessoais",
+    "renda fixa",
+    "risco financeiro"
+  ],
+  "targetDurationSeconds": 586,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você passa anos suando pra guardar cada centavo, escolhe um investimento que parece perfeito e acha que fez o melhor negócio do mundo. Só que, sem perceber, acabou de cometer o erro mais perigoso das finanças: colocar todos os ovos na mesma cesta. Muita gente confunde ter dinheiro guardado com estar seguro. Mas colocar trinta mil reais em um único lugar pode ser quase tão arriscado quanto não ter reserva nenhuma se as coisas derem errado.",
+      "data": {
+        "kicker": "O ERRO QUE DESTRÓI RESERVAS",
+        "title": "O perigo de ter uma cesta só",
+        "subtitle": "Por que concentrar seu dinheiro pode custar anos de economia"
+      }
+    },
+    {
+      "id": "cena-2-ilusao",
+      "template": "split",
+      "narration": "Pensa comigo. Quando a gente escolhe uma única aplicação que parece boa, a gente acha que está sendo prático e esperto. Afinal, pra que complicar se aquilo tá rendendo, né? Só que o mercado financeiro não perdoa excesso de confiança. O que parece uma rocha sólida hoje pode balançar amanhã por motivos fora do seu controle: uma crise no setor, uma virada na economia ou juros mudando de direção. Confiar todo o seu futuro a uma única aposta não é estratégia, é roleta russa com o seu suor.",
+      "data": {
+        "left": {
+          "label": "Ilusão de Foco",
+          "icon": "warning",
+          "points": [
+            "Aposta em um só ativo",
+            "Sensação falsa de controle",
+            "Risco total e concentrado"
+          ]
+        },
+        "right": {
+          "label": "Realidade Crua",
+          "icon": "chart",
+          "points": [
+            "Mercado imprevisível",
+            "Mudanças repentinas de juros",
+            "Queda que você não controla"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "bars",
+      "narration": "Pra você ver o tamanho do perigo, imagina o caso do Marcos. Ele ganha quatro mil reais por mês e passou cinco anos economizando quinhentos reais todo santo mês. Juntou trinta mil reais com muito sacrifício. Aí um conhecido falou de uma empresa famosa que parecia sólida e pagava rendimentos interessantes. O Marcos se empolgou e tomou uma decisão arriscada: colocou cada centavo dos trinta mil reais nessa única empresa. Na cabeça dele, estava tudo resolvido pro futuro.",
+      "data": {
+        "title": "Evolução do esforço do Marcos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Ano 1",
+            "value": 6000,
+            "color": "green"
+          },
+          {
+            "label": "Ano 3",
+            "value": 18000,
+            "color": "green"
+          },
+          {
+            "label": "Ano 5",
+            "value": 30000,
+            "color": "gold"
+          }
+        ],
+        "caption": "5 anos guardando R$ 500 todo mês aplicados em uma só cesta"
+      }
+    },
+    {
+      "id": "cena-4-o-tombo",
+      "template": "counter",
+      "narration": "Agora repara no estrago. O cenário econômico mudou, a empresa se enrolou com dívidas e o valor dela despencou quarenta por cento. Em poucos meses, os trinta mil reais do Marcos viraram dezoito mil reais. Doze mil reais evaporaram da noite pro dia. Se acontecesse uma emergência na família dele, o prejuízo estaria sacramentado. Dá uma angústia enorme ver anos de esforço escorrendo pelo ralo por causa de uma única cesta que quebrou.",
+      "data": {
+        "label": "Queda de 40% no patrimônio do Marcos",
+        "from": 30000,
+        "to": 18000,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Perda de R$ 12.000 por falta de diversificação",
+        "badge": "-40%"
+      }
+    },
+    {
+      "id": "cena-5-onde-erram",
+      "template": "list",
+      "narration": "E olha só: isso não acontece só com empresas na bolsa. Acontece com quem aposta tudo num único imóvel que fica meses vazio, ou até com quem deixa tudo parado na poupança perdendo valor pra inflação. Segundo as notícias desta semana, até grandes fundos estão mudando de estratégia pra fugir da volatilidade e espalhar o risco em fatias diferentes. Se os grandes do mercado fazem isso pra proteger o capital, por que você arriscaria tudo numa tacada só?",
+      "data": {
+        "title": "Onde as pessoas mais concentram risco",
+        "items": [
+          "Todo o dinheiro em uma única ação ou empresa",
+          "Depender de apenas um imóvel para ter renda",
+          "Deixar tudo na poupança perdendo da inflação",
+          "Achar que segurança é deixar tudo no mesmo banco"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade",
+      "template": "split",
+      "narration": "Mas agora vem o grande mistério. A maioria das pessoas que tenta dividir o dinheiro comete um erro primário: compra três coisas diferentes que sofrem com o mesmo problema ao mesmo tempo. Isso não protege contra as oscilações, é só uma ilusão. Existe uma lógica simples que ajuda a equilibrar o seu patrimônio e a diminuir os sustos sem você virar refém da sorte. E a pergunta que não quer calar é: como montar essa divisão na prática se você tem pouco dinheiro? A resposta exata vem a seguir.",
+      "data": {
+        "left": {
+          "label": "Falsa Proteção",
+          "icon": "warning",
+          "points": [
+            "Vários produtos parecidos",
+            "Mesmo risco em todos",
+            "Sensação vazia de alívio"
+          ]
+        },
+        "right": {
+          "label": "Divisão Real",
+          "icon": "growth",
+          "points": [
+            "Proteção contra choques",
+            "Equilíbrio de risco",
+            "Paz em momentos de crise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "falsa-diversificacao",
+      "template": "split",
+      "narration": "Para entender isso de verdade, pensa na clássica história de não colocar todos os ovos na mesma cesta. O que muita gente faz de errado é comprar três cestas iguaizinhas e colocar as três dentro da mesma bicicleta bamba. Se a bicicleta tombar, quebram todos os ovos do mesmo jeito. No mundo do dinheiro, isso é ter três investimentos diferentes que sofrem com o mesmo problema, como ter ações de empresas parecidas ou títulos atrelados à mesma regra. A verdadeira proteção não é acumular nomes diferentes na tela, mas ter aplicações que se equilibram entre si.",
+      "data": {
+        "left": {
+          "label": "Falsa Proteção",
+          "icon": "warning",
+          "points": [
+            "Três ativos do mesmo tipo",
+            "Cestas na mesma bicicleta",
+            "Cai tudo junto na crise"
+          ]
+        },
+        "right": {
+          "label": "Divisão Real",
+          "icon": "safe",
+          "points": [
+            "Prazos diferentes",
+            "Papéis complementares",
+            "Um protege o outro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "divisao-pratica",
+      "template": "bars",
+      "narration": "Vamos pegar um exemplo prático com números redondos. Imagina que você juntou cinco mil reais. Se você dividir essa quantia em três fatias inteligentes, o jogo muda completamente. Uma fatia de dois mil e quinhentos reais fica para a segurança imediata, com resgate rápido para imprevistos. Outra fatia de mil e quinhentos reais vai para se proteger do aumento dos preços do supermercado no médio prazo. E os últimos mil reais vão para buscar um crescimento maior ao longo dos anos. Cada pedaço do seu dinheiro passa a ter uma missão clara.",
+      "data": {
+        "title": "Exemplo Prático de Divisão de R$ 5.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Segurança Imediata",
+            "value": 2500,
+            "color": "green"
+          },
+          {
+            "label": "Proteção Inflação",
+            "value": 1500,
+            "color": "gold"
+          },
+          {
+            "label": "Crescimento Futuro",
+            "value": 1000,
+            "color": "white"
+          }
+        ],
+        "caption": "Cada parcela cumpre um papel sem você depender de um só resultado"
+      }
+    },
+    {
+      "id": "grafico-choque",
+      "template": "lineChart",
+      "narration": "E o que acontece na hora do sufoco? Olha só o que o mercado costuma mostrar ao longo dos anos. Quem aposta tudo em uma única direção vê o saldo despencar como uma montanha russa sem cinto quando surge uma crise inesperada. Por outro lado, quando você equilibra os pilares, a história é bem diferente. Enquanto o pedaço voltado para crescimento passa por uma oscilação temporária, a sua reserva segura rende mês a mês e o dinheiro protegido contra a inflação defende seu poder de compra. Você não passa noites em claro com medo de perder tudo.",
+      "data": {
+        "title": "Simulação de Carteira Durante Turbulência",
+        "xLabels": [
+          "Mês 1",
+          "Mês 3",
+          "Mês 6",
+          "Mês 9",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Tudo em Um Só",
+            "color": "red",
+            "values": [
+              5000,
+              4100,
+              2600,
+              2900,
+              3100
+            ]
+          },
+          {
+            "label": "Equilibrado",
+            "color": "green",
+            "values": [
+              5000,
+              4950,
+              4800,
+              5120,
+              5350
+            ]
+          }
+        ],
+        "caption": "A carteira equilibrada suaviza quedas bruscas no seu patrimônio"
+      }
+    },
+    {
+      "id": "impacto-queda",
+      "template": "counter",
+      "narration": "Pensa comigo: se o Marcos tivesse colocado aqueles cinco mil reais nessa carteira equilibrada, sabe qual seria o impacto real no pior momento daquele tombo? Enquanto quem concentrou tudo viu o valor cair quase pela metade, a carteira protegida caiu só quatro por cento, descendo de cinco mil para quatro mil e oitocentos reais. É uma diferença que não destrói os seus planos e que se recupera muito mais rápido. Essa é a tranquilidade que faz as pessoas experientes manterem a calma mesmo quando as manchetes falam de volatilidade.",
+      "data": {
+        "label": "Valor no Pior Mês da Crise",
+        "from": 5000,
+        "to": 4800,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "down",
+        "badge": "-4%",
+        "caption": "Queda contida de 4% contra perda severa de quase metade do valor"
+      }
+    },
+    {
+      "id": "resposta-curiosidade",
+      "template": "split",
+      "narration": "E agora vem a resposta daquela pergunta: dá para fazer isso tendo pouco dinheiro? A resposta é sim, com certeza. Você não precisa ter rios de dinheiro nem abrir conta em dez lugares diferentes. Hoje em dia, com valores a partir de trinta ou cinquenta reais, já é possível acessar títulos do governo ou aplicações conservadoras que protegem contra a perda do poder de compra. Você não precisa inventar moda nem acompanhar cotações o dia inteiro. Com duas ou três escolhas simples e bem pensadas, você já cria a sua própria blindagem financeira.",
+      "data": {
+        "left": {
+          "label": "Mito Comum",
+          "icon": "coin",
+          "points": [
+            "Exige fortunas",
+            "Contas em dez corretoras",
+            "Acompanhar tela todo dia"
+          ]
+        },
+        "right": {
+          "label": "Realidade Simples",
+          "icon": "growth",
+          "points": [
+            "A partir de R$ 30",
+            "Apenas 2 ou 3 escolhas",
+            "Paz mental e consistência"
+          ]
+        }
+      }
+    },
+    {
+      "id": "invisivel-perigo",
+      "template": "list",
+      "narration": "Você passou anos suando pra guardar cada centavo, escolheu um investimento que parecia perfeito. Mas e se tudo isso fosse em vão? A pergunta é: você sabia do perigo invisível que pode destruir sua reserva financeira? Vamos descobrir agora como evitar essa armadilha.",
+      "data": {
+        "title": "Descubra por que não colocar todos os ovos na mesm",
+        "items": [
+          "PERIGO INVISÍVEL",
+          "tão importante para proteger seu dinheiro!"
+        ]
+      }
+    },
+    {
+      "id": "perigo-invisivel-explicado",
+      "template": "split",
+      "narration": "Pensa comigo. Quando você escolhe uma única aplicação que parece boa, acha que está seguro. Mas o perigo vem quando a situação muda. Imagina o caso do Marcos. Ele ganha quatro mil reais por mês e investiu tudo num fundo de renda fixa. Tudo parecia tranquilo. Até que a empresa se enrolou com dívidas.",
+      "data": {
+        "left": {
+          "label": "Marcos",
+          "points": [
+            "Ganha R$ 4.000/mês",
+            "Investiu tudo num fundo de renda fixa"
+          ]
+        },
+        "right": {
+          "label": "E agora?",
+          "points": [
+            "Empresa se enrolou com dívidas",
+            "Investimento perde valor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "consequencia-perda",
+      "template": "counter",
+      "narration": "Agora repara no estrago. O cenário econômico mudou, a empresa se enrolou com dívidas e o valor do fundo caiu trinta por cento. Marcos perdeu doze mil reais de uma só vez! Isso não acontece só com empresas na bolsa. Acontece com quem aposta tudo num único lugar ou investimento.",
+      "data": {
+        "label": "Marcos perdeu",
+        "from": 0,
+        "to": 12000,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Investimento caiu 30% de valor",
+        "badge": "PERDA DE R"
+      }
+    },
+    {
+      "id": "resposta-pergunta",
+      "template": "bars",
+      "narration": "Mas agora vem a resposta daquela pergunta: dá para fazer isso tendo pouco dinheiro? A resposta é sim, com certeza. Você não precisa ter rios de dinheiro nem abrir conta em dez lugares diferentes. Hoje em dia, com valores a partir de trinta ou cinquenta reais, já é possível acessar títulos do governo ou aplicações conservadoras que protegem contra a perda do poder de compra.",
+      "data": {
+        "title": "Você não precisa",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Investir com R$ 30",
+            "value": 30
+          },
+          {
+            "label": "Acessar títulos do GOVER",
+            "value": 50,
+            "color": "gold"
+          },
+          {
+            "label": "Aplicações conservadoras",
+            "value": 120
+          }
+        ],
+        "caption": "Economia de R$ 30 em aplicações"
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "list",
+      "narration": "Então, resumindo: Diversifique seus investimentos para proteger seu dinheiro. Não aposte tudo num único lugar. E sempre tenha uma reserva financeira segura e conservadora. Isso te dará segurança em tempos de incerteza econômica. Comenta aí: você faria isso? Vou esperar sua resposta nos comentários!",
+      "data": {
+        "title": "Resumo",
+        "items": [
+          "Diversifique seus investimentos",
+          "Não aposte tudo num único lugar",
+          "Tenha uma reserva financeira segura"
+        ]
+      }
+    },
+    {
+      "id": "inscreva-se",
+      "template": "outro",
+      "narration": "Se isso te ajudou, se inscreve aí que toda semana tem mais dicas incríveis sobre finanças pessoais! Mande sua dúvida e sugestão nos comentários. Até a próxima, vocês da mente de milhão! Comenta aí: você faria isso? Vou esperar sua resposta nos comentários!",
+      "data": {
+        "title": "O PERIGO invisível que pode DESTRUIR sua reserva financeira",
+        "points": [
+          "Mande sua dúvida e sugestão nos comentários",
+          "Toda semana tem mais dicas incríveis sobre"
+        ],
+        "cta": "finanças pessoais"
+      }
+    }
+  ]
+}
