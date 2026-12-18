@@ -810,6 +810,27 @@
         "O PERIGO invisível que pode DESTRUIR sua reserva financeira"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-18",
+      "tema": "aposentadoria",
+      "nome": "Aposentadoria e previdência",
+      "pontos": 7,
+      "manchetes": [
+        "Fim do IOF pode devolver fôlego ao VGBL e impulsionar aportes em 2027, diz diretor da Bradesco Vida e Previdência - Money Times",
+        "Para quanto vai o salário mínimo em 2027 e qual o impacto no INSS e em outros benefícios - GZH",
+        "IPMC define como vai investir R$ 2,6 bilhões da previdência dos servidores de Curitiba em 2027 - Jornal Plural",
+        "Da viagem à aposentadoria: como tirar 11 metas financeiras do papel em 2027 com ETFs - InfoMoney"
+      ],
+      "episodios": [
+        "2026-12-18-aposentadoria-longo",
+        "2026-12-18-aposentadoria-short"
+      ],
+      "titulos": [
+        "Por que depender SÓ do INSS pode quebrar sua APOSENTADORIA?",
+        "Por que começar CEDO na PREVIDÊNCIA é crucial para APOSENTAR com dignidade"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

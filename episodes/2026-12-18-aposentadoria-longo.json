@@ -1,0 +1,376 @@
+{
+  "id": "2026-12-18-aposentadoria-longo",
+  "formato": "longo",
+  "title": "Por que depender SÓ do INSS pode quebrar sua APOSENTADORIA?",
+  "description": "Você já parou para calcular quanto vai receber quando parar de trabalhar? Descubra por que confiar apenas no INSS pode ser uma armadilha perigosa para o seu padrão de vida e como montar um plano seguro começando hoje.",
+  "tags": [
+    "aposentadoria",
+    "previdencia privada",
+    "inss",
+    "planejamento financeiro",
+    "educação financeira",
+    "investir para o futuro",
+    "vgbl",
+    "como se aposentar"
+  ],
+  "targetDurationSeconds": 679,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Se você acha que trabalhar quarenta anos e entregar o seu futuro na mão do governo é garantia de paz, eu tenho uma notícia bem desconfortável pra te dar. Mais de sessenta por cento dos aposentados no Brasil hoje recebem apenas um salário mínimo. E sabe o que é mais assustador? Quase todo mundo que ganha três, quatro ou cinco mil reais hoje na ativa, toma um susto gigantesco quando percebe que a renda vai cair pela metade do dia pra noite. A conta não fecha, o custo de vida só sobe com a idade e o cafezinho do futuro pode ficar caro demais.",
+      "data": {
+        "kicker": "A Realidade do Futuro",
+        "title": "A Ilusão do INSS",
+        "subtitle": "Mais de 60% recebem só o piso"
+      }
+    },
+    {
+      "id": "cena-2-contexto",
+      "template": "split",
+      "narration": "Olha só o que acontece. A pirâmide do nosso país inverteu. Antigamente, a gente tinha um batalhão de jovens trabalhando pra sustentar um grupinho pequeno de idosos. Hoje, a população tá vivendo muito mais e nascem cada vez menos crianças. Segundo as notícias recentes sobre as projeções do salário mínimo e da previdência, as regras continuam apertando ano após ano. O INSS foi pensado como uma rede básica de proteção social, e não como uma garantia de que você vai manter seu padrão de vida na velhice.",
+      "data": {
+        "left": {
+          "label": "Passado",
+          "icon": "growth",
+          "points": [
+            "Muitos jovens trabalhando",
+            "Poucos aposentados",
+            "Sistema em equilíbrio"
+          ]
+        },
+        "right": {
+          "label": "Hoje",
+          "icon": "warning",
+          "points": [
+            "Menos jovens no mercado",
+            "População vivendo mais",
+            "Regras mais duras"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-carlos",
+      "template": "bars",
+      "narration": "Pra você enxergar isso com clareza, pensa comigo no caso do Carlos. O Carlos tem quarenta e cinco anos, trabalha com carteira assinada e ganha cinco mil reais por mês. Ele gasta quase tudo o que ganha pagando aluguel, mercado e as contas dos filhos. Ele sempre achou que, quando chegasse a hora de parar, receberia algo parecido com o salário atual. Só que, quando a gente vai simular as regras de transição e o teto real do INSS, a renda esperada dele despenca pra perto de dois mil e quinhentos reais. Repara nisso: do nada, o Carlos perde metade do padrão de vida.",
+      "data": {
+        "title": "A Queda de Padrão do Carlos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Salário Atual",
+            "value": 5000,
+            "color": "green"
+          },
+          {
+            "label": "Estimativa INSS",
+            "value": 2500,
+            "color": "red"
+          }
+        ],
+        "caption": "Redução imediata de metade da renda mensal"
+      }
+    },
+    {
+      "id": "cena-4-custos-idade",
+      "template": "counter",
+      "narration": "E aí vem a parte que ninguém te conta quando você tem trinta ou quarenta anos: na velhice, os seus gastos não diminuem, eles só mudam de endereço. O filho cresce e sai de casa, mas o plano de saúde dobra ou triplica de preço, aparecem remédios contínuos e você precisa de mais conforto pra viver com dignidade. Cortar metade do seu dinheiro justamente na fase em que o seu corpo mais exige cuidados é uma fórmula perfeita pro desespero financeiro.",
+      "data": {
+        "label": "Gasto com Saúde na Terceira Idade",
+        "from": 350,
+        "to": 1400,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Custos médicos sobem drasticamente com o passar dos anos"
+      }
+    },
+    {
+      "id": "cena-5-duas-vias",
+      "template": "split",
+      "narration": "Por isso, você precisa entender uma coisa de uma vez por todas. Existe uma diferença brutal entre esperar o governo pagar o seu sustento e você mesmo construir o seu próprio colchão de tranquilidade. De um lado, você tem a previdência pública obrigatória, que serve pra te dar um chão. Do outro lado, você tem a previdência privada e os investimentos de longo prazo, que são as ferramentas pra garantir o teto da sua casa e o seu conforto.",
+      "data": {
+        "left": {
+          "label": "Previdência Pública",
+          "icon": "safe",
+          "points": [
+            "Obrigatória por lei",
+            "Garante o básico",
+            "Depende de leis futuras"
+          ]
+        },
+        "right": {
+          "label": "Previdência Própria",
+          "icon": "piggy",
+          "points": [
+            "Você define o valor",
+            "Garante seu conforto",
+            "Patrimônio em seu nome"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-curiosidade",
+      "template": "list",
+      "narration": "Agora, sabe o que é mais doido? A maioria das pessoas até tenta resolver isso procurando um plano de previdência no banco, mas acaba caindo em pegadinhas que devoram até quarenta por cento do rendimento futuro sem perceber. E existe um detalhe matemático quase inacreditável: se você começar dez anos mais cedo, você precisa tirar três vezes menos dinheiro do próprio bolso pra chegar exatamente no mesmo resultado. Mas como essa conta funciona na prática e qual é a escolha que muda tudo? Segura aí, porque é isso que a gente vai desvendar agora.",
+      "data": {
+        "title": "Os Maiores Desafios do Futuro",
+        "items": [
+          "Taxas escondidas nos grandes bancos",
+          "O peso de adiar o início em dez anos",
+          "A armadilha de escolher o plano errado"
+        ]
+      }
+    },
+    {
+      "id": "cena-01-duas-fases",
+      "template": "split",
+      "narration": "Pra começar, previdência privada tem duas fases muito claras. A primeira é a acumulação: você na ativa, guardando um pouco todo mês e deixando os juros compostos agirem. A segunda é o usufruto, quando você para de trabalhar e vive dessa renda. O erro é achar que previdência é um investimento único. Na verdade, ela é só uma embalagem. Se a embalagem for ruim e cobrar taxas escondidas, seu dinheiro vaza todo antes de você se aposentar.",
+      "data": {
+        "left": {
+          "label": "Fase 1: Acumular",
+          "icon": "growth",
+          "points": [
+            "Você na ativa trabalhando",
+            "Aportes mensais constantes",
+            "Juros compostos trabalhando"
+          ]
+        },
+        "right": {
+          "label": "Fase 2: Desfrutar",
+          "icon": "piggy",
+          "points": [
+            "Renda mensal na conta",
+            "Custos de vida pagos",
+            "Tranquilidade sem sustos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-02-as-taxas-vilas",
+      "template": "bars",
+      "narration": "E é aí que mora a primeira pegadinha. No banco, quase ninguém te avisa da taxa de carregamento, que cobra um pedágio a cada depósito. Pior ainda é a taxa de administração cobrada todo ano sobre o bolo todo. Olha o gráfico na tela: pagando dois e meio por cento de taxa ao ano em vez de zero vírgula sete, mais de trinta por cento do seu rendimento final simplesmente evapora ao longo de trinta anos. É dinheiro que ia pro seu bolso e foi pro banco.",
+      "data": {
+        "title": "Impacto das Taxas em 30 Anos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Taxa baixa (0,7% a.a.)",
+            "value": 480000,
+            "color": "green"
+          },
+          {
+            "label": "Taxa média (1,5% a.a.)",
+            "value": 390000,
+            "color": "gold"
+          },
+          {
+            "label": "Taxa alta (2,5% a.a.)",
+            "value": 310000,
+            "color": "red"
+          }
+        ],
+        "caption": "Simulação ilustrativa: R$ 300 por mês ao longo de 30 anos."
+      }
+    },
+    {
+      "id": "cena-03-pgbl-vs-vgbl",
+      "template": "split",
+      "narration": "Depois das taxas, vem a escolha da sopa de letrinhas: PGBL ou VGBL. Se você faz a declaração completa do imposto de renda, o PGBL permite abater até doze por cento da sua renda tributável no ano. O imposto fica pra quando você sacar, sobre o total. Mas se você é isento ou usa a declaração simplificada, o VGBL é o certo, porque no resgate o imposto cai só sobre o rendimento, protegendo o dinheiro que você guardou.",
+      "data": {
+        "left": {
+          "label": "PGBL",
+          "icon": "safe",
+          "points": [
+            "Declaração completa do IR",
+            "Abate até 12% da renda anual",
+            "Imposto sobre o total no saque"
+          ]
+        },
+        "right": {
+          "label": "VGBL",
+          "icon": "coin",
+          "points": [
+            "Declaração simplificada ou isento",
+            "Sem desconto imediato no IR",
+            "Imposto só sobre o rendimento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-04-o-poder-do-tempo",
+      "template": "lineChart",
+      "narration": "Agora vem o segredo do tempo. Imagina a Marina, que começou aos vinte e cinco anos guardando duzentos reais por mês. O Roberto deixou pra começar aos trinta e cinco, mas guardando quatrocentos, o dobro todo mês. Os dois chegam aos sessenta anos. Repara na linha: mesmo guardando o dobro todo mês, o Roberto corre atrás da máquina e não alcança a Marina, porque o tempo fez a curva dela disparar muito antes.",
+      "data": {
+        "title": "Evolução do Patrimônio até os 60 Anos",
+        "valuePrefix": "R$ ",
+        "xLabels": [
+          "25 anos",
+          "35 anos",
+          "45 anos",
+          "55 anos",
+          "60 anos"
+        ],
+        "series": [
+          {
+            "label": "Marina (início aos 25)",
+            "color": "green",
+            "values": [
+              0,
+              45000,
+              160000,
+              390000,
+              600000
+            ]
+          },
+          {
+            "label": "Roberto (início aos 35)",
+            "color": "gold",
+            "values": [
+              0,
+              0,
+              80000,
+              240000,
+              380000
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo com rentabilidade simulada."
+      }
+    },
+    {
+      "id": "cena-05-o-esforco-do-bolso",
+      "template": "counter",
+      "narration": "E aqui tá a resposta daquela curiosidade: pra chegar a cerca de seiscentos mil reais lá na frente, a Marina tirou oitenta e quatro mil reais do próprio bolso em trinta e cinco anos. Já o Roberto, pra tentar empatar o mesmo valor começando dez anos depois, precisaria desembolsar quase duzentos e cinquenta mil reais. É isso mesmo: quem adia em dez anos precisa tirar três vezes mais dinheiro do próprio salário pra chegar no mesmo lugar.",
+      "data": {
+        "label": "Esforço do Bolso de Quem Deixa pra Depois",
+        "from": 84,
+        "to": 250,
+        "prefix": "R$ ",
+        "suffix": " mil",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "+197%",
+        "caption": "Mais tempo investindo significa tirar menos do seu bolso."
+      }
+    },
+    {
+      "id": "cena-06-regras-de-ouro",
+      "template": "list",
+      "narration": "O resumo da ópera é direto: use o INSS como segurança básica, fuja de taxa de carregamento e escolha a tabela de imposto regressiva se o plano for de longo prazo. Na tabela regressiva, o imposto cai pra dez por cento após dez anos. Parece fácil quando a conta fecha, né? Só que a maioria comete três erros clássicos que jogam tudo isso no lixo. E é exatamente esses tropeços que você precisa evitar a partir de agora.",
+      "data": {
+        "title": "Três Filtros Antes de Escolher",
+        "items": [
+          "Tratar o INSS como segurança básica mínima",
+          "Exigir taxa zero de carregamento no plano",
+          "Avaliar a tabela regressiva de longo prazo"
+        ]
+      }
+    },
+    {
+      "id": "p3-erros-comuns",
+      "template": "list",
+      "narration": "O primeiro grande erro é o clássico: esperar sobrar dinheiro no fim do mês pra investir no seu futuro. Spoiler: nunca sobra! Se você não se pagar primeiro, o mês engole tudo. O segundo erro dói no bolso: resgatar o plano antes da hora. Se você escolheu a tabela regressiva e saca em menos de dois anos, paga absurdos trinta e cinco por cento de imposto. E o terceiro tropeço é terceirizar tudo sem olhar taxas. Uma taxa de administração de três por cento ao ano parece inofensiva, mas ao longo de trinta anos ela pode comer quase metade de todo o rendimento que seria seu.",
+      "data": {
+        "title": "3 erros que destroem seu futuro",
+        "items": [
+          "Esperar sobrar no fim do mês",
+          "Resgatar antes da hora (35% IR)",
+          "Aceitar taxa alta de administração"
+        ]
+      }
+    },
+    {
+      "id": "p3-impacto-taxas",
+      "template": "bars",
+      "narration": "Dá uma olhada no tamanho desse estrago. Se duas pessoas guardarem duzentos reais por mês durante trinta anos com o mesmo rendimento bruto, mas uma pagar zero vírgula sete por cento de taxa e a outra dois e meio por cento, a diferença no bolso é brutal. Enquanto a primeira acumula quase trezentos mil reais, a segunda fica perto de cento e oitenta mil. Mais de cem mil reais ficaram pelo caminho só em taxas! Por isso, antes de assinar qualquer plano de previdência, confira o custo.",
+      "data": {
+        "title": "Impacto das taxas em 30 anos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Taxa baixa (0,7%)",
+            "value": 295000,
+            "color": "green"
+          },
+          {
+            "label": "Taxa alta (2,5%)",
+            "value": 182000,
+            "color": "red"
+          }
+        ],
+        "caption": "Exemplo com aportes de R$ 200 ao mês"
+      }
+    },
+    {
+      "id": "p3-plano-pratico",
+      "template": "list",
+      "narration": "Agora que você já viu onde o calo aperta, como montar o seu plano a partir de hoje sem complicar a vida? São quatro passos simples. Primeiro: trate a sua previdência como um boleto inegociável logo no dia em que o salário cai na conta. Segundo: monte a sua reserva de emergência antes, pra nunca precisar resgatar a aposentadoria no desespero. Terceiro: escolha um plano com taxa zero de carregamento e taxa de gestão bem baixinha. E quarto: faça aportes todo santo mês, aumentando o valor sempre que o seu salário subir.",
+      "data": {
+        "title": "Plano prático em 4 passos",
+        "items": [
+          "1. Pague-se primeiro ao receber",
+          "2. Monte sua reserva de emergência",
+          "3. Fuja de taxas de carregamento",
+          "4. Aumente o aporte com o tempo"
+        ]
+      }
+    },
+    {
+      "id": "p3-comparativo-mental",
+      "template": "split",
+      "narration": "No fim das contas, a escolha que você faz hoje define quem você vai ser lá na frente. De um lado, ficar na torcida cega pelo INSS, torcendo pra regra não mudar de novo e correndo o risco de ver seu padrão de vida despencar quando a velhice chegar. Do outro lado, assumir as rédeas do próprio bolso. Você continua contando com a segurança básica do governo, mas constrói a sua própria liberdade financeira passo a passo, sem depender de favor de ninguém.",
+      "data": {
+        "left": {
+          "label": "Só no INSS",
+          "icon": "warning",
+          "points": [
+            "Padrão de vida despenca",
+            "Regras mudam sempre",
+            "Incerteza no futuro"
+          ]
+        },
+        "right": {
+          "label": "INSS + Você",
+          "icon": "growth",
+          "points": [
+            "Proteção básica do governo",
+            "Renda complementar sua",
+            "Mais autonomia e controle"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p3-resumo-final",
+      "template": "counter",
+      "narration": "O grande resumo desse vídeo é um só: aposentadoria não é sobre quando você vai parar de trabalhar, é sobre quando você vai ter liberdade de escolha. Começar cedo, mesmo com cinquenta ou cem reais por mês, faz uma diferença colossal por causa dos juros compostos. O INSS te dá um piso de proteção, mas é o que você constrói por fora todo mês que vai bancar seus remédios, suas viagens e a tranquilidade que você merece ter lá na frente.",
+      "data": {
+        "label": "Exemplo: R$ 150 ao mês em 30 anos",
+        "from": 0,
+        "to": 215000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "O poder do tempo trabalhando a seu favor"
+      }
+    },
+    {
+      "id": "p3-fechamento",
+      "template": "outro",
+      "narration": "Agora me conta aqui embaixo nos comentários: você já começou a guardar alguma coisa pro seu futuro por fora do INSS, ou ainda tava deixando pra depois? Quero muito saber a sua realidade. Se esse vídeo abriu seus olhos e te ajudou a enxergar as coisas com clareza, se inscreve aí no canal que toda semana tem mais conteúdo direto pra fazer seu dinheiro render de verdade. Um abraço e até o próximo vídeo!",
+      "data": {
+        "title": "O seu futuro\ncomeça agora!",
+        "points": [
+          "Comece com o que tem hoje",
+          "O tempo é o seu melhor aliado",
+          "Nunca dependa de uma fonte só"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

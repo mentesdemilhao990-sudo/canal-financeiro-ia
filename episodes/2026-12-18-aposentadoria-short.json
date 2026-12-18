@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-18-aposentadoria-short",
+  "formato": "short",
+  "title": "Por que começar CEDO na PREVIDÊNCIA é crucial para APOSENTAR com dignidade",
+  "description": "Descubra a importância de iniciar cedo no INSS e previdência privada para garantir uma aposentadoria segura. Não perca mais tempo, comece agora mesmo!",
+  "tags": [
+    "aposentadoria",
+    "previdência",
+    "INSS",
+    "investimentos",
+    "planos de previdência"
+  ],
+  "targetDurationSeconds": 99,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina que você aposenta com apenas dois reais. zero por mês. Só isso? E se pudesse ter mais? Comenta aí: começaria cedo na previdência?",
+      "data": {
+        "kicker": "R$ 2.000,00",
+        "title": "Só R$ 2.000,00?",
+        "subtitle": "Aposentar com pouco é realidade para muitos"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta: O INSS x Previdência Privada A diferença pode ser SÓIS mil reais por mês no final!",
+      "data": {
+        "left": {
+          "label": "INSS",
+          "points": [
+            "Renda fixa",
+            "Taxas mais baixas"
+          ]
+        },
+        "right": {
+          "label": "Previdência Privada",
+          "points": [
+            "Mais opções de investimento",
+            "Liquidez maior"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "E aí vem o grande segredo: Quantos anos você ganha com previdência privada? Cinco! Cinco anos extras de aposentadoria!",
+      "data": {
+        "label": "Aposentar 5 anos mais cedo",
+        "from": 10,
+        "to": 15,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "E aí, aposentadoria mais cedo vale a pena?",
+        "badge": "Segredo do"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora veja isso: Como o INSS e previdência privada se comportam ao longo dos anos. dois mil e vinte e sete até dois mil e sessenta e sete, veja a diferença!",
+      "data": {
+        "title": "Comparação INSS x Previdência Privada",
+        "xLabels": [
+          "2027",
+          "2037",
+          "2047",
+          "2057",
+          "2067"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "INSS",
+            "values": [
+              10,
+              15,
+              20,
+              30,
+              40
+            ],
+            "color": "red"
+          },
+          {
+            "label": "Previdência Privada",
+            "values": [
+              8,
+              16,
+              24,
+              32,
+              48
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "E aí, qual caminho você escolhe?"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora veja as diferenças em números: Quanto dinheiro você pode ter com cada opção? dez reais. zero x vinte e cinco reais. zero no final da vida!",
+      "data": {
+        "title": "Diferença de aposentadoria",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "INSS",
+            "value": 10000
+          },
+          {
+            "label": "Previdência Privada",
+            "value": 25000
+          }
+        ],
+        "caption": "E aí, qual caminho você escolhe?"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Então, vamos lá: três erros na previdência: um. Pensar só no INSS dois. Esperar demais para investir três. Ignorar a diversificação de ativos E o terceiro erro é o mais caro de todos.",
+      "data": {
+        "title": "Erros na previdência",
+        "items": [
+          "Pensar só no INSS",
+          "Esperar demais para investir",
+          "Ignorar a diversificação de ativos"
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "template": "outro",
+      "narration": "Então, o que você acha?  Começou cedo na previdência?  Vai esperar mais?  Comenta aí: você faria isso?",
+      "data": {
+        "title": "Agora é a hora de agir",
+        "points": [
+          "Começa cedo",
+          "Diversifica os investimentos",
+          "Faça planos"
+        ],
+        "cta": "Siga para mais"
+      }
+    },
+    {
+      "id": "hook-8",
+      "template": "hook",
+      "narration": "Então, você sabe o que fazer? Começar cedo na previdência é fundamental. Não espere demais. Comenta aí: já começou cedo?",
+      "data": {
+        "kicker": "INSS x Previdência Privada",
+        "title": "Escolha sabiamente",
+        "subtitle": "Aprenda o que não te contaram sobre previdência"
+      }
+    },
+    {
+      "id": "fechamento",
+      "template": "outro",
+      "data": {
+        "title": "Por que começar CEDO na PREVIDÊNCIA é crucial para APOSENTAR com dignidade",
+        "points": [],
+        "cta": "Siga para mais"
+      },
+      "narration": "Gostou? Siga o canal para aprender mais sobre dinheiro sem complicação."
+    }
+  ]
+}
