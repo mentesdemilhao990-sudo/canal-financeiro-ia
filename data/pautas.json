@@ -831,6 +831,26 @@
         "Por que começar CEDO na PREVIDÊNCIA é crucial para APOSENTAR com dignidade"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-19",
+      "tema": "criptomoedas",
+      "nome": "Criptomoedas com pé no chão",
+      "pontos": 6,
+      "manchetes": [
+        "De criptomoedas à renda fixa: Binance acelera expansão no mercado financeiro tradicional - Estadão",
+        "Bitcoin fica para trás na alta dos mercados e enfrenta novo obstáculo para a recuperação - Estadão",
+        "Audiência na Câmara expõe divergências sobre regras cripto - Broadcast | Financeiro"
+      ],
+      "episodios": [
+        "2026-12-19-criptomoedas-longo",
+        "2026-12-19-criptomoedas-short"
+      ],
+      "titulos": [
+        "Cripto sem ILUSÃO: O perigo de colocar sua RESERVA nisso",
+        "O RISCO escondido que faz tanta gente quebrar em CRIPTO"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

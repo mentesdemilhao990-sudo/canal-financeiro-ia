@@ -1,0 +1,337 @@
+{
+  "id": "2026-12-19-criptomoedas-longo",
+  "formato": "longo",
+  "title": "Cripto sem ILUSÃO: O perigo de colocar sua RESERVA nisso",
+  "description": "Pensando em colocar dinheiro em criptomoedas? Cuidado para não arriscar sua tranquilidade financeira. Entenda por que reserva de emergência e cripto não combinam e aprenda a se proteger com pés no chão.",
+  "tags": [
+    "criptomoedas para iniciantes",
+    "reserva de emergencia",
+    "riscos do bitcoin",
+    "educação financeira",
+    "mente de milhao",
+    "como investir com seguranca",
+    "financas pessoais"
+  ],
+  "targetDurationSeconds": 642,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Se alguém te falou que criptomoeda é um atalho fácil pra multiplicar dinheiro, desconfie na hora. Muita gente se empolgou com essa conversa, colocou a economia da família achando que era simples e, quando encarou a realidade das oscilações, levou um susto enorme. As notícias desta semana mostram até o Congresso debatendo novas regras pro setor, enquanto investidores enfrentam períodos de bastante instabilidade. Hoje a gente vai conversar com o pé no chão, sem ilusão, pra entender por que ativos com tanta oscilação exigem cuidado redobrado e estratégia certa.",
+      "data": {
+        "kicker": "CUIDADO COM AS ILUSÕES",
+        "title": "Cripto e sua reserva",
+        "subtitle": "Por que arriscar o dinheiro da sua estabilidade pode custar muito caro"
+      }
+    },
+    {
+      "id": "cena-2-potes-diferentes",
+      "template": "split",
+      "narration": "Olha só, cada pedaço do seu orçamento precisa ter um papel bem definido. Aquele dinheiro que você separa pra cobrir imprevistos do dia a dia, como um conserto em casa ou uma despesa médica, precisa de previsibilidade e facilidade pra resgatar. A prioridade ali é estabilidade, e não tentar ganhos rápidos. Já o mercado de criptoativos funciona numa lógica totalmente diferente: tem variações bruscas, sobe e desce rápido, e envolve bastante risco. Quando alguém mistura esses dois objetivos achando que é a mesma coisa, o risco de passar sufoco aumenta muito.",
+      "data": {
+        "left": {
+          "label": "Dinheiro de Reserva",
+          "icon": "safe",
+          "points": [
+            "Foco em estabilidade",
+            "Acesso rápido no aperto",
+            "Menor oscilação no curto prazo"
+          ]
+        },
+        "right": {
+          "label": "Mercado de Cripto",
+          "icon": "growth",
+          "points": [
+            "Alta volatilidade",
+            "Oscilações imprevisíveis",
+            "Risco de perda de capital"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-marcos",
+      "template": "counter",
+      "narration": "Pra entender isso na prática, pensa comigo no caso do Marcos. Ele ganha três mil reais por mês e, depois de muita disciplina, juntou dez mil reais de economia. Aí, vendo vídeos na internet com histórias de ganhos rápidos, decidiu colocar todo esse valor em criptomoedas, esperando um retorno acelerado. Só que o mercado oscilou e, em questão de vinte dias, veio uma queda de trinta por cento. De repente, os dez mil reais que davam calma pra ele viraram sete mil reais. Repara que isso é um exemplo ilustrativo, mas que retrata fielmente o que acontece na vida real.",
+      "data": {
+        "label": "Saldo do Marcos em 20 dias",
+        "from": 10000,
+        "to": 7000,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Queda ilustrativa de 30% em momento de forte oscilação",
+        "badge": "-30%"
+      }
+    },
+    {
+      "id": "cena-4-grafico-imprevisto",
+      "template": "lineChart",
+      "narration": "Dá uma olhada no gráfico pra ver a diferença entre os caminhos. Em aplicações tradicionais conservadoras, o saldo costuma manter estabilidade ao longo das semanas. Já na posição em cripto, o saldo do Marcos caiu de dez mil pra sete mil reais. E foi exatamente aí que apareceu o imprevisto: o carro dele pifou e o conserto ficou em três mil reais. Se o Marcos for obrigado a resgatar a cripto na baixa pra pagar o mecânico, ele assume uma perda real de três mil reais. A economia que era pra proteger o orçamento virou motivo de estresse diário.",
+      "data": {
+        "title": "Reserva Estável vs. Oscilação Cripto",
+        "xLabels": [
+          "Semana 1",
+          "Semana 2",
+          "Semana 3",
+          "Semana 4"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Aplicação Conservadora",
+            "color": "green",
+            "values": [
+              10000,
+              10020,
+              10040,
+              10060
+            ]
+          },
+          {
+            "label": "Posição em Cripto",
+            "color": "red",
+            "values": [
+              10000,
+              8800,
+              7500,
+              7000
+            ]
+          }
+        ],
+        "caption": "O imprevisto de R$ 3.000 aconteceu exatamente na Semana 4"
+      }
+    },
+    {
+      "id": "cena-5-armadilhas",
+      "template": "list",
+      "narration": "E por que essa mistura é perigosa? Primeiro, porque a volatilidade não avisa quando vem: o mercado pode cair com força justamente na semana em que surge uma emergência familiar. Segundo, porque ver o saldo diminuir rápido gera ansiedade e leva a decisões no impulso, como vender no pior momento. Cripto pode até ter espaço numa carteira diversificada, mas tem uma pergunta fundamental sobre prazos e limites que quase ninguém faz antes de começar. E é essa pergunta que a gente vai responder no próximo bloco.",
+      "data": {
+        "title": "As armadilhas da volatilidade",
+        "items": [
+          "Imprevistos não esperam o mercado subir",
+          "Oscilações diárias provocam pânico",
+          "Vender na baixa consolida o prejuízo real"
+        ]
+      }
+    },
+    {
+      "id": "cena-p2-01",
+      "template": "split",
+      "narration": "E a pergunta de ouro que quase todo mundo esquece de fazer é bem direta: esse dinheiro que eu estou colocando aqui pode sumir pela metade amanhã sem que isso tire a comida da minha mesa? Repara na diferença brutal de objetivos. De um lado, a reserva de emergência tem uma única missão na sua vida: estar disponível no minuto em que o cano estoura ou o carro quebra. Ela não serve pra te deixar rico, serve pra te deixar em paz. Do outro lado, ativos voláteis como cripto têm oscilações violentas e servem apenas pra um pedaço pequeno do patrimônio, de olho no longo prazo.",
+      "data": {
+        "left": {
+          "label": "Reserva de",
+          "icon": "safe",
+          "points": [
+            "Liquidez imediata no susto",
+            "Proteção contra imprevistos",
+            "Foco em segurança total"
+          ]
+        },
+        "right": {
+          "label": "Ativos de Risco",
+          "icon": "chart",
+          "points": [
+            "Oscilações diárias bruscas",
+            "Foco em longo prazo",
+            "Apenas capital excedente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-p2-02",
+      "template": "counter",
+      "narration": "Pra você ver o tamanho do tombo quando alguém troca uma coisa pela outra, vamos fazer uma conta redonda na tela. Imagina que você juntou dez mil reais com muito suor ao longo de dois anos. Se você coloca tudo em um ativo que sofre uma queda de quarenta por cento em poucos dias, algo super comum nesse universo, olha o que sobra: apenas seis mil reais. Você perdeu quatro mil reais do dia pra noite no papel. E o desespero começa quando a vida real bate na porta e não quer saber se o mercado caiu.",
+      "data": {
+        "label": "Impacto de uma queda de 40% na reserva",
+        "prefix": "R$ ",
+        "from": 10000,
+        "to": 6000,
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Queda ilustrativa de 40% em ativos altamente voláteis",
+        "badge": "-40%"
+      }
+    },
+    {
+      "id": "cena-p2-03",
+      "template": "bars",
+      "narration": "Pensa comigo no aperto. Se o seu condomínio atrasar ou você precisar consertar o motor do carro gastando cinco mil reais, você é obrigado a resgatar aquele dinheiro na baixa. Daqueles dez mil originais, sobraram seis mil. Você gasta cinco mil no conserto e sobra apenas mil reais na sua mão. Se o dinheiro estivesse seguro, com rendimento previsível, você pagaria o conserto e ainda manteria metade da sua proteção intacta. Essa comparação mostra por que reserva precisa de liquidez e estabilidade, nunca de aposta.",
+      "data": {
+        "title": "Saldo restante após emergência de R$ 5.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Valor original juntado",
+            "value": 10000,
+            "color": "white"
+          },
+          {
+            "label": "Se protegido em renda",
+            "value": 5200,
+            "color": "green"
+          },
+          {
+            "label": "Se colocado em cripto",
+            "value": 1000,
+            "color": "red"
+          }
+        ],
+        "caption": "Exemplo simulado considerando queda de 40% no ativo de risco"
+      }
+    },
+    {
+      "id": "cena-p2-04",
+      "template": "lineChart",
+      "narration": "Dá uma olhada nesta linha de tempo hipotética de seis meses. Enquanto a reserva segura rende devagar, quase em linha reta, subindo um degrau previsível a cada mês, os ativos com muita volatilidade sobem forte, despencam de repente e testam o coração de qualquer um. Notícias recentes mostram discussões no governo e oscilações bruscas no mercado internacional. O problema nunca foi o ativo oscilar; o problema é depender desse dinheiro exatamente no mês em que a linha apontou pro chão.",
+      "data": {
+        "title": "Previsibilidade da reserva contra volatilidade",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Reserva Segura",
+            "color": "green",
+            "values": [
+              10000,
+              10080,
+              10160,
+              10240,
+              10320,
+              10400
+            ]
+          },
+          {
+            "label": "Ativo Volátil",
+            "color": "gold",
+            "values": [
+              10000,
+              11500,
+              9200,
+              6800,
+              8400,
+              6200
+            ]
+          }
+        ],
+        "caption": "Valores ilustrativos para demonstrar a estabilidade necessária na emergência"
+      }
+    },
+    {
+      "id": "cena-p2-05",
+      "template": "list",
+      "narration": "E é aqui que mora o segredo que separa quem dorme tranquilo de quem vive angustiado com o celular na mão. Existem três passos lógicos antes de sequer pensar em ativos de risco. O primeiro é quitar dívidas caras. O segundo é construir sua reserva de três a seis meses do seu custo de vida em aplicações simples e seguras. Só depois disso, se sobrar um valor que você aceita ver oscilar sem tirar seu sono, é que faz sentido olhar pra outros mercados. Agora, se você quer saber onde a maioria das pessoas escorrega e se estrepa feio, presta atenção no que vem a seguir.",
+      "data": {
+        "title": "A escadinha correta do seu dinheiro",
+        "items": [
+          "1. Eliminar dívidas com juros altos",
+          "2. Construir reserva de 3 a 6 meses de gastos",
+          "3. Manter a reserva em liquidez diária e baixo",
+          "4. Explorar renda variável só com excedente"
+        ]
+      }
+    },
+    {
+      "id": "erros-mais-comuns",
+      "template": "list",
+      "narration": "O primeiro grande erro é o efeito manada, aquele medo de ficar de fora quando vê gente na internet comemorando ganhos. A pessoa vê a alta, se empolga e coloca o dinheiro que não podia: o aluguel do mês ou a reserva da família. O segundo erro é o desespero na primeira queda. Como precisava daquele valor logo, quando o mercado cai vinte por cento, ela entra em pânico, vende no fundo do poço e assume o prejuízo. E o terceiro erro é acreditar em promessas milagrosas de dinheiro fácil. Em renda variável, promessa de lucro fixo simplesmente não existe.",
+      "data": {
+        "title": "Os 3 maiores erros com criptoativos",
+        "items": [
+          "Efeito manada: comprar na euforia",
+          "Pânico na queda: vender no prejuízo",
+          "Acreditar em promessas de lucro fácil"
+        ]
+      }
+    },
+    {
+      "id": "alocacao-consciente",
+      "template": "bars",
+      "narration": "E pra você ver a diferença entre loucura e estratégia, repara nesta proporção. Quem coloca cem por cento das economias em ativos voláteis vive numa montanha-russa, olhando o saldo a cada cinco minutos. Já quem tem educação financeira monta primeiro sua base sólida e, se quiser, coloca no máximo de dois a cinco por cento do patrimônio em ativos de maior risco. Se essa fatia pequenininha cair pela metade, a pessoa continua dormindo em paz, porque noventa e cinco por cento do dinheiro continua seguro, rendendo juros sem susto.",
+      "data": {
+        "title": "Divisão consciente do patrimônio",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Tudo em risco (perigoso)",
+            "value": 100,
+            "color": "red"
+          },
+          {
+            "label": "Base estável (reserva)",
+            "value": 95,
+            "color": "green"
+          },
+          {
+            "label": "Risco controlado (máx)",
+            "value": 5,
+            "color": "gold"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de proteção patrimonial"
+      }
+    },
+    {
+      "id": "plano-pratico-passos",
+      "template": "list",
+      "narration": "Se você quer dar esse passo com responsabilidade, segue este plano em quatro pontos. Primeiro: zere dívidas caras, como cartão e cheque especial. Segundo: monte sua reserva de três a seis meses de custo de vida em aplicações simples e seguras. Terceiro: estude bastante como a tecnologia e as taxas funcionam antes de colocar um centavo. E quarto: se for investir no mercado cripto, comece só com um valor simbólico, um troco que você aceitaria perder sem comprometer o almoço de amanhã. Disciplina sempre vence o entusiasmo cego.",
+      "data": {
+        "title": "Plano prático em 4 passos",
+        "items": [
+          "1. Eliminar dívidas com juros altos",
+          "2. Montar reserva de 3 a 6 meses",
+          "3. Estudar o mercado com calma",
+          "4. Começar apenas com valores baixos"
+        ]
+      }
+    },
+    {
+      "id": "resumo-papeis-financeiros",
+      "template": "split",
+      "narration": "Olha só como a sua vida muda quando cada centavo tem a sua função bem definida. De um lado, a sua reserva de emergência tem um único objetivo: blindar sua tranquilidade e socorrer imprevistos. O foco dela é liquidez e estabilidade, e não ficar rico rápido. Do outro lado, ficam as apostas de risco, que só devem existir quando a base da sua casa já estiver firme e inabalável. Quando você tenta usar o dinheiro da emergência pra buscar multiplicação acelerada, você não tá investindo, tá apenas jogando roleta-russa com seu futuro.",
+      "data": {
+        "left": {
+          "label": "Reserva de",
+          "icon": "safe",
+          "points": [
+            "Foco em liquidez imediata",
+            "Busca por estabilidade",
+            "Proteção para imprevistos"
+          ]
+        },
+        "right": {
+          "label": "Ativos de Risco",
+          "icon": "warning",
+          "points": [
+            "Volatilidade constante",
+            "Risco real de oscilação",
+            "Apenas dinheiro que pode sobrar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conclusao-fechamento",
+      "template": "outro",
+      "narration": "No fim das contas, criptoativos são voláteis e não combinam com a proteção do seu dia a dia. Dinheiro da sua tranquilidade pede previsibilidade, nunca emoção forte. Mas e você, me conta nos comentários: você já sentiu na pele o susto de ver um dinheiro despencar da noite pro dia, ou prefere a paz de ter sua reserva bem protegida? Quero saber a sua experiência. E se essa conversa te ajudou a clarear as ideias, se inscreve aí no canal que toda semana a gente traz esse papo direto e realista pra cuidar do seu bolso.",
+      "data": {
+        "title": "Proteja a sua base antes\nde buscar grandes riscos",
+        "points": [
+          "Reserva de emergência é proteção",
+          "Volatilidade pede cautela e estudo",
+          "Nunca arrisque o dinheiro do mês"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

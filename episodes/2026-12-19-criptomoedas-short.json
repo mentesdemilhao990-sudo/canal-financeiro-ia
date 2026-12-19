@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-19-criptomoedas-short",
+  "formato": "short",
+  "title": "O RISCO escondido que faz tanta gente quebrar em CRIPTO",
+  "description": "Muita gente entra no mercado de moedas digitais achando que é atalho para multiplicar dinheiro, mas esquece que a volatilidade não perdoa quem arrisca o básico. Veja por que cripto nunca deve ser sua reserva de emergência e como organizar seus passos com cautela.",
+  "tags": [
+    "criptomoedas",
+    "educação financeira",
+    "reserva de emergência",
+    "bitcoin iniciantes",
+    "finanças pessoais",
+    "mente de milhão",
+    "organização financeira"
+  ],
+  "targetDurationSeconds": 116,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Você arriscaria o dinheiro do aluguel numa aposta? Parece loucura, mas é isso que acontece ao colocar a reserva em moedas digitais. Fica aqui pra entender a conta que evita essa roubada.",
+      "data": {
+        "kicker": "ALERTA NO BOLSO",
+        "title": "Cripto Não É Reserva",
+        "subtitle": "Por que arriscar a segurança do mês custa caro"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "split",
+      "narration": "Olha só: reserva serve pra imprevistos, como o carro quebrar. Já moedas digitais variam muito todo dia. Misturar as duas coisas é o caminho mais rápido pra passar aperto financeiro.",
+      "data": {
+        "left": {
+          "label": "Reserva do Dia a Dia",
+          "icon": "safe",
+          "points": [
+            "Foco em estabilidade",
+            "Resgate imediato",
+            "Pra imprevistos reais"
+          ]
+        },
+        "right": {
+          "label": "Moedas Digitais",
+          "icon": "warning",
+          "points": [
+            "Oscilações bruscas",
+            "Renda variável pura",
+            "Sem garantia do FGC"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "counter",
+      "narration": "Imagina o Marcos, que juntou cinco mil reais de reserva. Ele colocou tudo em cripto e, numa oscilação comum, o saldo dele caiu pela metade, ficando em dois mil e quinhentos reais.",
+      "data": {
+        "label": "A reserva do Marcos após uma correção",
+        "from": 500,
+        "to": 2500,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Exemplo ilustrativo de oscilação de 50%",
+        "badge": "-50%"
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "Aí o cano da casa estoura bem no dia da queda. Pra pagar o conserto, ele precisa sacar no prejuízo. O dinheiro sumiu e o que era proteção virou dívida nova no cartão.",
+      "data": {
+        "title": "O prejuízo do saque forçado na baixa",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Reserva Inicial",
+            "value": 5000,
+            "color": "green"
+          },
+          {
+            "label": "Valor na Baixa",
+            "value": 2500,
+            "color": "red"
+          },
+          {
+            "label": "Perda Definitiva",
+            "value": 2500,
+            "color": "gold"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de resgate em momento desfavorável"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "lineChart",
+      "narration": "Repara como esse gráfico oscila sem parar. Moedas digitais sobem e descem sem aviso. Se a emergência acontece quando o mercado tá em baixa, não dá pra esperar recuperar.",
+      "data": {
+        "title": "Oscilação típica em moedas digitais",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Saldo Ilustrativo",
+            "color": "gold",
+            "values": [
+              5000,
+              6200,
+              3100,
+              2500,
+              4800,
+              3900
+            ]
+          }
+        ],
+        "caption": "Simulação hipotética mostrando a variação frequente"
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "list",
+      "narration": "Mas dá pra investir nisso? Dá, só que na ordem certa: primeiro quite as dívidas, depois monte sua reserva em renda fixa tradicional e só então estude o mercado de alto risco.",
+      "data": {
+        "title": "Ordem certa das prioridades",
+        "items": [
+          "1. Quitar dívidas caras",
+          "2. Montar reserva com liquidez",
+          "3. Só arriscar a sobra pequena"
+        ]
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "split",
+      "narration": "E se for arriscar, separe só de dois a cinco por cento do que tem. O grosso do seu dinheiro tem que ficar onde há previsibilidade e resgate rápido pra você dormir em paz.",
+      "data": {
+        "left": {
+          "label": "Base Previsível",
+          "icon": "safe",
+          "points": [
+            "Reserva do dia a dia",
+            "Renda fixa tradicional",
+            "Acesso rápido ao saldo"
+          ]
+        },
+        "right": {
+          "label": "Fatia de Risco (5%)",
+          "icon": "growth",
+          "points": [
+            "Ativos voláteis",
+            "Apenas dinheiro excedente",
+            "Foco no longo prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Dinheiro fácil não existe e milagre em finanças custa caro. Se esse toque ajudou, se inscreve aí que toda semana tem mais papo reto. Comenta aí: você já passou susto com cripto?",
+      "data": {
+        "title": "Proteja seu chão antes\nde tentar voar",
+        "points": [
+          "Reserva não vai pra volatilidade",
+          "Cripto é só fatia pequena",
+          "Paciência constrói patrimônio"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
