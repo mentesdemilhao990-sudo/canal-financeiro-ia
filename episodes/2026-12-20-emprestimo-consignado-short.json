@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-20-emprestimo-consignado-short",
+  "formato": "short",
+  "title": "Como o CONSIGNADO pode custar o DOBRO sem você ver",
+  "description": "Pegar empréstimo consignado parece vantajoso pela taxa baixa, mas o Custo Efetivo Total esconde taxas e seguros que encarecem a dívida. Veja na prática como comparar propostas e proteger seu salário.",
+  "tags": [
+    "consignado",
+    "custo efetivo total",
+    "cet",
+    "educacao financeira",
+    "emprestimo",
+    "dicas financeiras",
+    "financas pessoais"
+  ],
+  "targetDurationSeconds": 121,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook-consignado",
+      "template": "hook",
+      "narration": "Achar que consignado é sempre barato só porque desconta do salário é uma grande ilusão. A taxa na vitrine é linda, mas o valor real da parcela pode ser o dobro!",
+      "data": {
+        "kicker": "Cuidado ao pedir crédito",
+        "title": "A ILUSÃO DO CONSIGNADO",
+        "subtitle": "Por que a taxa da propaganda não é o que você paga de verdade"
+      }
+    },
+    {
+      "id": "split-vitrine-realidade",
+      "template": "split",
+      "narration": "Pensa no Marcos. Ele precisava de dez mil reais e viu juros de um e meio por cento ao mês. Parecia perfeito, né? Mas ele quase caiu na pegadinha da taxa de vitrine.",
+      "data": {
+        "left": {
+          "label": "Taxa de vitrine",
+          "icon": "piggy",
+          "points": [
+            "1,5% ao mês prometido",
+            "Parece muito barato",
+            "Desconto direto na folha"
+          ]
+        },
+        "right": {
+          "label": "O que vem depois",
+          "icon": "warning",
+          "points": [
+            "Tarifas de cadastro",
+            "IOF da operação",
+            "Parcela bem mais pesada"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter-parcela",
+      "template": "counter",
+      "narration": "Olha só o que aconteceu: a parcela prevista de trezentos e cinquenta reais pulou pra quatrocentos e trinta. Em três anos, são quase três mil reais a mais!",
+      "data": {
+        "label": "Valor real da parcela mensal",
+        "from": 350,
+        "to": 430,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "R$ 80 a mais por mês em penduricalhos",
+        "badge": "+23%"
+      }
+    },
+    {
+      "id": "list-componentes-cet",
+      "template": "list",
+      "narration": "Sabe por quê? Por causa de três letrinhas: C E T, o Custo Efetivo Total. É ele que soma os juros reais, os impostos e as tarifas que o banco coloca na conta.",
+      "data": {
+        "title": "O que forma o CET real?",
+        "items": [
+          "Taxa de juros nominal do contrato",
+          "IOF retido pela Receita Federal",
+          "Tarifas de cadastro e serviço",
+          "Seguros incluídos sem aviso prévio"
+        ]
+      }
+    },
+    {
+      "id": "split-seguro-embutido",
+      "template": "split",
+      "narration": "E o maior vilão é o seguro prestamista embutido. O gerente coloca no pacote como se fosse obrigatório, mas na maioria dos casos você pode sim recusar essa cobrança.",
+      "data": {
+        "left": {
+          "label": "Sem seguro empurrado",
+          "icon": "safe",
+          "points": [
+            "Você escolhe se quer",
+            "Parcela original mantida",
+            "Mais dinheiro no seu bolso"
+          ]
+        },
+        "right": {
+          "label": "Venda casada",
+          "icon": "warning",
+          "points": [
+            "Seguro cobrado à vista financiado",
+            "Até R$ 2.000 a mais na dívida",
+            "Prática abusiva perante a lei"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bars-comparativo-total",
+      "template": "bars",
+      "narration": "Repara na conta: pegando dez mil reais, com custo total baixo você devolve treze mil. Com tarifas e penduricalhos escondidos, essa mesma dívida passa de dezessete mil!",
+      "data": {
+        "title": "Total pago em empréstimo de R$ 10.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "CET equilibrado",
+            "value": 13000,
+            "color": "green"
+          },
+          {
+            "label": "Com taxas embutidas",
+            "value": 17200,
+            "color": "red"
+          }
+        ],
+        "caption": "Mais de R$ 4.000 de diferença pelo mesmo empréstimo"
+      }
+    },
+    {
+      "id": "chart-evolucao-divida",
+      "template": "lineChart",
+      "narration": "Essa diferença vai sangrando seu salário mês após mês. Por isso, nunca compare bancos olhando só os juros. O que manda de verdade é o custo total anual.",
+      "data": {
+        "title": "Evolução do valor pago no tempo",
+        "xLabels": [
+          "Início",
+          "Ano 1",
+          "Ano 2",
+          "Ano 3"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "CET transparente",
+            "color": "green",
+            "values": [
+              10000,
+              11000,
+              12000,
+              13000
+            ]
+          },
+          {
+            "label": "CET com taxas extras",
+            "color": "red",
+            "values": [
+              10000,
+              12200,
+              14600,
+              17200
+            ]
+          }
+        ],
+        "caption": "A distância entre as duas opções cresce a cada ano"
+      }
+    },
+    {
+      "id": "list-passo-a-passo",
+      "template": "list",
+      "narration": "Da próxima vez, faça o simples: peça a tabela do C E T por escrito e compare pelo menos duas opções. E diga não a qualquer produto empurrado junto no contrato.",
+      "data": {
+        "title": "Como se proteger antes de assinar",
+        "items": [
+          "Exija a planilha com o CET anual",
+          "Compare propostas em pelo menos 2 bancos",
+          "Recuse seguros e taxas que não contratou"
+        ]
+      }
+    },
+    {
+      "id": "outro-fechamento",
+      "template": "outro",
+      "narration": "Cuidar do seu salário é prioridade. Se isso te ajudou, se inscreve no canal que toda semana tem mais. E me conta nos comentários: você já conferiu o C E T do seu empréstimo?",
+      "data": {
+        "title": "Compare o CET antes\nde assinar qualquer contrato",
+        "points": [
+          "Nunca olhe só a taxa de vitrine",
+          "Exija o Custo Efetivo Total anual"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

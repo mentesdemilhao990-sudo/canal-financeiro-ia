@@ -851,6 +851,26 @@
         "O RISCO escondido que faz tanta gente quebrar em CRIPTO"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-20",
+      "tema": "emprestimo-consignado",
+      "nome": "Empréstimo consignado",
+      "pontos": 6.3,
+      "manchetes": [
+        "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
+        "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+        "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB"
+      ],
+      "episodios": [
+        "2026-12-20-emprestimo-consignado-longo",
+        "2026-12-20-emprestimo-consignado-short"
+      ],
+      "titulos": [
+        "EMPRÉSTIMO CONSIGNADO: Por que o custo efetivo total pode te enganar",
+        "Como o CONSIGNADO pode custar o DOBRO sem você ver"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }

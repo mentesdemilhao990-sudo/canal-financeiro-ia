@@ -1,0 +1,404 @@
+{
+  "id": "2026-12-20-emprestimo-consignado-longo",
+  "formato": "longo",
+  "title": "EMPRÉSTIMO CONSIGNADO: Por que o custo efetivo total pode te enganar",
+  "description": "Entenda como comparar o custo real de um empréstimo consignado e por que você deve sempre olhar além da taxa inicial. Descubra os três erros mais caros na hora de escolher crédito.",
+  "tags": [
+    "empréstimo",
+    "consignado",
+    "custo efetivo",
+    "dívidas",
+    "educação financeira"
+  ],
+  "targetDurationSeconds": 607,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina Ana, que ganha três reais. zero por mês. Sabe por quê? Porque a maioria das pessoas não percebe o verdadeiro custo do empréstimo consignado! E agora você vai descobrir o segredo que poucos sabem sobre esse tipo de crédito. Pra começar, vamos falar sobre um jeito diferente de olhar pra dívidas. Amanhã pode ser tarde demais!",
+      "data": {
+        "kicker": "3.000",
+        "title": "EMPRÉSTIMO CONSIGNADO: Por que o custo efetivo total pode te",
+        "subtitle": "enganar? Descubra os três erros mais caros!"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Vamos comparar duas situações. Ana pega um empréstimo consignado de um real. zero com uma taxa inicial de três por cento. E no outro, recebe uma oferta sedutora: taxas de apenas dois vírgula cinco por cento. Parece ótimo, né? Mas olha só o que acontece depois. Agora repara numa coisa. O que realmente importa é o custo efetivo total!",
+      "data": {
+        "left": {
+          "label": "Taxa inicial de 3%",
+          "points": [
+            "R$ 1.000",
+            "Taxa: 3%"
+          ]
+        },
+        "right": {
+          "label": "2,5%",
+          "points": [
+            "R$ 1.000",
+            "Taxa: 2,5%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "E aí vem a parte que ninguém te conta sobre o custo efetivo total (CET). Vamos calcular quanto Ana realmente vai pagar no final. No primeiro caso, com uma taxa de três por cento, o CET chega a um real. duzentos em doze meses. Já no segundo, com dois vírgula cinco por cento, o CET é apenas um real. Parece pouco, né?",
+      "data": {
+        "label": "Custos totais nos dois casos",
+        "from": 1200,
+        "to": 1100,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Veja a diferença!",
+        "badge": "CET"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora, olha isso: vamos comparar as taxas ao longo do tempo. No primeiro caso, a taxa de três por cento aumenta gradualmente até chegar a mais de vinte por cento no final. Já o segundo caso com dois vírgula cinco por cento mantém uma taxa constante. Parece pouco, né? Mas olha só o que isso faz na conta! E aí vem o segredo: é o custo efetivo total (CET) que te engana! Só você acha isso absurdo?",
+      "data": {
+        "title": "Taxas ao longo do tempo",
+        "xLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "valuePrefix": "",
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "Taxa inicial de 3%",
+            "values": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              20
+            ],
+            "color": "red"
+          },
+          {
+            "label": "2,5%",
+            "values": [
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5,
+              2.5
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "Compare e veja a diferença!"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora, vamos ver os três erros mais comuns na hora de pegar um empréstimo consignado. O primeiro é acreditar que taxas menores sempre são melhores. O segundo é não comparar o custo efetivo total (CET). E o terceiro erro é o mais caro de todos: não entender os juros compostos! Só eu acho isso absurdo?",
+      "data": {
+        "title": "Erros comuns no empréstimo consignado",
+        "valuePrefix": "",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Taxas menores sempre são",
+            "value": 150,
+            "color": "red"
+          },
+          {
+            "label": "Não comparar o CET",
+            "value": 300,
+            "color": "gold"
+          },
+          {
+            "label": "Não entender juros",
+            "value": 450,
+            "color": "red"
+          }
+        ],
+        "caption": "Descubra os erros que podem te custar caro!"
+      }
+    },
+    {
+      "id": "cena-p2-1",
+      "template": "split",
+      "narration": "Pois é, parece loucura, mas é exatamente aí que muita gente se enrola. Pensa comigo: quando o banco te oferece um empréstimo consignado com juro de um e meio por cento ao mês, parece um negócio maravilhoso, né? Só que essa taxa da propaganda é apenas a taxa nominal. Ela não mostra a foto inteira. Na proposta real, entram tarifas de cadastro, taxas administrativas e impostos. Se a gente colocar duas propostas lado a lado com o mesmo valor, a que parecia mais barata pode sair bem mais cara no final das contas.",
+      "data": {
+        "left": {
+          "label": "Taxa da Vitrine",
+          "icon": "safe",
+          "points": [
+            "Juros nominais baixos",
+            "Parece mais barata",
+            "Ignora tarifas extras",
+            "Ilusão de economia"
+          ]
+        },
+        "right": {
+          "label": "Custo Real (CET)",
+          "icon": "warning",
+          "points": [
+            "Inclui taxas e cadastro",
+            "Soma imposto (IOF)",
+            "Seguro embutido",
+            "Preço de verdade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-p2-2",
+      "template": "bars",
+      "narration": "Olha só esse exemplo prático. Imagina pedir dez mil reais emprestados em trinta e seis parcelas. O Banco Verde promete juros de um vírgula seis por cento ao mês. O Banco Azul cobra um vírgula oito por cento ao mês. À primeira vista, todo mundo escolheria o Banco Verde, certo? Mas quando a gente calcula o Custo Efetivo Total, o Banco Verde embutiu tantas taxas extras que o custo real foi para dois vírgula quatro por cento ao mês. Já o Banco Azul cobrou menos penduricalhos e ficou em dois por cento cravados.",
+      "data": {
+        "title": "Custo Efetivo Total (CET mensal)",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Banco Verde (Vitrine)",
+            "value": 1.6,
+            "color": "green"
+          },
+          {
+            "label": "Banco Verde (Real)",
+            "value": 2.4,
+            "color": "red"
+          },
+          {
+            "label": "Banco Azul (Vitrine)",
+            "value": 1.8,
+            "color": "gold"
+          },
+          {
+            "label": "Banco Azul (Real)",
+            "value": 2,
+            "color": "white"
+          }
+        ],
+        "caption": "Valores ilustrativos para comparação de propostas."
+      }
+    },
+    {
+      "id": "cena-p2-3",
+      "template": "counter",
+      "narration": "Agora repara no impacto disso no seu bolso. Uma diferença aparentemente pequena de zero vírgula quatro por cento ao mês no Custo Efetivo Total parece besteira, né? Mas quando você multiplica isso por trinta e seis meses em um contrato de dez mil reais, essa taxa extra tira mais de mil e duzentos reais direto do seu salário sem você nem perceber. É mais de um terço de um salário mínimo jogado fora só porque você olhou a vitrine e não o contrato completo.",
+      "data": {
+        "label": "Diferença paga a mais no contrato",
+        "from": 0,
+        "to": 1280,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Prejuízo acumulado em 36 parcelas com tarifas embutidas.",
+        "badge": "Atenção"
+      }
+    },
+    {
+      "id": "cena-p2-4",
+      "template": "list",
+      "narration": "E aí vem a pergunta que não quer calar: de onde surge esse valor a mais se o juro era baixo? Basicamente de três vilões invisíveis. O primeiro é o imposto sobre operações financeiras, obrigatório por lei em todo crédito. O segundo é a tarifa de cadastro ou abertura de crédito. E o terceiro, que é o maior de todos, é o seguro prestamista embutido à força na sua parcela. Muitas vezes eles colocam esse seguro sem você pedir, inflando o custo total do contrato de forma silenciosa.",
+      "data": {
+        "title": "Os 3 vilões que inflam o seu crédito",
+        "items": [
+          "1. IOF obrigatório cobrado pelo governo",
+          "2. Tarifas operacionais e taxas de cadastro",
+          "3. Seguro prestamista embutido sem aviso"
+        ]
+      }
+    },
+    {
+      "id": "cena-p2-5",
+      "template": "lineChart",
+      "narration": "E agora repara numa coisa impressionante: o prazo do contrato. Muita gente estica o consignado para setenta e duas ou oitenta e quatro parcelas pra parcela caber no orçamento. Só que olha o que acontece com a curva do valor total pago ao longo do tempo. Naquele mesmo empréstimo de dez mil reais, ao dobrar o prazo de três para seis anos, o total pago salta de treze mil e oitocentos para mais de vinte e um mil reais. Você acaba pagando mais de dois empréstimos inteiros de volta.",
+      "data": {
+        "title": "Total pago conforme o prazo (R$ 10.000)",
+        "xLabels": [
+          "12m",
+          "24m",
+          "36m",
+          "48m",
+          "60m",
+          "72m"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Total Devolvido",
+            "color": "red",
+            "values": [
+              11200,
+              12500,
+              13900,
+              16100,
+              18600,
+              21400
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa com CET médio de 2,2% ao mês."
+      }
+    },
+    {
+      "id": "cena-p2-6",
+      "template": "counter",
+      "narration": "Lembra daquela curiosidade do começo, de por que o juro composto no prazo longo devora seu dinheiro sem alarde? A resposta tá na margem consignável. Como o desconto cai direto na folha de pagamento, você não sente a dor de pagar um boleto todo mês. O dinheiro some antes de cair na conta. Em seis anos pagando duzentos e noventa reais por mês, você deixou de guardar quase vinte e um mil e quinhentos reais. Essa facilidade aparente anestesia o seu bolso enquanto o banco recolhe juros gordos mês após mês.",
+      "data": {
+        "label": "Total retirado da sua folha em 72 meses",
+        "from": 10000,
+        "to": 21480,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "O desconto automático mascara o tamanho real da dívida.",
+        "badge": "Alerta"
+      }
+    },
+    {
+      "id": "cena-1-erros-graves",
+      "template": "split",
+      "narration": "E é por causa dessa anestesia que tanta gente comete os dois maiores erros com o consignado. O primeiro é renovar o contrato antes da hora, o famoso refinanciamento. O banco te liga oferecendo um troco na conta, você aceita achando que é dinheiro novo, mas na verdade você acabou de zerar o prazo e vai pagar juros tudo de novo. E o segundo erro fatal é pegar consignado pra emprestar o nome pra parente ou amigo. A dívida fica no seu salário e o desconto não perdoa, mesmo se a pessoa sumir.",
+      "data": {
+        "left": {
+          "label": "Armadilha",
+          "icon": "warning",
+          "points": [
+            "Refinanciar pelo troco",
+            "Pagar juros desde o zero",
+            "Emprestar nome pra parente"
+          ]
+        },
+        "right": {
+          "label": "Consequência",
+          "icon": "safe",
+          "points": [
+            "Contrato nunca acaba",
+            "Salário fica preso",
+            "Risco de inadimplência alheia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-plano-passos",
+      "template": "list",
+      "narration": "Então, se você realmente precisa de crédito agora pra resolver uma emergência real, anota aí esse plano prático em quatro passos simples. Primeiro: nunca olhe só a taxa de juros do anúncio, exija a planilha com o Custo Efetivo Total anual. Segundo: simule em pelo menos três instituições diferentes, porque a concorrência derruba taxas. Terceiro: escolha o menor prazo de parcelas que couber com folga no seu orçamento. E quarto: diga não com firmeza pra qualquer seguro opcional que tentarem empurrar no pacote.",
+      "data": {
+        "title": "Passo a passo antes de assinar",
+        "items": [
+          "1. Exija sempre o CET anual por escrito",
+          "2. Compare em 3 bancos diferentes",
+          "3. Escolha o menor prazo possível",
+          "4. Recuse seguros e tarifas embutidas"
+        ]
+      }
+    },
+    {
+      "id": "cena-3-impacto-portabilidade",
+      "template": "bars",
+      "narration": "E se você já tem um consignado contratado com juros altos, sabia que não precisa ficar preso nele? Dá pra pedir a portabilidade pra outro banco que ofereça um custo total menor. Dá uma olhada na tela. Reduzir o custo de dois vírgula dois por cento ao mês pra um vírgula seis por cento ao mês, num empréstimo típico, pode devolver mais de dois mil e quatrocentos reais pro seu bolso até o final do contrato. É dinheiro que volta a ser seu sem você precisar trabalhar uma hora a mais por isso.",
+      "data": {
+        "title": "Custo total do crédito de R$ 10 mil",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Banco caro (CET 30%",
+            "value": 15400,
+            "color": "red"
+          },
+          {
+            "label": "Portabilidade (CET 21%",
+            "value": 12900,
+            "color": "green"
+          }
+        ],
+        "caption": "Economia de até R$ 2.500 no valor total final pago"
+      }
+    },
+    {
+      "id": "cena-4-economia-reserva",
+      "template": "counter",
+      "narration": "Olha a mágica disso. Essa diferença que sobra todo mês na sua conta, digamos uns setenta reais que você deixou de pagar pro banco na parcela reduzida, pode ir direto pra criar a sua reserva de emergência. Em três anos, aplicando essa folga com disciplina todo mês, você junta mais de três mil reais. Em vez de enriquecer a instituição financeira, você começa a construir o seu próprio colchão de tranquilidade pra nunca mais precisar pedir dinheiro emprestado.",
+      "data": {
+        "label": "Reserva acumulada com a sobra da parcela",
+        "from": 0,
+        "to": 3150,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Economia mensal de R$ 70 investida em 36 meses",
+        "badge": "Liberdade"
+      }
+    },
+    {
+      "id": "cena-5-resumo-mental",
+      "template": "split",
+      "narration": "Vamos resumir o que a gente aprendeu hoje pra você não esquecer mais: juro de vitrine é ilusão, o que vale de verdade é o Custo Efetivo Total. Prazo longo parece amigo pela parcela pequenininha, mas é o maior gerador de juros acumulados da história. E consignado só faz sentido em dois casos: pra trocar uma dívida caríssima, tipo cheque especial ou rotativo do cartão, por uma mais barata, ou numa urgência médica de verdade. Pra consumo ou luxo, nunca vale a pena.",
+      "data": {
+        "left": {
+          "label": "Quando vale a pena",
+          "icon": "growth",
+          "points": [
+            "Quitar cartão ou cheque especial",
+            "Emergência de saúde inadiável",
+            "Reduzir juros com portabilidade"
+          ]
+        },
+        "right": {
+          "label": "Quando não vale",
+          "icon": "warning",
+          "points": [
+            "Comprar bens de consumo",
+            "Emprestar nome pra terceiros",
+            "Refinanciar pra pegar troco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-fechamento-outro",
+      "template": "outro",
+      "narration": "O dinheiro que cai na sua conta todo mês é fruto do seu esforço diário, e ninguém vai cuidar melhor dele do que você. Agora me conta aqui nos comentários: você já conferiu o Custo Efetivo Total de algum empréstimo que fez, ou só olhou o valor da parcela? Quero muito saber a sua experiência. Se esse vídeo abriu os seus olhos e te ajudou a pensar melhor sobre o seu dinheiro, se inscreve aí no canal, porque toda semana a gente traz aulas práticas pra proteger o seu bolso.",
+      "data": {
+        "title": "Cuide do seu salário.\nDecida com consciência.",
+        "points": [
+          "Exija sempre o CET antes de assinar",
+          "Troque dívidas caras por mais baratas",
+          "Proteja a sua margem consignável"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
