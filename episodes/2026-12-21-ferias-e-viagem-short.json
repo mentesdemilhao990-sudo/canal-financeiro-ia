@@ -1,0 +1,188 @@
+{
+  "id": "2026-12-21-ferias-e-viagem-short",
+  "formato": "short",
+  "title": "O ERRO das 10x sem juros que estraga suas FÉRIAS",
+  "description": "Viajar é bom demais, mas voltar para casa cheio de faturas no cartão destrói qualquer descanso. Descubra o método simples para planejar suas férias com antecedência, pagar tudo à vista e nunca mais passar o ano pagando a praia do ano passado.",
+  "tags": [
+    "férias sem dívida",
+    "planejamento financeiro",
+    "educação financeira",
+    "viagem econômica",
+    "cartão de crédito",
+    "mente de milhão",
+    "poupar dinheiro"
+  ],
+  "targetDurationSeconds": 104,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Você tira sete dias de descanso na praia, mas passa os próximos dez meses pagando a conta. Já parou pra pensar nisso?",
+      "data": {
+        "kicker": "CILADA DAS FÉRIAS",
+        "title": "Férias de 7 Dias, Dívida de 10 Meses",
+        "subtitle": "Por que parcelar viagem destrói seu ano"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "split",
+      "narration": "O problema não é viajar, tá? O problema é a ilusão do parcelamento. Quando você parcela hotel, passagem e passeios, você chega em casa cansado e a fatura não para de chegar.",
+      "data": {
+        "left": {
+          "label": "Viajar Parcelado",
+          "icon": "warning",
+          "points": [
+            "Faturas por 10 meses",
+            "Limite preso no cartão",
+            "Juros embutidos ocultos"
+          ]
+        },
+        "right": {
+          "label": "Viajar Planejado",
+          "icon": "safe",
+          "points": [
+            "Desconto à vista",
+            "Retorno com paz mental",
+            "Zero boletos pendentes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "counter",
+      "narration": "Imagina o Lucas. Ele quer fazer uma viagem de três mil reais no fim do ano. Se ele deixar pra pagar na volta, vai comprometer o salário dele o ano todo.",
+      "data": {
+        "label": "Meta da viagem do Lucas",
+        "from": 0,
+        "to": 3000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Custo estimado para hospedagem e lazer",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "Mas olha a mágica da matemática básica. Faltam dez meses. Se o Lucas guardar trezentos reais todo mês, ele chega nas férias com o valor inteiro na mão.",
+      "data": {
+        "title": "Construção da Meta em 10 Meses",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mês 1",
+            "value": 300,
+            "color": "white"
+          },
+          {
+            "label": "Mês 5",
+            "value": 1500,
+            "color": "gold"
+          },
+          {
+            "label": "Mês 10",
+            "value": 3000,
+            "color": "green"
+          }
+        ],
+        "caption": "Apenas R$ 300 por mês sem sufoco"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "list",
+      "narration": "E aí vem a parte que quase ninguém calcula: os gastos no local. Pesquisas recentes mostram que alimentação em cidades turísticas costuma surpreender quem não se planeja.",
+      "data": {
+        "title": "Gastos invisíveis que pesam",
+        "items": [
+          "Restaurantes com preços de alta temporada",
+          "Transporte por aplicativo e passeios extras",
+          "Lembrancinhas e lanches na rua"
+        ]
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "lineChart",
+      "narration": "Por isso, a regra de ouro é colocar uma folga de vinte por cento no seu orçamento. Se a viagem custa três mil, guarde três mil e seiscentos pra comer e passear em paz.",
+      "data": {
+        "title": "Evolução com margem de segurança",
+        "xLabels": [
+          "Mês 2",
+          "Mês 4",
+          "Mês 6",
+          "Mês 8",
+          "Mês 10"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Meta básica",
+            "color": "white",
+            "values": [
+              600,
+              1200,
+              1800,
+              2400,
+              3000
+            ]
+          },
+          {
+            "label": "Com folga de 20%",
+            "color": "green",
+            "values": [
+              720,
+              1440,
+              2160,
+              2880,
+              3600
+            ]
+          }
+        ],
+        "caption": "Segurança contra imprevistos no destino"
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "split",
+      "narration": "Quando você paga antes, ainda negocia desconto no pagamento à vista e volta de cabeça fria, sem dívida acumulando com as contas pesadas do começo de ano.",
+      "data": {
+        "left": {
+          "label": "Janeiro com Dívida",
+          "icon": "warning",
+          "points": [
+            "Fatura da viagem antiga",
+            "IPVA, IPTU e matrículas",
+            "Salário todo bloqueado"
+          ]
+        },
+        "right": {
+          "label": "Janeiro Livre",
+          "icon": "growth",
+          "points": [
+            "Viagem quitada",
+            "Dinheiro para novas metas",
+            "Tranquilidade total"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Descanso de verdade é aquele que não cobra juros da sua tranquilidade depois. Se essa dica abriu seus olhos, se inscreve aí no canal e comenta: qual é o seu próximo destino?",
+      "data": {
+        "title": "Lazer de verdade é voltar\ncom a conta zerada de dívidas",
+        "points": [
+          "Planeje com dez meses de antecedência",
+          "Guarde parcelas antes de ir viajar",
+          "Aproveite as férias sem culpa"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

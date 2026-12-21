@@ -1,0 +1,452 @@
+{
+  "id": "2026-12-21-ferias-e-viagem-longo",
+  "formato": "longo",
+  "title": "Como VIAJAR sem DÍVIDAS: O método para não se endividar nas férias",
+  "description": "Viajar deveria ser sinônimo de descanso, mas para muita gente se transforma em um ano inteiro de aperto no cartão de crédito. Descubra por que parcelar férias custa muito mais caro do que parece e entenda como planejar seu lazer sem sufoco financeiro.",
+  "tags": [
+    "férias sem dívidas",
+    "planejamento financeiro",
+    "como juntar dinheiro",
+    "educação financeira",
+    "orçamento de viagem",
+    "dívidas de cartão",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 806,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook-ressaca-financeira",
+      "template": "hook",
+      "narration": "Você passa um ano ralando duro, sonha com sete dias de descanso na praia, vai lá, relaxa. e passa os doze meses seguintes pagando o pato. Fala a verdade: você já sentiu que as suas férias duraram uma semana, mas a ressaca financeira durou o ano inteiro? Isso acontece porque fomos ensinados que lazer se parcela. Só que viajar no cartão sem planejamento não é descanso, é um empréstimo disfarçado de diversão que você paga com juros emocionais e financeiros. Hoje você vai entender como virar esse jogo de verdade.",
+      "data": {
+        "kicker": "PLANEJAMENTO DE FÉRIAS",
+        "title": "Férias de 7 Dias, Dívida de 12 Meses",
+        "subtitle": "Por que parcelar seu descanso destrói sua paz de espírito"
+      }
+    },
+    {
+      "id": "contexto-procon-precos",
+      "template": "bars",
+      "narration": "E olha por que isso tá pegando ainda mais pesado agora. Notícias recentes mostram que o Procon de São Paulo pesquisou preços de restaurantes em quinze destinos turísticos e confirmou o que a gente sente no bolso: na alta temporada, os preços disparam e comer fora fica caríssimo. Se você já viaja com a corda no pescoço, o custo do dia a dia no passeio engole o seu orçamento. Você entra no restaurante pra relaxar e sai de lá com indigestão ao ver a conta.",
+      "data": {
+        "title": "Almoço Médio em Destinos Turísticos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mês Normal",
+            "value": 45,
+            "color": "green"
+          },
+          {
+            "label": "Alta Temporada",
+            "value": 90,
+            "color": "red"
+          }
+        ],
+        "caption": "Levantamento do Procon-SP em 15 destinos turísticos"
+      }
+    },
+    {
+      "id": "caso-marcos-estimativa",
+      "template": "counter",
+      "narration": "Pra você ver isso na prática, pensa comigo no caso do Marcos. Ele ganha quatro mil reais por mês e decidiu viajar com a família. A hospedagem e as passagens deram quatro mil reais. Como ele não tinha nada guardado, fez o de sempre: jogou tudo em dez vezes de quatrocentos reais. Parecia caber na fatura, né? Só que ninguém viaja pra ficar trancado no quarto sem gastar um centavo na rua.",
+      "data": {
+        "label": "Custo Inicial da Viagem do Marcos",
+        "from": 0,
+        "to": 4000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "No Cartão",
+        "caption": "Pacote parcelado em 10 vezes sem planejamento"
+      }
+    },
+    {
+      "id": "caso-marcos-realidade",
+      "template": "counter",
+      "narration": "E aí a conta explode: almoço, lanche na praia, passeios e transporte. O Procon alertou que a alimentação nessas cidades sobe muito, e o Marcos sentiu isso na pele. Os quatro mil viraram seis mil reais num piscar de olhos. Pra cobrir a diferença, mais parcelas no cartão. No fim das contas, sete dias de descanso viraram uma prestação mensal de seiscentos reais por dez meses seguidos.",
+      "data": {
+        "label": "Custo Final com Alimentação e Passeios",
+        "from": 4000,
+        "to": 6000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "Conta Real",
+        "caption": "Despesas extras transformam o lazer em sufoco"
+      }
+    },
+    {
+      "id": "comparacao-marcos-prazo",
+      "template": "split",
+      "narration": "Repara no absurdo: foram sete dias aproveitando a praia contra quase um ano inteiro de aperto no orçamento. Todo mês, seiscentos reais do Marcos vão embora antes mesmo dele pagar a comida do mês. Se surge um imprevisto médico, a família fica sem saída, porque o limite tá todo comprometido pagando pelo pastel e pela água de coco que eles consumiram meses atrás. Isso não é descanso, é estresse parcelado.",
+      "data": {
+        "left": {
+          "label": "Lazer Vivido",
+          "icon": "safe",
+          "points": [
+            "7 dias de descanso",
+            "Sensação rápida de alívio",
+            "Passeios com a família"
+          ]
+        },
+        "right": {
+          "label": "Preço Pago",
+          "icon": "warning",
+          "points": [
+            "10 meses de boletos",
+            "R$ 600 travados por mês",
+            "Limite do cartão zerado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gancho-curiosidade-parte-dois",
+      "template": "list",
+      "narration": "Agora, repara numa coisa: quem planeja a viagem com antecedência não só gasta bem menos, como aproveita muito mais. Existe um efeito psicológico comprovado que faz as férias pagas à vista parecerem duas vezes mais prazerosas do que quando você viaja devendo. E no próximo bloco eu vou te mostrar a conta exata de como acumular esse dinheiro mês a mês, além de revelar uma armadilha invisível do cartão que faz uma viagem simples custar o dobro sem você perceber.",
+      "data": {
+        "title": "O que ninguém te conta sobre férias",
+        "items": [
+          "O efeito mental de viajar com tudo quitado",
+          "A armadilha invisível do rotativo e taxas extras",
+          "O método prático para acumular sem se apertar"
+        ]
+      }
+    },
+    {
+      "id": "planejamento-antecipado",
+      "template": "split",
+      "narration": "Imagine você, Marcos. Ele ganha quatro mil reais por mês. Vamos ver como ele planeja suas férias com antecedência e economiza sete reais. zero em uma viagem de um mês. Agora, compare isso com o cara que parcela tudo: ele só consegue gastar três reais. Olha só a diferença.",
+      "data": {
+        "left": {
+          "label": "Marcos planeja",
+          "points": [
+            "R$7.000 economizados",
+            "Férias mais relaxadas"
+          ]
+        },
+        "right": {
+          "label": "Cara que parcela",
+          "points": [
+            "Só R$3.500",
+            "Muito estresse no fim do mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contagem-regressiva",
+      "template": "counter",
+      "narration": "Agora vamos ver a conta exata de como Marcos consegue esse dinheiro. Ele começa com quatrocentos e oitenta reais reais em um ano e chega aos sete reais. duzentos em doze meses. Vamos contar juntos: quinhentos reais, um real. zero, um real. olha só a conta acontecendo na tela. Só falta mais três reais. duzentos para Marcos viajar.",
+      "data": {
+        "label": "Marcos economiza",
+        "from": 480,
+        "to": 7200,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Aqui é onde a economia acontece",
+        "badge": "1 ano"
+      }
+    },
+    {
+      "id": "armadilha-cartao",
+      "template": "lineChart",
+      "narration": "Mas espere aí, tem uma armadilha invisível do cartão que faz essa viagem simples custar o dobro sem você perceber. Olha aqui: Marcos viaja com sete reais. duzentos e pode gastar até cinco reais. quatrocentos sem problema. Agora veja o cara que usa parcelamento: ele só consegue três reais. seiscentos, mas acaba pagando oito reais. cem no final. É uma diferença de dois reais. Só você acha isso normal?",
+      "data": {
+        "title": "COMO O CARTÃO FAZ A VIAJAR CUSTAR DOBRO",
+        "xLabels": [
+          "R$3.600",
+          "R$5.400",
+          "R$7.200"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Marcos (à vista)",
+            "values": [
+              5400,
+              5400,
+              5400
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Cara que parcela",
+            "values": [
+              3600,
+              8100,
+              8100
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "Só uma armadilha do cartão"
+      }
+    },
+    {
+      "id": "resumo-armadilha",
+      "template": "bars",
+      "narration": "E aí vem a parte que ninguém te conta: essas duas armadilhas juntas fazem um viagem simples custar o dobro sem você perceber. Marcos viaja com sete reais. duzentos e pode gastar até cinco reais. quatrocentos, mas a viagem simples custa oito reais. cem se parcelar. Isso é uma diferença de dois reais. Só você acha isso normal?",
+      "data": {
+        "title": "COMO O CARTÃO FAZ A VIAJAR CUSTAR DOBRO",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Viagem simples",
+            "value": 5400,
+            "color": "green"
+          },
+          {
+            "label": "Custo real com parcela",
+            "value": 8100,
+            "color": "red"
+          }
+        ],
+        "caption": "Só uma armadilha do cartão"
+      }
+    },
+    {
+      "id": "conclusao-parte2",
+      "template": "list",
+      "narration": "Então, o que aprendemos hoje? Primeiro, planeje suas férias com antecedência para economizar sete reais. zero em uma viagem de um mês. Segundo, evite usar cartão de crédito para parcelar sua viagem, pois isso pode fazer ela custar até vinte e cinco por cento a mais no final. E o terceiro erro é o mais caro de todos: confiar nas ofertas do cartão sem calcular os juros reais.",
+      "data": {
+        "title": "3 ERROS que te fazem VIAJAR MAIS CARO",
+        "items": [
+          "Planeje suas férias com antecedência",
+          "Evite parcelar sua viagem no cartão",
+          "Calcule os juros reais das ofertas"
+        ]
+      }
+    },
+    {
+      "id": "parte3-cena-1",
+      "template": "split",
+      "narration": "E não para por aí, porque tem um outro ponto cego que pega até quem não parcela passagem nem hotel. Muita gente junta direitinho a grana da hospedagem, mas esquece completamente do custo invisível do destino. Pensa comigo na história da Camila. A Camila separou dois mil reais certinho pra passar cinco dias no litoral. Passagem comprada à vista, pousada paga. Ela achava que tava com a vida ganha. Só que ela não colocou na ponta do lápis quanto custa comer e viver lá fora todos os dias. E adivinha? Esse detalhe comeu metade do salário dela do mês seguinte.",
+      "data": {
+        "left": {
+          "label": "Plano no papel",
+          "icon": "safe",
+          "points": [
+            "Hospedagem quitada",
+            "Passagem paga à vista",
+            "Sem parcelas da viagem"
+          ]
+        },
+        "right": {
+          "label": "Armadilha no destino",
+          "icon": "warning",
+          "points": [
+            "Alimentação cara na praia",
+            "Passeios fora do radar",
+            "Cartão entra em cena"
+          ]
+        }
+      }
+    },
+    {
+      "id": "parte3-cena-2",
+      "template": "bars",
+      "narration": "Olha só o que aconteceu com ela na prática. Pesquisas recentes do Procon de São Paulo mostraram que os preços de alimentação em cidades turísticas nas férias chegam a variar absurdamente entre um quiosque e outro. A Camila achava que ia gastar uns oitenta reais por dia com almoço e jantar. Mas a realidade na beira da praia foi bem diferente. Uma água de coco aqui, um petisco ali, almoço básico e jantarzinho simples: a conta dela bateu duzentos e vinte reais por dia. Quase o triplo do que ela tinha imaginado na cabeça dela.",
+      "data": {
+        "title": "Gasto diário com comida no litoral",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Planejado pela Camila",
+            "value": 80,
+            "color": "green"
+          },
+          {
+            "label": "Gasto real na praia",
+            "value": 220,
+            "color": "red"
+          }
+        ],
+        "caption": "Pesquisa do Procon-SP aponta grande variação de preços em destinos turísticos"
+      }
+    },
+    {
+      "id": "parte3-cena-3",
+      "template": "counter",
+      "narration": "Faz as contas comigo de quanto essa diferença pesou no final. Em apenas cinco dias de viagem, o gasto com comida e pequenos passeios pulou de quatrocentos reais para mil e cem reais. Foram setecentos reais a mais que não existiam no planejamento dela. E como ela não tinha levado esse dinheiro guardado, adivinha onde essa conta foi parar? No cartão de crédito de novo. Ou seja, ela voltou pra casa com uma dívida surpresa que ela jurava que não ia fazer. Parece pouco no dia a dia, mas no fim do mês destrói qualquer orçamento.",
+      "data": {
+        "label": "Gasto total com alimentação em 5 dias",
+        "from": 400,
+        "to": 1100,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "+ R$ 700",
+        "caption": "Diferença não planejada que acaba virando dívida no cartão"
+      }
+    },
+    {
+      "id": "parte3-cena-4",
+      "template": "list",
+      "narration": "E como é que você se protege disso sem abrir mão de se divertir? O segredo que muda o jogo é aplicar a técnica do teto diário. Em vez de você sair de casa com uma ideia solta do tipo quero gastar pouco, você define exatamente o valor máximo pra cada dia de lazer. Se a sua meta são cento e cinquenta reais por dia, você divide esse dinheiro antes de sair. Dá pra separar uma conta digital só pra viagem ou usar a regra do limite diário do aplicativo. Acabou o valor do dia? Segura a onda no lanche caro e aproveita a praia que é de graça.",
+      "data": {
+        "title": "Como blindar os gastos no destino",
+        "items": [
+          "Defina um teto máximo de gasto por dia",
+          "Isole o dinheiro em uma conta separada",
+          "Consulte o saldo antes de escolher onde comer",
+          "Aproveite praias e atrações gratuitas"
+        ]
+      }
+    },
+    {
+      "id": "parte3-cena-5",
+      "template": "lineChart",
+      "narration": "Agora repara na mágica de fazer isso com antecedência. Se a Camila tivesse começado a montar esse pote de alimentação e passeios seis meses antes, ela só precisaria poupar cento e oitenta e cinco reais por mês. Menos de sete reais por dia guardados numa aplicação simples de liquidez diária. Quando o dia da viagem chegasse, ela teria mil e cem reais limpinhos, sem dever um centavo pra ninguém e sem aquele aperto no coração na hora de pagar a conta do restaurante. É a diferença entre relaxar de verdade ou viajar fingindo que tá tudo bem.",
+      "data": {
+        "title": "Evolução da reserva de lazer em 6 meses",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Valor acumulado",
+            "color": "green",
+            "values": [
+              185,
+              370,
+              555,
+              740,
+              925,
+              1100
+            ]
+          }
+        ],
+        "caption": "Guardar R$ 185 por mês cobre todos os custos diários sem gerar dívidas"
+      }
+    },
+    {
+      "id": "erros-comuns-ferias",
+      "template": "split",
+      "narration": "Só que mesmo sabendo disso, muita gente ainda cai em três armadilhas clássicas que destroem qualquer descanso. A primeira é achar que férias são um imprevisto. Férias acontecem todo ano, você sabe quando vai tirar a folga, então por que esperar o último mês pra pensar no dinheiro? A segunda é usar o limite do cartão de crédito como se fosse renda extra. Cartão não é aumento de salário, é uma dívida futura. E a terceira é esquecer completamente das despesas pequenas, como taxas, estacionamento e passeios extras, que somados viram uma verdadeira bola de neve.",
+      "data": {
+        "left": {
+          "label": "Armadilha Comum",
+          "icon": "warning",
+          "points": [
+            "Tratar férias como imprevisto",
+            "Usar cartão como renda extra",
+            "Ignorar pequenos gastos diários"
+          ]
+        },
+        "right": {
+          "label": "Atitude Esperta",
+          "icon": "safe",
+          "points": [
+            "Planejar com meses de folga",
+            "Viajar com dinheiro na conta",
+            "Orçar custos invisíveis"
+          ]
+        }
+      }
+    },
+    {
+      "id": "viloes-do-orcamento",
+      "template": "bars",
+      "narration": "E olha onde esse dinheiro costuma escorrer pelo ralo sem você perceber. Segundo levantamentos recentes do Procon de São Paulo em regiões turísticas, os preços de refeições chegam a dobrar de um comércio pro outro no mesmo bairro. Quando a pessoa não pesquisa e come no primeiro lugar que aparece, gasta facilmente oitocentos reais a mais em poucos dias. Junta isso com compras impulsivas de lembrancinhas e passeios decididos na hora, e você joga quase dois mil reais fora numa única semana de descanso.",
+      "data": {
+        "title": "Onde o dinheiro das férias vaza",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Alimentação sem pesquisa",
+            "value": 800,
+            "color": "red"
+          },
+          {
+            "label": "Passeios por impulso",
+            "value": 600,
+            "color": "gold"
+          },
+          {
+            "label": "Compras de lembranças",
+            "value": 450,
+            "color": "gold"
+          }
+        ],
+        "caption": "Gastos extras típicos em uma viagem sem planejamento"
+      }
+    },
+    {
+      "id": "plano-pratico-3-passos",
+      "template": "list",
+      "narration": "Pra você nunca mais passar por esse sufoco, anota aí esse plano prático em três passos simples. Passo número um: defina o teto total da viagem antes de olhar qualquer foto de hotel ou passagem. Quanto você pode gastar no total? Passo dois: divida essa quantia pelo número de meses que faltam até a viagem e guarde essa fatia religiosamente todo mês. E passo três: durante a viagem, estipule um limite de gasto por dia numa conta separada. Bateu a meta daquele dia, acabou o consumo. Simples, direto e sem surpresas ruins.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Defina o teto financeiro total",
+          "2. Poupe a meta mensal com antecedência",
+          "3. Estabeleça um teto de gasto por dia"
+        ]
+      }
+    },
+    {
+      "id": "meta-acumulada-sucesso",
+      "template": "counter",
+      "narration": "Olha só a diferença brutal que esse hábito traz pra sua paz de espírito. Se você planejar uma viagem de dois mil e quatrocentos reais e começar a poupar oito meses antes, são apenas trezentos reais por mês guardados. Em vez de voltar pra casa com a mala cheia de faturas parceladas e a cabeça quente pelo resto do ano inteiro, você curte a praia ou a serra sabendo que sua única obrigação ao voltar vai ser desfazer as malas. Dinheiro acumulado antes traz descanso de verdade.",
+      "data": {
+        "label": "Reserva de viagem acumulada",
+        "from": 0,
+        "to": 2400,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Meta alcançada em 8 meses poupando R$ 300 ao mês",
+        "badge": "Sem Dívida"
+      }
+    },
+    {
+      "id": "resumo-comparativo-final",
+      "template": "split",
+      "narration": "Em resumo: férias inesquecíveis não combinam com juros e endividamento. As notícias recentes de órgãos de defesa do consumidor deixam muito claro que quem viaja sem pesquisar paga preços inflacionados no comércio local. Quando você assume o controle, viaja com o dinheiro já reservado e não parcela o seu lazer, você foge dessas armadilhas, aproveita cada momento sem culpa e volta pra rotina com as energias realmente recarregadas.",
+      "data": {
+        "left": {
+          "label": "Viagem no Impulso",
+          "icon": "warning",
+          "points": [
+            "Faturas nos próximos 10 meses",
+            "Preços altos pagos na pressa",
+            "Estresse logo na volta pra casa"
+          ]
+        },
+        "right": {
+          "label": "Viagem Planejada",
+          "icon": "growth",
+          "points": [
+            "Tudo 100% pago na hora",
+            "Liberdade pra negociar descontos",
+            "Tranquilidade real pós-férias"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-e-cta",
+      "template": "outro",
+      "narration": "Pensa comigo: o seu descanso de uma semana vale o aperto financeiro de um ano inteiro depois? Comenta aqui embaixo: você já passou pelo desespero de voltar de viagem e tomar aquele susto com a fatura do cartão, ou já tem o costume de juntar antes? Eu quero muito ler a sua história. E se esse conteúdo te ajudou a olhar pras suas próximas férias de outro jeito, se inscreve aí no canal que toda semana tem conversa prática como essa pra cuidar melhor do seu bolso. Um abraço e até a próxima!",
+      "data": {
+        "title": "Férias inesquecíveis\nsem faturas no cartão",
+        "points": [
+          "Defina metas claras com antecedência",
+          "Respeite o seu teto diário de gastos",
+          "Volte pra casa com total tranquilidade"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

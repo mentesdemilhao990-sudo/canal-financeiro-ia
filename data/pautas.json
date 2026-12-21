@@ -871,6 +871,24 @@
         "Como o CONSIGNADO pode custar o DOBRO sem você ver"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-21",
+      "tema": "ferias-e-viagem",
+      "nome": "Planejar férias sem dívida",
+      "pontos": 7,
+      "manchetes": [
+        "Procon-SP revela preços de restaurantes em 15 destinos turísticos de São Paulo nas férias - bra1.com.br"
+      ],
+      "episodios": [
+        "2026-12-21-ferias-e-viagem-longo",
+        "2026-12-21-ferias-e-viagem-short"
+      ],
+      "titulos": [
+        "Como VIAJAR sem DÍVIDAS: O método para não se endividar nas férias",
+        "O ERRO das 10x sem juros que estraga suas FÉRIAS"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }
