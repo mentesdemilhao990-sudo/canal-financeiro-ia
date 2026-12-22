@@ -1,0 +1,548 @@
+{
+  "id": "2026-12-22-imposto-de-renda-longo",
+  "formato": "longo",
+  "title": "Como R$ 3,1 MI em restituição IR será dividido? Entenda o básico do imposto e seus ERROS COMUNS",
+  "description": "Descubra os erros mais comuns no Imposto de Renda que podem custar caro. Saber bem como declarar pode te render mais ou menos R$ 3,1 milhões em restituição! #ImpostoDeRenda #DeclararIR #ReceitaFederal",
+  "tags": [
+    "imposto de renda",
+    "declaração ir",
+    "restituições",
+    "erros comuns",
+    "declarar irpf"
+  ],
+  "targetDurationSeconds": 821,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Sabe aquele três vírgula um milhões de reais em restituição que a Receita Federal liberou? Olha só o que isso pode significar pra você. E se você estivesse fazendo alguns erros no IR? Compartilhe no comentário se faria isso! ImpostoDeRenda ReceitaFederal Rtrinta e ummilhoes Imagina a Ana, que ganha três mil reais por mês.",
+      "data": {
+        "kicker": "R$ 3,1 MILHÕES em restituição",
+        "title": "Imposto de Renda: Afinal, qual é o seu ERRO?",
+        "subtitle": "Saiba os erros mais comuns e ganhe mais na declaração"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta: a maioria das pessoas faz pelo menos três erros no Imposto de Renda. E o primeiro é. olha só isso! Primeiro erro: não declarar tudo corretamente, perdendo até dez mil reais em restituição. Segundo erro: não aproveitar as deduções disponíveis, economizando menos no IR. O terceiro é o mais caro de todos. e você adivinha qual?",
+      "data": {
+        "left": {
+          "label": "Não declarar tudo",
+          "points": [
+            "Perde até R$ 10 mil em restituição"
+          ]
+        },
+        "right": {
+          "label": "Não aproveitar deduç",
+          "points": [
+            "Economiza menos no IR"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Agora repara numa coisa: se você perder dez mil reais na restituição, isso é como. É o mesmo que perder quatro meses ganhando três mil reais! Tá aí um jeito de viver melhor sem precisar trabalhar mais. Agora o terceiro erro: você sabia que ele pode custar caro demais?",
+      "data": {
+        "label": "Perder R$ 10 mil na restituição",
+        "from": 0,
+        "to": 10000,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 2,
+        "trend": "down",
+        "caption": "É o mesmo que perder quatro meses ganhando R$ 3.000",
+        "badge": "ATENÇÃO!"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "E aí vem a parte que ninguém te conta: o gráfico da declaração do IR mostra como esses erros podem te custar caro. Olha só! A linha verde representa quem declarou tudo corretamente, a marrom quem perdeu dez mil reais e a vermelha quem não aproveitou as deduções. Vê o que acontece com cada um deles ao longo do tempo?",
+      "data": {
+        "title": "Custo dos erros na declaração IR",
+        "xLabels": [
+          "2023",
+          "2024",
+          "2025",
+          "2026",
+          "2027"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Corretamente",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Perdeu R$ 10mil",
+            "values": [
+              10000,
+              20000,
+              30000,
+              40000,
+              50000
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Não aproveitou deduções",
+            "values": [
+              5000,
+              10000,
+              15000,
+              20000,
+              25000
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "E como eles se diferenciam ao longo dos anos?"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora olha essas barras. Elas mostram o impacto do primeiro erro: não declarar tudo corretamente. A primeira barra representa quem declara tudo, a segunda quem perde dez mil reais na restituição e a terceira quem economiza menos com deduções. Qual delas é a melhor opção?",
+      "data": {
+        "title": "Impacto dos erros na declaração IR",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Declara tudo",
+            "value": 0
+          },
+          {
+            "label": "Perde R$ 10 mil",
+            "value": -10000
+          },
+          {
+            "label": "Economiza menos com dedu",
+            "value": -5000
+          }
+        ],
+        "caption": "Qual delas te renderia mais?"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Pronto, agora que você sabe os erros, vamos mostrar a solução. Aqui estão três passos simples para garantir que você ganhe mais na declaração do IR: um. Declare tudo corretamente. Aproveite todas as deduções disponíveis. Considere investimentos que possam te render mais no futuro.",
+      "data": {
+        "title": "Passos para garantir mais na declaração do IR",
+        "items": [
+          "Declare tudo corretamente",
+          "Aproveite todas as deduções disponíveis",
+          "Considere investimentos que possam te render mais"
+        ]
+      }
+    },
+    {
+      "id": "intro",
+      "template": "list",
+      "narration": "Sabe aquele três vírgula um milhões de reais em restituição que a Receita Federal liberou? E você sabia que muita gente faz pelo menos três erros nessa declaração do IR? Isso mesmo, erros que podem custar milhares de reais na sua restituição. Vamos mostrar o básico e os erros mais comuns.",
+      "data": {
+        "title": "Entenda o básico do IR e seus ERROS COMUNS",
+        "items": [
+          "3,1 milhões em restituição",
+          "Aprenda a não perder dinheiro na declaração"
+        ]
+      }
+    },
+    {
+      "id": "first-error",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta: a maioria das pessoas faz pelo menos três erros no IR. O primeiro é não declarar tudo corretamente. Isso pode custar mil reais na sua restituição. Agora repara numa coisa: se você perder dez mil reais na restituição, isso é como. É o mesmo que não ter um carro todo ano.",
+      "data": {
+        "left": {
+          "label": "Não declarar tudo",
+          "points": [
+            "Perde R$ 10.000 em restituição",
+            "Custa um carro por ano"
+          ]
+        },
+        "right": {
+          "label": "Declarar corretament",
+          "points": [
+            "Aproveita todas as deduções",
+            "Ganha mais na restituição"
+          ]
+        }
+      }
+    },
+    {
+      "id": "first-error-chart",
+      "template": "counter",
+      "narration": "E olha essas barras. Elas mostram o impacto do primeiro erro: não declarar tudo corretamente. Se você não declara uma ação que rendeu dez reais. zero, isso pode custar quinze reais. zero na sua restituição no futuro. Pronto, agora que você sabe os erros, vamos mostrar a solução.",
+      "data": {
+        "label": "Impacto do primeiro erro",
+        "from": 15000,
+        "to": 3000,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "down",
+        "caption": "Aproveite todas as deduções e ganhe mais na restituição",
+        "badge": "Solução: A"
+      }
+    },
+    {
+      "id": "second-error",
+      "template": "lineChart",
+      "narration": "O segundo erro é não aproveitar todas as deduções disponíveis. Isso pode custar vinte reais. zero na sua restituição no futuro. Veja o gráfico que mostra como declarar todos os rendimentos impacta a sua declaração de IR ao longo dos anos. Pronto, agora que você sabe os erros, vamos mostrar a solução.",
+      "data": {
+        "title": "Impacto das deduções",
+        "xLabels": [
+          "2023",
+          "2024",
+          "2025",
+          "2026",
+          "2027"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "Com deduções",
+            "values": [
+              10,
+              20,
+              30,
+              40,
+              50
+            ]
+          },
+          {
+            "label": "Sem deduções",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "caption": "Aproveite todas as deduções e garanta uma maior restituição"
+      }
+    },
+    {
+      "id": "third-error",
+      "template": "bars",
+      "narration": "O terceiro erro é o mais caro de todos: não investir em rendimentos que possam te render mais no futuro. Isso pode custar cinquenta reais. zero na sua restituição no futuro. Veja as barras que mostram os impactos de escolher bem seus investimentos. Pronto, agora que você sabe os erros, vamos mostrar a solução.",
+      "data": {
+        "title": "Impacto das escolhas de investimento",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Ações",
+            "value": 80,
+            "color": "green"
+          },
+          {
+            "label": "Fundos imobiliários",
+            "value": 60,
+            "color": "gold"
+          },
+          {
+            "label": "Renda fixa",
+            "value": 40,
+            "color": "red"
+          }
+        ],
+        "caption": "Investir inteligentemente pode aumentar sua restituição"
+      }
+    },
+    {
+      "id": "caso-concreto",
+      "template": "list",
+      "narration": "Sabe aquele três vírgula um milhões de reais em restituição que a Receita Federal liberou? Vamos ver como essa grana pode ser dividida. Mas cuidado, porque a maioria das pessoas faz pelo menos três erros no processo. E o primeiro erro é o mais custoso de todos.",
+      "data": {
+        "title": "Descubra os ERROS do IR!",
+        "items": [
+          "3,1 milhões em restituição",
+          "A Receita Federal liberou R$ 3,1 mi em restituiçõe"
+        ]
+      }
+    },
+    {
+      "id": "primeiro-erro-nao-declarar-tudo",
+      "template": "bars",
+      "narration": "O primeiro erro é não declarar tudo corretamente. Aqui estão as barras mostrando o impacto disso na sua restituição. Olha só: se você perder dez mil reais, isso é como deixar cair duzentos reais de dinheiro do seu bolso. Sim, você leu certo - duzentos reais no futuro da sua declaração.",
+      "data": {
+        "title": "Impacto do primeiro erro",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Declarar tudo corretamen",
+            "value": 10000,
+            "color": "red"
+          },
+          {
+            "label": "Perder R$ 200 na restit",
+            "value": 200,
+            "color": "gold"
+          }
+        ],
+        "caption": "Quem perde aqui é você"
+      }
+    },
+    {
+      "id": "segundo-erro-nao-utilizar-deducoes",
+      "template": "bars",
+      "narration": "O segundo erro é não aproveitar todas as deduções disponíveis. Isso pode custar vinte reais na sua restituição. Sim, você leu certo - vinte reais no futuro da sua declaração. Olha essas barras que mostram o impacto disso: se você perder vinte reais agora, isso é como deixar cair quatro reais no seu bolso futuramente.",
+      "data": {
+        "title": "Impacto do segundo erro",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Aproveitar deduções",
+            "value": 20,
+            "color": "red"
+          },
+          {
+            "label": "Perder R$ 4 na restitui",
+            "value": 4,
+            "color": "gold"
+          }
+        ],
+        "caption": "Quem perde aqui é você"
+      }
+    },
+    {
+      "id": "terceiro-erro-nao-investir-bem",
+      "template": "bars",
+      "narration": "O terceiro erro é o mais caro de todos: não investir em rendimentos que possam te render mais no futuro. Isso pode custar cinquenta reais na sua restituição. Sim, você leu certo - cinquenta reais no futuro da sua declaração. Olha essas barras que mostram o impacto disso: se você perder vinte reais agora, isso é como deixar cair dez reais no seu bolso futuramente.",
+      "data": {
+        "title": "Impacto do terceiro erro",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Investir bem",
+            "value": 50,
+            "color": "red"
+          },
+          {
+            "label": "Perder R$ 10 na restitui",
+            "value": 10,
+            "color": "gold"
+          }
+        ],
+        "caption": "Quem perde aqui é você"
+      }
+    },
+    {
+      "id": "solucao",
+      "template": "list",
+      "narration": "Agora que você sabe os erros, vamos mostrar a solução. Aqui estão três passos simples para evitar esses custos e garantir uma maior restituição no futuro: um) Declare tudo corretamente; dois) Aproveite todas as deduções disponíveis; três) Invista em rendimentos que possam te render mais no futuro.",
+      "data": {
+        "title": "Aqui está a SOLUÇÃO",
+        "items": [
+          "Declare tudo corretamen",
+          "Aproveite todas as de",
+          "Invista bem e ganhe m"
+        ]
+      }
+    },
+    {
+      "id": "carlos-cenario-ir",
+      "template": "split",
+      "narration": "Mas vamos colocar isso na prática de verdade pra você enxergar o tamanho do dinheiro em jogo? Imagina o Carlos. O Carlos ganha cinco mil reais por mês, o que dá sessenta mil reais no ano. Ele sempre entregou a declaração no modo simplificado porque achava que dava menos dor de cabeça. Só que ele gastou três mil reais com dentista e exames no ano passado, além de pagar previdência oficial todo mês. Quando ele simplesmente escolhe a opção errada por preguiça de juntar recibo, ele deixa centenas ou até milhares de reais na mesa.",
+      "data": {
+        "left": {
+          "label": "Carlos no Automático",
+          "icon": "warning",
+          "points": [
+            "Entrega rápida sem recibos",
+            "Sempre declara simplificado",
+            "Perde dinheiro de restituição"
+          ]
+        },
+        "right": {
+          "label": "Carlos Estratégico",
+          "icon": "growth",
+          "points": [
+            "Organiza despesas médicas",
+            "Simula modelos no sistema",
+            "Recebe valor justo de volta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "modelo-simplificado-completo",
+      "template": "list",
+      "narration": "Dá uma olhada nessa comparação direta entre os dois caminhos. No modelo simplificado, a Receita aplica um desconto padrão de vinte por cento sobre a sua renda tributável, limitado a um teto estabelecido em lei. É ótimo pra quem é jovem, solteiro e não tem despesa de saúde nem dependentes. Já a declaração completa vale a pena quando você soma escola de filhos, consultas médicas, dentista e planos de previdência do tipo p g b l. Pro Carlos, ao colocar os gastos de saúde na ponta do lápis, o modelo completo já começa a virar o jogo a favor dele.",
+      "data": {
+        "title": "Simplificado versus Completo",
+        "items": [
+          "Simplificado: desconto padrão de 20%",
+          "Completo: dedução ilimitada para saúde comprovada",
+          "Dependentes e instrução abatem valores por lei",
+          "O próprio programa calcula qual devolve mais"
+        ]
+      }
+    },
+    {
+      "id": "teto-pgbl-deducao",
+      "template": "counter",
+      "narration": "E tem um detalhe que virou notícia nesta semana: o tal do p g b l. Pensa comigo: a lei permite que você abata até doze por cento de toda a sua renda bruta anual do cálculo do imposto se investir nesse tipo de previdência privada até o final do ano. No caso do Carlos, doze por cento de sessenta mil reais são sete mil e duzentos reais. Se ele aplica esse valor, a base de cálculo dele cai de sessenta mil pra cinquenta e dois mil e oitocentos reais. Isso não é mágica, é planejamento tributário dentro da lei que faz o leão devolver parte do imposto retido.",
+      "data": {
+        "label": "Limite Legal de Dedução com PGBL",
+        "from": 0,
+        "to": 12,
+        "suffix": "%",
+        "trend": "up",
+        "caption": "Percentual máximo sobre a renda bruta tributável",
+        "badge": "LEGAL"
+      }
+    },
+    {
+      "id": "impacto-restituicao-carlos",
+      "template": "bars",
+      "narration": "Olha só a diferença no bolso nas barras aqui na tela. Sem fazer nenhum abatimento e indo pelo simplificado sem recibos, a restituição estimada do Carlos seria de apenas quinhentos reais. Mas quando ele junta os comprovantes médicos de três mil reais e adiciona a estratégia do plano dedutível, a restituição dele salta para quase três mil reais direto na conta bancária. É uma diferença de dois mil e quinhentos reais que simplesmente sumiriam se ele não tivesse prestado atenção. Percebe como conhecimento financeiro é dinheiro na mão?",
+      "data": {
+        "title": "Restituição Estimada no Bolso",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Sem Deduções",
+            "value": 500,
+            "color": "red"
+          },
+          {
+            "label": "Com Recibos Médicos",
+            "value": 1200,
+            "color": "gold"
+          },
+          {
+            "label": "Médico + Previdência",
+            "value": 2950,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de restituição após planejamento"
+      }
+    },
+    {
+      "id": "risco-malha-fina-lotes",
+      "template": "split",
+      "narration": "Só que tem um alerta importantíssimo que você precisa gravar na cabeça: não adianta inventar recibo. Se você colocar qualquer despesa sem comprovante fiscal verdadeiro com c p f do profissional, a Receita trava sua declaração na malha fina na mesma hora. E aí você fica preso nos chamados lotes residuais, esperando meses pra receber, enquanto centenas de milhares de pessoas disputam a liberação desse dinheiro retido. Guardar cada nota fiscal e informe de rendimento durante o ano é o que separa quem recebe rápido de quem ganha dor de cabeça.",
+      "data": {
+        "left": {
+          "label": "Erros que Travam",
+          "icon": "warning",
+          "points": [
+            "Recibo sem comprovação idônea",
+            "Digitar dados e informes errados",
+            "Retenção no lote residual"
+          ]
+        },
+        "right": {
+          "label": "Declaração Segura",
+          "icon": "safe",
+          "points": [
+            "Comprovantes guardados por 5 anos",
+            "Conferência minuciosa de informes",
+            "Restituição nos primeiros lotes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erros-mais-comuns",
+      "template": "list",
+      "narration": "E falando em dor de cabeça, sabe quais são os três tropeços mais bobos que jogam milhares de trabalhadores na malha fina todo santo ano? Primeiro: esquecer de declarar a renda dos dependentes. Se seu filho faz um estágio ou sua esposa fez um trabalho temporário, essa renda tem que entrar na conta, senão o sistema do governo apita na hora. Segundo: errar digitação de centavos no informe do banco ou da empresa. E terceiro: omitir bicos, aluguéis ou rendas extras que você recebeu no pix. A Receita cruza tudo no piloto automático.",
+      "data": {
+        "title": "Os 3 erros bobos que mais travam o IR",
+        "items": [
+          "Omitir renda de estágio ou dependente",
+          "Errar centavos nos informes de bancos",
+          "Esquecer bicos e rendas extras no Pix"
+        ]
+      }
+    },
+    {
+      "id": "impacto-lote-residual",
+      "template": "counter",
+      "narration": "E quando o sistema trava a sua declaração por causa de uma bobeira dessas, você não recebe a sua restituição no calendário regular. Olha só este dado recente: mais de cento e quarenta e um mil contribuintes ficaram retidos e foram contemplados só agora em um lote residual, disputando uma fatia de quase quatrocentos e noventa e nove milhões de reais. Ficar esperando meses a fio por um dinheiro que já era seu, tudo por causa de uma digitação errada ou um documento esquecido na gaveta, é o tipo de estresse que ninguém merece passar.",
+      "data": {
+        "label": "Contribuintes retidos no lote residual",
+        "from": 0,
+        "to": 141000,
+        "trend": "up",
+        "decimals": 0,
+        "caption": "R$ 498,5 milhões liberados com atraso pela Receita",
+        "badge": "Atenção"
+      }
+    },
+    {
+      "id": "passo-a-passo-pratico",
+      "template": "list",
+      "narration": "Pra nunca mais passar por esse sufoco, você só precisa seguir três passos simples ao longo do ano. Passo um: crie hoje mesmo uma pastinha no seu celular ou no computador chamada Imposto de Renda e jogue lá dentro todo recibo médico, odontológico e comprovante escolar assim que receber. Passo dois: no começo do ano, baixe os informes de todos os bancos e corretoras onde você tem conta, mesmo se tiver só dez reais parados lá. E passo três: use a declaração pré-preenchida pelo portal gov ponto b r pra diminuir o risco de errar digitação.",
+      "data": {
+        "title": "Plano simples pra declarar sem sustos",
+        "items": [
+          "1. Crie uma pasta digital para recibos",
+          "2. Baixe os informes de todas as contas",
+          "3. Use a declaração pré-preenchida"
+        ]
+      }
+    },
+    {
+      "id": "comparativo-postura",
+      "template": "split",
+      "narration": "Percebe a diferença brutal de postura? De um lado, a pessoa desorganizada deixa tudo pra última hora, chuta despesas sem nota, cai na malha fina e perde o sono com medo de multa. Do outro, quem se antecipa aproveita todas as deduções legais permitidas, escolhe o modelo mais vantajoso pro seu bolso e recebe a grana da restituição logo nos primeiros lotes pra reforçar a reserva financeira ou realizar um plano da família. O Imposto de Renda deixa de ser um bicho de sete cabeças e vira só mais uma rotina tranquila.",
+      "data": {
+        "left": {
+          "label": "Declaração às cegas",
+          "icon": "warning",
+          "points": [
+            "Deixar tudo pro último dia",
+            "Risco alto de malha fina",
+            "Restituição presa por meses"
+          ]
+        },
+        "right": {
+          "label": "Estratégia certa",
+          "icon": "safe",
+          "points": [
+            "Deduções legais organizadas",
+            "Modelo ideal para seu bolso",
+            "Grana de volta nos 1ºs lotes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-canal",
+      "template": "outro",
+      "narration": "Em resumo: acompanhe suas notas, compare o modelo simplificado com o completo e nunca tente enganar o leão. O dinheiro que você economiza de forma honesta é dinheiro que fica no seu bolso pra construir seu futuro. Mas agora eu quero muito ouvir a sua história. Comenta aqui embaixo: você já caiu na malha fina por alguma bobeira ou sempre recebe sua restituição certinha nos primeiros lotes? Se essa conversa clareou as coisas pra você, se inscreve no canal pra não perder os próximos vídeos e até a próxima!",
+      "data": {
+        "title": "Domine seu imposto e\nproteja o seu bolso",
+        "points": [
+          "Guarde comprovantes o ano todo",
+          "Compare simplificado e completo",
+          "Fuja de promessas milagrosas"
+        ],
+        "cta": "Inscreva-se no canal"
+      }
+    }
+  ]
+}

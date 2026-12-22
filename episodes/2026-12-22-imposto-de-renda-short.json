@@ -1,0 +1,160 @@
+{
+  "id": "2026-12-22-imposto-de-renda-short",
+  "formato": "short",
+  "title": "O ERRO bobo no IMPOSTO que faz você perder dinheiro",
+  "description": "Entenda de forma simples como funciona o Imposto de Renda, por que a Receita devolve dinheiro na restituição e quais são os erros mais comuns que travam seu bolso na malha fina. Organize seus comprovantes e evite surpresas.",
+  "tags": [
+    "imposto de renda",
+    "restituição ir",
+    "malha fina",
+    "educação financeira",
+    "finanças pessoais",
+    "receita federal",
+    "tributos"
+  ],
+  "targetDurationSeconds": 124,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "A Receita liberou quase quinhentos milhões de reais em restituição atrasada. Muita gente perde dinheiro ou cai na malha fina por bobeira. Fica até o final pra entender como se proteger.",
+      "data": {
+        "kicker": "ALERTA DA RECEITA",
+        "title": "Dinheiro esquecido no Leão?",
+        "subtitle": "Milhões em restituição liberados, mas muitos erram"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "split",
+      "narration": "Declarar imposto não é só pagar, é acertar as contas. Todo mês um pedaço do seu salário fica retido na fonte. No ajuste anual, você só descobre se pagou a mais ou a menos pro governo.",
+      "data": {
+        "left": {
+          "label": "Imposto Retido",
+          "icon": "warning",
+          "points": [
+            "Descontado do holerite",
+            "Adiantamento todo mês"
+          ]
+        },
+        "right": {
+          "label": "Restituição",
+          "icon": "piggy",
+          "points": [
+            "Devolução do excedente",
+            "Acerto anual de contas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "counter",
+      "narration": "Pensa no Marcos, ganhando quatro mil reais por mês num caso ilustrativo. Ele teve imposto retido. Se comprovar despesas certas, ele tem direito a pegar parte desse dinheiro de volta na conta.",
+      "data": {
+        "label": "Renda mensal ilustrativa",
+        "from": 0,
+        "to": 4000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "decimals": 0,
+        "caption": "Exemplo para cálculo do IR",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "list",
+      "narration": "O perigo mora nos detalhes. Errar um dígito ao digitar o informe ou esquecer de declarar um bico faz o sistema cruzar seus dados em segundos. É aí que a declaração trava na malha fina.",
+      "data": {
+        "title": "Erros que travam a restituição",
+        "items": [
+          "Errar números do informe",
+          "Omitir renda de bicos e freelas",
+          "Esquecer informe bancário"
+        ]
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "bars",
+      "narration": "E o que faz a sua restituição aumentar? Despesas legais comprovadas, como saúde, dependentes ou previdência. Mas atenção: sem nota fiscal guardada por anos, o leão glosa tudo e cobra multa.",
+      "data": {
+        "title": "Deduções legais permitidas",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Despesas de saúde",
+            "value": 2500,
+            "color": "green"
+          },
+          {
+            "label": "Gastos de educação",
+            "value": 2000,
+            "color": "gold"
+          },
+          {
+            "label": "Previdência PGBL",
+            "value": 1500,
+            "color": "white"
+          }
+        ],
+        "caption": "Valores ilustrativos de abatimento"
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "split",
+      "narration": "Na hora de entregar, você escolhe: modelo simplificado ou completo. O próprio programa compara e mostra qual dá o melhor resultado. Você só precisa ter todos os comprovantes bem organizados.",
+      "data": {
+        "left": {
+          "label": "Simplificada",
+          "icon": "safe",
+          "points": [
+            "Desconto padrão direto",
+            "Ideal com poucos gastos"
+          ]
+        },
+        "right": {
+          "label": "Completa",
+          "icon": "growth",
+          "points": [
+            "Abate cada recibo",
+            "Melhor para famílias"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "counter",
+      "narration": "Segundo as notícias desta semana, quase quinhentos milhões foram pagos a quem corrigiu erros passados. Quem se antecipa recebe de volta o que pagou a mais, corrigido e direto no banco.",
+      "data": {
+        "label": "Lote residual liberado",
+        "from": 0,
+        "to": 498,
+        "prefix": "R$ ",
+        "suffix": " MI",
+        "trend": "up",
+        "decimals": 0,
+        "caption": "Notícia recente da Receita Federal",
+        "badge": "Notícia"
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Guardar seus informes evita dor de cabeça. Comenta aí: você costuma receber restituição ou tem que pagar? E se isso te ajudou, se inscreve no canal que toda semana tem mais conversa reta.",
+      "data": {
+        "title": "Organize seus recibos\ne fuja da malha fina",
+        "points": [
+          "Guarde notas fiscais",
+          "Confira todos os informes",
+          "Não deixe para a última hora"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

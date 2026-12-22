@@ -889,6 +889,27 @@
         "O ERRO das 10x sem juros que estraga suas FÉRIAS"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-22",
+      "tema": "imposto-de-renda",
+      "nome": "Imposto de Renda",
+      "pontos": 7,
+      "manchetes": [
+        "Bolada de R$ 3,1 milhões será dividida entre moradores de Joinville; saiba como descobrir se seu nome está na restituição do IR - ND Mais",
+        "Receita Federal libera consulta ao lote residual de restituição do IRPF de R$ 498,5 milhões; veja se você está entre os 141 mil contribuintes contemplados - ND Mais",
+        "PGBL: você tem até o dia 30 de dezembro para reduzir seu imposto de renda ou aumentar sua restituição em 2027 - Seu Dinheiro",
+        "Receita Federal libera consulta à restituição do IR nesta terça - Hora Brasil"
+      ],
+      "episodios": [
+        "2026-12-22-imposto-de-renda-longo",
+        "2026-12-22-imposto-de-renda-short"
+      ],
+      "titulos": [
+        "Como R$ 3,1 MI em restituição IR será dividido? Entenda o básico do imposto e seus ERROS COMUNS",
+        "O ERRO bobo no IMPOSTO que faz você perder dinheiro"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-flash-latest"
     }
   ]
 }
