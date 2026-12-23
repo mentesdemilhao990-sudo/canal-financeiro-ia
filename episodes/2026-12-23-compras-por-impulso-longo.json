@@ -1,0 +1,347 @@
+{
+  "id": "2026-12-23-compras-por-impulso-longo",
+  "formato": "longo",
+  "title": "O TRUQUE psicológico que faz você COMPRAR sem perceber",
+  "description": "Você já chegou no fim do mês sem entender para onde foi o seu salário? Pequenas compras por impulso no aplicativo parecem inofensivas, mas detonam o seu orçamento. Descubra como os gatilhos emocionais sabotam seu bolso e conheça a história real que vai abrir seus olhos.",
+  "tags": [
+    "compras por impulso",
+    "educação financeira",
+    "economia doméstica",
+    "regra das 48 horas",
+    "controle financeiro",
+    "finanças pessoais",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 533,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você deita na cama depois de um dia exaustivo, abre o celular pra se distrair e, meia hora depois, comprou uma besteira de cinquenta reais que nem precisava. Parece inofensivo, né? O problema é que isso se repete três, quatro vezes na semana. E no fim do mês, quando a fatura fecha, você toma aquele susto e jura que o dinheiro simplesmente sumiu. Só que o dinheiro não sumiu sozinho. Ele foi levado por armadilhas invisíveis criadas exatamente pra desligar a sua razão.",
+      "data": {
+        "kicker": "O RALO INVISÍVEL",
+        "title": "ONDE FOI SEU SALÁRIO?",
+        "subtitle": "Como pequenas compras noturnas devoram a sua renda todo mês"
+      }
+    },
+    {
+      "id": "cena-2-split",
+      "template": "split",
+      "narration": "A gente costuma achar que quem se endivida é porque fez uma compra gigante, um carro novo, uma viagem cara. Só que na vida real de quem trabalha de verdade, o estrago quase nunca vem dos grandes planos. Ele vem do cansaço. De dia você segura as pontas, pesquisa preço, pechincha. Mas à noite, com a cabeça cheia e a guarda baixa, uma notificação de promoção com frete grátis parece quase um carinho merecido.",
+      "data": {
+        "left": {
+          "label": "O Grande Gasto",
+          "icon": "warning",
+          "points": [
+            "Planejado com antecedência",
+            "Decisão pensada",
+            "Fácil de enxergar na fatura"
+          ]
+        },
+        "right": {
+          "label": "O Ralo Invisível",
+          "icon": "piggy",
+          "points": [
+            "Decidido no cansaço",
+            "Valores entre R$ 30 e R$ 80",
+            "Passa totalmente despercebido"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-personagem",
+      "template": "counter",
+      "narration": "Pensa comigo no caso do Marcos. Ele ganha três mil e quinhentos reais por mês, é um cara responsável e paga as contas básicas em dia. Só que todo dia útil, no meio da tarde ou antes de dormir, ele pede um lanche de trinta reais ou compra uma coisinha de quarenta reais num aplicativo daqueles com botão de compra em um clique. Ele jura que gasta pouco. Mas quando colocamos na ponta do lápis, só esses pequenos deslizes somavam seiscentos reais todo santo mês.",
+      "data": {
+        "label": "Gastos por impulso do Marcos no mês",
+        "from": 0,
+        "to": 600,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Pequenas compras diárias somadas no fechamento da fatura",
+        "badge": "MENSAL"
+      }
+    },
+    {
+      "id": "cena-4-impacto-anual",
+      "template": "bars",
+      "narration": "Olha só o peso disso no ano. Seiscentos reais por mês parecem pingadinhos na fatura, mas em doze meses viram sete mil e duzentos reais jogados fora em coisas que o Marcos nem lembra que comprou. Isso é mais do que o dobro do salário mensal dele. Daria pra montar uma reserva de emergência completa ou pagar as contas pesadas do começo do ano à vista, com desconto, sem passar aperto.",
+      "data": {
+        "title": "O acumulado de compras impulsivas em 1 ano",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "1 mês de besteiras",
+            "value": 600,
+            "color": "gold"
+          },
+          {
+            "label": "6 meses acumulados",
+            "value": 3600,
+            "color": "gold"
+          },
+          {
+            "label": "1 ano inteiro",
+            "value": 7200,
+            "color": "red"
+          }
+        ],
+        "caption": "Mais de 2 salários inteiros perdidos em itens esquecidos"
+      }
+    },
+    {
+      "id": "cena-5-gatilhos",
+      "template": "list",
+      "narration": "E sabe por que isso acontece com tanta facilidade? Porque o comércio moderno não vende mais produtos, ele vende alívio rápido pra emoções desconfortáveis. Toda compra por impulso nasce de um destes três gatilhos: a sensação de urgência fabricada com aqueles cronômetros piscando na tela, o cansaço do fim do dia que destrói a sua força de vontade, ou a falsa sensação de recompensa porque você acha que merece depois de ralar tanto.",
+      "data": {
+        "title": "Os 3 gatilhos da compra por impulso",
+        "items": [
+          "1. Urgência artificial: a falsa ideia de última",
+          "2. Fadiga mental: decidir compras com a mente",
+          "3. Autocompensação: o perigoso 'eu mereço um"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade",
+      "template": "hook",
+      "narration": "Agora repara numa coisa intrigante. Existe uma substância química que o seu cérebro jorra no sangue não quando você usa o produto, mas no instante exato em que você clica em finalizar pedido. É uma descarga biológica que dura menos de dois minutos e depois te deixa com uma ressaca moral tremenda. E existe um filtro mental de quarenta e oito horas capaz de desarmar esse mecanismo na hora, sem você precisar viver na base da privação severa.",
+      "data": {
+        "kicker": "QUÍMICA DO CONSUMO",
+        "title": "O PRAZER DA COMPRA",
+        "subtitle": "Por que o seu cérebro ama pagar e como desarmar essa armadilha"
+      }
+    },
+    {
+      "id": "introducao",
+      "template": "list",
+      "narration": "Agora repara numa coisa intrigante. Existe uma substância química que o seu cérebro jorra no instante exato em que você clica em finalizar pedido. É uma descarga biológica que dura menos de dois minutos e depois te deixa com uma ressaca moral tremenda. E existe um filtro mental de quarenta e oito horas capaz de desarmar esse mecanismo na hora, sem você precisar viver na base da privação severa.",
+      "data": {
+        "title": "O TRUQUE psicológico",
+        "items": [
+          "Você sabia que...?",
+          "que faz você COMPRAR sem perceber"
+        ]
+      }
+    },
+    {
+      "id": "mecanismo-cerebral",
+      "template": "split",
+      "narration": "Sabe por quê? A ciência explica como o comércio moderno te engana. O cérebro jorra essa substância química no instante em que você confirma a compra, mas é só uma ilusão! E aqui está o truque: se você esperar quarenta e oito horas, seu cérebro tem tempo de processar e te livrar desse sentimento ruim. É como uma espécie de filtro mental.",
+      "data": {
+        "left": {
+          "label": "Clique na compra",
+          "points": [
+            "química no sangue",
+            "descarga biológica"
+          ]
+        },
+        "right": {
+          "label": "48 horas depois",
+          "points": [
+            "processamento cerebral",
+            "falta de arrependimento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "exemplo-marcos",
+      "template": "counter",
+      "narration": "Vamos voltar ao Marcos. Ele ganha três mil e quinhentos reais por mês, é um cara regular na vida. Imagina que ele paga seiscentos reais em compras semanalmente. E aí vem a parte que ninguém te conta: se Marcos esperasse quarenta e oito horas antes de pagar, isso significaria apenas trezentos e quinze reais por mês.",
+      "data": {
+        "label": "Diferença mensal",
+        "from": 600,
+        "to": 315,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 2,
+        "trend": "down",
+        "caption": "Isso é R$ 285 a menos por mês!",
+        "badge": "O Filtro"
+      }
+    },
+    {
+      "id": "explicacao-filtro",
+      "template": "lineChart",
+      "narration": "Agora repara numa coisa. Imagine que você tem uma linha de tempo dividida em quarenta e oito horas. Nesse primeiro minuto, seu cérebro está jorrando aquela substância química. Mas se esperar, a partir do doisº até o quarenta e oitoº minuto, ele já processa e te livra desse sentimento ruim.",
+      "data": {
+        "title": "O Filtro de 48 horas",
+        "xLabels": [
+          "1min",
+          "30min",
+          "1h",
+          "2h"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Clique na compra",
+            "values": [
+              600,
+              600,
+              600,
+              600
+            ],
+            "color": "red"
+          },
+          {
+            "label": "Processo cerebral",
+            "values": [
+              315,
+              427.5,
+              510,
+              592.5
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "A diferença é visível!"
+      }
+    },
+    {
+      "id": "erros-psicologicos",
+      "template": "bars",
+      "narration": "E o terceiro erro é o mais caro de todos. Muitas pessoas cometem esse vício sem perceber e acabam gastando muito dinheiro por mês. Mas agora você sabe: quarenta e oito horas é o tempo suficiente para desarmar essa armadilha do comércio moderno. É só esperar um pouco antes de confirmar a compra.",
+      "data": {
+        "title": "Erros psicológicos na compra",
+        "valuePrefix": "",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Compra sem pensar",
+            "value": 500
+          },
+          {
+            "label": "Gastos desnecessários",
+            "value": 750
+          },
+          {
+            "label": "Arrependimento",
+            "value": -100
+          }
+        ],
+        "caption": "O impacto no bolso"
+      }
+    },
+    {
+      "id": "plano-pratico",
+      "template": "list",
+      "narration": "Agora que você entendeu o truque, vamos ver um plano prático em três passos: um. Identifique a compra dois. Espere quarenta e oito horas antes de confirmar três. Decida com calma se vale a pena ou não. É só isso mesmo! Tá fácil, né? Agora você sabe como evitar gastos desnecessários.",
+      "data": {
+        "title": "Plano Prático",
+        "items": [
+          "Identifique a compra",
+          "Espere 48 horas antes de confirmar",
+          "Decida com calma se vale a pena ou não"
+        ]
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "list",
+      "narration": "Com essa ferramenta em mãos, você pode começar a economizar dinheiro sem precisar viver na base da privação. É só esperar um pouco mais e pensar bem antes de confirmar as compras. Vamos lá, te desafio a experimentar! Comenta aí: você faria isso? Sabe por quê? Pensa comigo!",
+      "data": {
+        "title": "Você faria isso?",
+        "items": [
+          "Comenta aí",
+          "Te desafio a experimentar!"
+        ]
+      }
+    },
+    {
+      "id": "pulo-gato",
+      "template": "list",
+      "narration": "Imagina que você comprou um par de sapatos novos por duzentos reais, mas o problema não era a compra em si. O truque estava nas pequenas compras diarias que você nem percebe. Agora vamos descobrir esse segredo do comércio moderno e aprender a lidar com ele. Pronto para entender? Vamos lá!",
+      "data": {
+        "title": "O TRUQUE psicológico que faz você COMPRAR sem perc",
+        "items": [
+          "45",
+          "Entenda o truque do comércio moderno e aprenda a e"
+        ]
+      }
+    },
+    {
+      "id": "marcos-e-compras",
+      "template": "split",
+      "narration": "Marcos ganha três reais. quinhentos por mês. Se ele gastar seiscentos reais mensais em compras, isso seria apenas dezessete por cento do seu salário. Mas você sabe o que acontece quando esses gastos são pequenos e frequentes? Marcos acabou gastando oito reais. quatrocentos no ano passado sem perceber! O problema é que a soma desses pequenos erros se torna uma grande dívida.",
+      "data": {
+        "left": {
+          "label": "R$600 por mês",
+          "points": [
+            "17% do salário de Marcos"
+          ]
+        },
+        "right": {
+          "label": "R$8.400 no ano",
+          "points": [
+            "Compras frequentes e pequenas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "gatilhos-consumo",
+      "template": "split",
+      "narration": "O comércio moderno usa gatilhos de consumo para te fazer gastar. Existe uma substância química chamada dopamina que seu cérebro libera quando compra algo novo. Ela te faz sentir bem, mas também te incita a comprar mais. Agora imagine você em um shopping com milhares de produtos à sua disposição. Você está preparado para resistir?",
+      "data": {
+        "left": {
+          "label": "Gatilhos de consumo",
+          "points": [
+            "Dopamina liberada ao comprar"
+          ]
+        },
+        "right": {
+          "label": "Compras frequentes e",
+          "points": [
+            "Pequenas compras",
+            "Frequentes gatilhos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "regra-48-horas",
+      "template": "counter",
+      "narration": "A regra das quarenta e oito horas pode te ajudar a evitar essas compras impulsivas. Ela é simples: espere quarenta e oito horas antes de confirmar uma compra. Se você ainda quiser o produto, finalize a compra. Mas se não, descarte o pedido. Essa pausa pode fazer toda a diferença no seu bolso.",
+      "data": {
+        "label": "Espere 48 horas",
+        "from": 0,
+        "to": 48,
+        "prefix": "48",
+        "suffix": "h",
+        "decimals": 1,
+        "trend": "up",
+        "caption": "Verifique se realmente precisa antes de confirmar a compra.",
+        "badge": "Pensa bem!"
+      }
+    },
+    {
+      "id": "planos-praticos",
+      "template": "list",
+      "narration": "Agora que você entendeu o truque, vamos ver um plano prático em três passos: um. Identifique suas compras por impulso. Use a regra das quarenta e oito horas para evitar gastos desnecessários. Crie uma lista de desejos e compare preços antes de comprar. Com essa ferramenta em mãos, você pode começar a economizar dinheiro sem precisar viver na base da privação.",
+      "data": {
+        "title": "Um plano prático para evitar compras por impulso",
+        "items": [
+          "Identifique suas compras por impulso.",
+          "Use a regra das 48 horas para evitar gastos desnec",
+          "Crie uma lista de desejos e compare preços antes"
+        ]
+      }
+    },
+    {
+      "id": "fechamento",
+      "template": "outro",
+      "data": {
+        "title": "O TRUQUE psicológico que faz você COMPRAR sem perceber",
+        "points": [],
+        "cta": "Inscreva-se"
+      },
+      "narration": "Se esse vídeo te ajudou, se inscreve aí e manda pra alguém que também quer organizar as finanças. A gente se vê no próximo!"
+    }
+  ]
+}

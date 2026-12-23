@@ -1,0 +1,147 @@
+{
+  "id": "2026-12-23-compras-por-impulso-short",
+  "formato": "short",
+  "title": "A REGRA das 48 HORAS para nunca mais gastar dinheiro no impulso",
+  "description": "Você já comprou algo na empolgação e se arrependeu dias depois? Descubra como os gatilhos de urgência enganam seu cérebro e aprenda a regra simples das 48 horas para blindar seu bolso contra gastos desnecessários.",
+  "tags": [
+    "compras por impulso",
+    "educação financeira",
+    "economizar dinheiro",
+    "finanças pessoais",
+    "dicas financeiras",
+    "regra das 48 horas",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 112,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já comprou algo por impulso e dois dias depois bateu aquele arrependimento? Isso não é falta de foco, é armadilha emocional do comércio. Fica comigo até o fim que vou te mostrar uma regra simples de dois dias pra nunca mais queimar dinheiro à toa.",
+      "data": {
+        "kicker": "Chega de arrependimento",
+        "title": "PARE DE COMPRAR NO IMPULSO",
+        "subtitle": "A regra prática de 2 dias que salva seu bolso"
+      }
+    },
+    {
+      "id": "cena-2-gatilhos",
+      "template": "list",
+      "narration": "Repara só: aviso de últimas peças, cupom que expira em dez minutos ou frete grátis se gastar mais. As lojas usam essa pressa pra desligar seu lado racional e fazer você comprar na pura ansiedade.",
+      "data": {
+        "title": "Gatilhos que te fazem gastar",
+        "items": [
+          "Últimas unidades em estoque",
+          "Cupom expira em 10 minutos",
+          "Frete grátis gastando mais"
+        ]
+      }
+    },
+    {
+      "id": "cena-3-conta-anual",
+      "template": "counter",
+      "narration": "Parece pouco na hora, mas faz a conta comigo. Imagina gastar duzentos reais por mês em bobagens no impulso. Em um ano, isso soma dois mil e quatrocentos reais que somem da sua conta sem você ver.",
+      "data": {
+        "label": "Custo do impulso em 1 ano",
+        "from": 0,
+        "to": 2400,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Apenas R$ 200 por mês em compras bobas",
+        "badge": "12 meses"
+      }
+    },
+    {
+      "id": "cena-4-acumulo-anos",
+      "template": "bars",
+      "narration": "Em dois anos, já são quase cinco mil reais. Em três anos, passa de sete mil. É o valor de uma viagem inteira ou da sua reserva que sumiu em compras esquecidas no fundo do armário.",
+      "data": {
+        "title": "O acúmulo das compras no bolso",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "1 ano",
+            "value": 2400,
+            "color": "gold"
+          },
+          {
+            "label": "2 anos",
+            "value": 4800,
+            "color": "gold"
+          },
+          {
+            "label": "3 anos",
+            "value": 7200,
+            "color": "red"
+          }
+        ],
+        "caption": "Dinheiro que poderia ser a sua reserva"
+      }
+    },
+    {
+      "id": "cena-5-regra-48h",
+      "template": "split",
+      "narration": "Pra vencer isso, existe a regra das quarenta e oito horas. Viu uma oferta tentadora? Coloca no carrinho, fecha o aplicativo e se proíbe de pagar por dois dias inteiros.",
+      "data": {
+        "left": {
+          "label": "No impulso",
+          "icon": "warning",
+          "points": [
+            "Comprar no calor da hora",
+            "Passar o cartão na pressa",
+            "Arrependimento depois"
+          ]
+        },
+        "right": {
+          "label": "Regra 48h",
+          "icon": "safe",
+          "points": [
+            "Colocar no carrinho",
+            "Fechar o aplicativo",
+            "Esperar 2 dias inteiros"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-decisao-consciente",
+      "template": "split",
+      "narration": "Nesse tempo, a empolgação baixa e a razão volta. Na maioria das vezes, você nem vai mais lembrar do produto. E se ainda quiser e couber no bolso, você compra consciente e sem culpa.",
+      "data": {
+        "left": {
+          "label": "Após 48h",
+          "icon": "growth",
+          "points": [
+            "Empolgação passa",
+            "Vontade desaparece",
+            "Dinheiro fica na conta"
+          ]
+        },
+        "right": {
+          "label": "Se ainda quiser",
+          "icon": "coin",
+          "points": [
+            "Cabe no orçamento?",
+            "Decisão consciente",
+            "Zero peso na consciência"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7-outro",
+      "template": "outro",
+      "narration": "Controlar o impulso é o jeito mais rápido de fazer o salário sobrar. Comenta aí: qual foi sua última compra por impulso? E se isso te ajudou, se inscreve pra não perder as dicas da semana.",
+      "data": {
+        "title": "Retome o controle\ndo seu dinheiro",
+        "points": [
+          "Espere 48 horas antes de comprar",
+          "Faça seu salário render mais"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

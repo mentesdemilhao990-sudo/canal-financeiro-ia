@@ -910,6 +910,22 @@
         "O ERRO bobo no IMPOSTO que faz você perder dinheiro"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-flash-latest"
+    },
+    {
+      "data": "2026-12-23",
+      "tema": "compras-por-impulso",
+      "nome": "Compras por impulso",
+      "pontos": 4,
+      "manchetes": [],
+      "episodios": [
+        "2026-12-23-compras-por-impulso-longo",
+        "2026-12-23-compras-por-impulso-short"
+      ],
+      "titulos": [
+        "O TRUQUE psicológico que faz você COMPRAR sem perceber",
+        "A REGRA das 48 HORAS para nunca mais gastar dinheiro no impulso"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }
