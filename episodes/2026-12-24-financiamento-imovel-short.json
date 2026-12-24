@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-24-financiamento-imovel-short",
+  "formato": "short",
+  "title": "ALUGAR ou FINANCIAR: A conta real que ninguém te mostra",
+  "description": "Você ainda acha que aluguel é jogar dinheiro fora? Fizemos uma conta simples comparando financiar um imóvel com morar de aluguel e investir a diferença. O resultado vai te surpreender!",
+  "tags": [
+    "comprar ou alugar",
+    "financiamento",
+    "educação financeira",
+    "mente de milhão",
+    "imóveis",
+    "investimentos",
+    "primeiro imóvel"
+  ],
+  "targetDurationSeconds": 136,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Quem nunca ouviu que morar de aluguel é jogar dinheiro no lixo? Pois olha, essa é a maior mentira que te contaram sobre dinheiro. Fica comigo até o final que eu vou te provar na ponta do lápis por que comprar nem sempre é o melhor negócio.",
+      "data": {
+        "kicker": "Verdade Revelada",
+        "title": "Aluguel é lixo?",
+        "subtitle": "A conta matemática que muda tudo"
+      }
+    },
+    {
+      "id": "cena-2-counter",
+      "template": "counter",
+      "narration": "Pensa comigo no caso do Marcos. Ele quer um apartamento de trezentos mil reais. Pra financiar em trinta anos, dando sessenta mil de entrada, o banco vai cobrar juros pesados. Sabe quanto esse imóvel vai custar no final das contas? Mais de setecentos mil reais.",
+      "data": {
+        "label": "Custo Final Financiado",
+        "from": 300000,
+        "to": 740000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Imóvel de R$ 300 mil em 30 anos",
+        "badge": "Juros"
+      }
+    },
+    {
+      "id": "cena-3-split",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta. Notícia recente mostrou que só de cartório e imposto você gasta fácil mais de dez mil reais na largada. Fora manutenção, reforma e condomínio, que ficam todos nas suas costas quando você é o dono.",
+      "data": {
+        "left": {
+          "label": "Comprador",
+          "icon": "warning",
+          "points": [
+            "Entrada alta",
+            "Impostos e cartório",
+            "Manutenção da estrutura",
+            "Juros por décadas"
+          ]
+        },
+        "right": {
+          "label": "Inquilino",
+          "icon": "safe",
+          "points": [
+            "Sem custos de cartório",
+            "Consertos graves com dono",
+            "Liberdade de mudança",
+            "Dinheiro na mão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-bars",
+      "template": "bars",
+      "narration": "Agora repara numa coisa. A parcela desse financiamento começa perto de dois mil e quatrocentos reais por mês. Já o aluguel desse mesmo imóvel custaria por volta de mil e duzentos reais. É metade do valor todo mês saindo da sua conta.",
+      "data": {
+        "title": "Gasto Mensal Estimado",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Parcela Financiamento",
+            "value": 2400,
+            "color": "red"
+          },
+          {
+            "label": "Aluguel Equivalente",
+            "value": 1200,
+            "color": "green"
+          }
+        ],
+        "caption": "Diferença mensal de R$ 1.200"
+      }
+    },
+    {
+      "id": "cena-5-linechart",
+      "template": "lineChart",
+      "narration": "E se o Marcos morar de aluguel e investir aqueles sessenta mil da entrada, mais os mil e duzentos reais que sobram todo mês num investimento seguro a oito por cento ao ano?",
+      "data": {
+        "title": "Evolução do Patrimônio Investido",
+        "xLabels": [
+          "Hoje",
+          "10 anos",
+          "20 anos",
+          "30 anos"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "k",
+        "series": [
+          {
+            "label": "Investindo a diferença",
+            "color": "green",
+            "values": [
+              60,
+              380,
+              1100,
+              2700
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa a 8% ao ano"
+      }
+    },
+    {
+      "id": "cena-6-list",
+      "template": "list",
+      "narration": "Mas calma, comprar não é proibido. Financiamento só faz sentido se você já tem estabilidade total na cidade, uma família que precisa de raiz e encontrou uma oportunidade com subsídio do governo. Se não tem isso, alugar te dá poder de escolha.",
+      "data": {
+        "title": "Quando vale comprar?",
+        "items": [
+          "Certeza de morar 10+ anos no local",
+          "Parcela menor que aluguel equivalente",
+          "Subsídio forte do governo",
+          "Reserva de emergência intacta"
+        ]
+      }
+    },
+    {
+      "id": "cena-7-outro",
+      "template": "outro",
+      "narration": "O imóvel próprio traz paz mental pra muita gente, mas custa caro. O segredo não é o teto onde você dorme, e sim a disciplina com o que sobra. Comenta aí: hoje você prefere financiar ou morar de aluguel? Se isso abriu seus olhos, se inscreve aí que toda semana tem mais.",
+      "data": {
+        "title": "Segurança ou Liberdade?\nA decisão é sua.",
+        "points": [
+          "Faça as contas sem emoção",
+          "Invista a diferença religiosamente",
+          "Patrimônio é dinheiro rendendo"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

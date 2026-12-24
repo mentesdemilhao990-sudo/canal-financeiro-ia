@@ -1,0 +1,347 @@
+{
+  "id": "2026-12-24-financiamento-imovel-longo",
+  "formato": "longo",
+  "title": "COMPRAR ou ALUGAR? Qual é o melhor CÓDIGO do IMÓVEL?",
+  "description": "Descubra a conta que muda tudo e veja se comprar ou alugar é melhor para você. Com exemplos ilustrativos, vamos analisar os custos e benefícios de cada opção! #Comprar #Alugar #Finanças",
+  "tags": [
+    "finanças",
+    "imóveis",
+    "comprar",
+    "alugar",
+    "investimentos",
+    "renda imobiliária"
+  ],
+  "targetDurationSeconds": 567,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Vai alugar ou comprar um imóvel? Parece fácil, né? E o terceiro erro é o mais caro de todos. A resposta pode surpreender você! Sabe por quê? Olhe só. Siga a narrativa do vídeo e descubra o código da melhor opção!",
+      "data": {
+        "kicker": "3mil",
+        "title": "Comprar ou alugar?",
+        "subtitle": "Descubra o que é mais vantajoso para você!"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Imagina Ana alugando um apartamento por um real. Lado a lado: - Alugar: um real. quinhentos - Comprar: três mil reais mensais + juros e impostos E aí vem a parte que ninguém te conta: o custo total do aluguel pode ser menor. Parece pouco, né? Vamos ver o porquê. Pensa comigo: se você comprar um imóvel de trezentos reais. zero, e pagar juros de quatro vírgula cinco por cento ao ano.",
+      "data": {
+        "left": {
+          "label": "Alugar",
+          "points": [
+            "R$ 1.500,00"
+          ]
+        },
+        "right": {
+          "label": "Comprar",
+          "points": [
+            "R$ 3mil + juros e impostos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Vamos calcular o custo total do aluguel e da compra. Caso a Ana compre um imóvel de trezentos reais. zero, pagando juros de quatro vírgula cinco por cento ao ano. O valor das parcelas será: um real. seiscentos e vinte e oito E o custo total do aluguel em trinta anos? quinhentos e quarenta reais. zero O que é mais barato? Parece pouco, né?",
+      "data": {
+        "label": "Custo total",
+        "from": 1628,
+        "to": 540000,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Ana aluga por R$ 1.500,00 x 30 anos = R$ 540.000,00\nSe compra, paga R$ 1.628,00,",
+        "badge": "R$ 300.000"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Vamos comparar o custo ao longo do tempo. Em quinze anos, a diferença é gritante. Se Ana aluga: duzentos e setenta reais. zero Se Ana compra: oitocentos e quarenta e nove reais. seiscentos E se ela continuar pagando por trinta anos? Parece pouco, né? Vamos ver o impacto disso no bolso dela. Siga a narrativa do vídeo e descubra o que é mais vantajoso para você!",
+      "data": {
+        "title": "Custo ao longo do tempo",
+        "xLabels": [
+          "15 anos",
+          "20 anos",
+          "25 anos",
+          "30 anos"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Alugar",
+            "values": [
+              270000,
+              468000,
+              691200,
+              950400
+            ]
+          },
+          {
+            "label": "Comprar",
+            "values": [
+              849600,
+              1359360,
+              1869120,
+              2378880
+            ]
+          }
+        ],
+        "caption": "Ana aluga R$ 1.500 x 30 anos = R$ 540.000\nSe compra, paga R$ 1.628 x 30 anos = R"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Agora veja o custo total em cada opção. Alugar: quinhentos e quarenta reais. zero Comprar: um real. setecentos e sessenta E o terceiro erro é o mais caro de todos. Parece pouco, né? Siga a narrativa do vídeo e descubra o que é mais vantajoso para você! Pensa comigo: qual é a opção mais barata?",
+      "data": {
+        "title": "Custo total ao final",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Alugar",
+            "value": 540000
+          },
+          {
+            "label": "Comprar",
+            "value": 1298760
+          }
+        ],
+        "caption": "Ana aluga R$ 1.500 x 30 anos = R$ 540.000\nSe compra, paga R$ 1.628 x 30 anos = R"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "E os erros mais comuns? - Erro um: Ignorar a manutenção do imóvel - Erro dois: Não considerar o valor de mercado - Erro três: Achar que comprar sempre é melhor O terceiro erro é o mais caro. Siga a narrativa do vídeo e descubra qual é o seu. Siga a narrativa do vídeo e descubra qual é a opção mais vantajosa para você! Parece pouco, né?",
+      "data": {
+        "title": "Erros comuns na compra de imóveis",
+        "items": [
+          "Ignorar a manutenção do imóvel",
+          "Não considerar o valor de mercado",
+          "Achar que comprar sempre é melhor"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-custos-iniciais",
+      "template": "split",
+      "narration": "Parece pouco até você colocar a ponta do lápis no papel. Pra comprar aquele apartamento de trezentos mil reais que a gente falou, a Ana não precisa só da entrada de sessenta mil reais, que já é vinte por cento. Ela tem que pagar imposto de transmissão e custas de cartório, que segundo as notícias desta semana ficaram ainda mais caras e passam fácil de quinze mil reais. Ou seja, antes mesmo de pisar no imóvel, lá se foram quase oitenta mil reais à vista. Já no aluguel, com uma caução de três meses ou garantia simples, ela entra desembolsando uma fração mínima disso.",
+      "data": {
+        "left": {
+          "label": "Comprar Imóvel",
+          "icon": "warning",
+          "points": [
+            "Entrada: R$ 60.000 (20%)",
+            "Cartório e ITBI: R$ 15.000",
+            "Total inicial: R$ 75.000"
+          ]
+        },
+        "right": {
+          "label": "Alugar Imóvel",
+          "icon": "safe",
+          "points": [
+            "Caução média: R$ 3.600",
+            "Sem taxas de cartório",
+            "Custos iniciais baixos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-juros-financiamento",
+      "template": "counter",
+      "narration": "E quando a gente olha pras parcelas mensais, a surpresa costuma ser ainda maior. Financiando duzentos e quarenta mil reais em trinta anos num banco tradicional, a parcela inicial da Ana pode bater fácil dois mil e quinhentos reais. Só que desses dois mil e quinhentos, quase dois mil reais vão só pra pagar juros pro banco no começo, e não pra amortizar a dívida real. Ao longo de trinta anos, somando todas as parcelas, um apartamento de trezentos mil reais pode acabar custando mais de setecentos mil reais pro bolso dela.",
+      "data": {
+        "label": "Custo total com juros em 30 anos",
+        "from": 300000,
+        "to": 720000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Valor final estimado com juros de financiamento",
+        "badge": "30 anos"
+      }
+    },
+    {
+      "id": "cena-3-comparacao-mensal",
+      "template": "bars",
+      "narration": "Olha só a comparação no mês a mês. Se a Ana alugar um imóvel similar, ela paga cerca de mil e duzentos reais de aluguel mais condomínio. No financiamento, a parcela é de dois mil e quinhentos reais, além do condomínio, IPTU e a manutenção que é cem por cento por conta do dono. Isso dá uma diferença de pelo menos mil e trezentos reais sobrando no bolso de quem aluga todo santo mês. Aí você me pergunta: mas alugar não é jogar dinheiro no lixo? Pensa comigo: pagar juros pro banco também não é?",
+      "data": {
+        "title": "Gasto Mensal Estimado: Compra vs Aluguel",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Parcela financiamento",
+            "value": 2500,
+            "color": "red"
+          },
+          {
+            "label": "Aluguel mensal",
+            "value": 1200,
+            "color": "green"
+          },
+          {
+            "label": "Diferença mensal",
+            "value": 1300,
+            "color": "gold"
+          }
+        ],
+        "caption": "Diferença que pode ser investida todos os meses"
+      }
+    },
+    {
+      "id": "cena-4-alugar-e-investir",
+      "template": "lineChart",
+      "narration": "Agora repara no que acontece se a Ana pegar essa diferença de mil e trezentos reais por mês, mais os oitenta mil reais que ela gastaria só de entrada e cartório, e colocar numa aplicação conservadora que renda juros sobre juros. Em quinze anos, enquanto o comprador ainda está na metade do financiamento pagando juros, quem alugou e investiu a diferença com disciplina pode ter acumulado mais de seiscentos mil reais em dinheiro vivo rendendo todo mês. O dinheiro dela trabalhou pra ela, em vez dela trabalhar pro banco.",
+      "data": {
+        "title": "Evolução do Patrimônio em 15 Anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 5",
+          "Ano 10",
+          "Ano 15"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Alugando e investindo",
+            "color": "green",
+            "values": [
+              95000,
+              220000,
+              410000,
+              680000
+            ]
+          },
+          {
+            "label": "Patrimônio no imóvel",
+            "color": "gold",
+            "values": [
+              60000,
+              140000,
+              240000,
+              360000
+            ]
+          }
+        ],
+        "caption": "Simulação considerando aportes da diferença mensal"
+      }
+    },
+    {
+      "id": "cena-5-resposta-curiosidade",
+      "template": "list",
+      "narration": "E lembra daquela pergunta que ficou no ar: por que achar que comprar é sempre o melhor caminho é o erro mais caro de todos? A resposta tá exatamente aqui. O erro não é comprar uma casa, mas comprar sem planejamento, achando que imóvel próprio é sempre investimento e esquecendo que juros de financiamento comem décadas do seu trabalho. Quem compra no impulso perde a flexibilidade de mudar de emprego ou de cidade e ainda imobiliza todo o dinheiro que poderia estar rendendo e gerando liberdade.",
+      "data": {
+        "title": "Por que o 3º Erro Custa Tão Caro?",
+        "items": [
+          "Juros do financiamento dobram o valor pago",
+          "Falta de flexibilidade para mudar de cidade",
+          "Custo de oportunidade do dinheiro parado"
+        ]
+      }
+    },
+    {
+      "id": "erros-custos-invisiveis",
+      "template": "list",
+      "narration": "E falando em erro caro, sabe o que quase todo mundo esquece na hora de assinar o contrato? Os custos invisíveis da compra. Muita gente junta o dinheiro da entrada e acha que tá tudo resolvido. Só que na prática tem imposto de transmissão, o ITBI, taxas de cartório, escritura e vistoria do banco. Segundo as notícias desta semana, só de cartório para um imóvel de trezentos mil reais no Rio de Janeiro, o valor pode subir quase mil e quinhentos reais. Se você não tiver esse dinheiro sobrando na mão, o sonho da casa vira pesadelo logo de cara.",
+      "data": {
+        "title": "Custos invisíveis da compra",
+        "items": [
+          "ITBI de 2% a 4% do imóvel",
+          "Taxas de cartório e escritura",
+          "Taxa de avaliação bancária",
+          "Despesas de reforma inicial e mudança"
+        ]
+      }
+    },
+    {
+      "id": "impacto-taxas-extras",
+      "template": "bars",
+      "narration": "Pensa comigo: num imóvel de trezentos mil reais, documentação e impostos costumam somar de quatro a seis por cento do valor. Isso significa gastar entre doze mil e dezoito mil reais à vista antes de pegar a chave! E tem mais: quem aluga repassa despesas estruturais pro proprietário, como vazamentos graves e reforma de fachada. Já o dono assume cem por cento da bronca. Se você torra toda a sua economia na entrada, qualquer imprevisto vira motivo de desespero e dívida cara no cartão de crédito.",
+      "data": {
+        "title": "Custos iniciais extras (R$ 300 mil)",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "ITBI médio",
+            "value": 9000,
+            "color": "red"
+          },
+          {
+            "label": "Cartório e registro",
+            "value": 6000,
+            "color": "gold"
+          },
+          {
+            "label": "Reparos e mudança",
+            "value": 5000,
+            "color": "white"
+          }
+        ],
+        "caption": "Gastos extras passam fácil de R$ 20 mil à vista."
+      }
+    },
+    {
+      "id": "plano-pratico-decisao",
+      "template": "list",
+      "narration": "Pra você não cair nessas armadilhas, anota aí um plano prático em quatro passos. Primeiro: você tem planos de morar no mesmo lugar pelos próximos dez anos? Se a resposta for não, alugar te dá flexibilidade. Segundo: nunca compre sem manter uma reserva de emergência intacta. Terceiro: se for financiar, a parcela não pode passar de um quarto da sua renda líquida. E quarto: se escolher alugar, invista a diferença todo mês com compromisso e disciplina, sem falhar.",
+      "data": {
+        "title": "Plano prático em 4 passos",
+        "items": [
+          "1. Planeje seu horizonte de 10 anos",
+          "2. Mantenha sua reserva separada",
+          "3. Limite a parcela a 25% da renda",
+          "4. Invista a sobra todo mês com rigor"
+        ]
+      }
+    },
+    {
+      "id": "qual-o-seu-perfil",
+      "template": "split",
+      "narration": "Agora repara só como a resposta certa depende da sua fase de vida. Comprar faz sentido se a sua família tá estável, você quer criar raízes na cidade, tem uma boa entrada e valoriza a tranquilidade emocional de ter o próprio teto. Já alugar é excelente pra quem tá em início de carreira, quer morar perto do trabalho pra não perder horas no trânsito e prefere fazer o dinheiro render em vez de pagar centenas de milhares de reais em juros bancários por décadas.",
+      "data": {
+        "left": {
+          "label": "Comprar vale a pena",
+          "icon": "safe",
+          "points": [
+            "Família estabelecida na cidade",
+            "Entrada alta acumulada",
+            "Busca estabilidade emocional",
+            "Orçamento sem aperto"
+          ]
+        },
+        "right": {
+          "label": "Alugar vale a pena",
+          "icon": "growth",
+          "points": [
+            "Fase de crescimento profissional",
+            "Mobilidade para mudar de bairro",
+            "Foco em rentabilizar patrimônio",
+            "Zero apego a paredes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conclusao-e-fechamento",
+      "template": "outro",
+      "narration": "Resumindo tudo: não existe decisão mágica, existe a decisão que cabe na sua vida. O grande perigo é comprar por pressão dos outros ou achar que aluguel é jogar dinheiro fora. Jogar dinheiro fora é pagar dois ou três apartamentos pro banco pra ficar com um. Agora comenta aí embaixo: hoje, você prefere a segurança de ter sua casa quitada ou a liberdade de alugar e ver seu dinheiro render? Se essa aula te ajudou a pensar melhor, se inscreve aí que toda semana tem mais.",
+      "data": {
+        "title": "Comprar ou Alugar?\nA decisão inteligente é sua",
+        "points": [
+          "Faça as contas sem emoção",
+          "Não ignore os custos invisíveis",
+          "Priorize a sua liberdade financeira"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

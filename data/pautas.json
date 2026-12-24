@@ -926,6 +926,25 @@
         "A REGRA das 48 HORAS para nunca mais gastar dinheiro no impulso"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-24",
+      "tema": "financiamento-imovel",
+      "nome": "Comprar ou alugar imóvel",
+      "pontos": 4.8,
+      "manchetes": [
+        "Metade dos imóveis novos no RS já é do Minha Casa, Minha Vida; o que muda nas regras em 2027 - GZH",
+        "Comprar imóvel de R$ 300 mil no Rio deve ficar quase R$ 1.500 mais caro só de custas de cartório - Diário do Rio"
+      ],
+      "episodios": [
+        "2026-12-24-financiamento-imovel-longo",
+        "2026-12-24-financiamento-imovel-short"
+      ],
+      "titulos": [
+        "COMPRAR ou ALUGAR? Qual é o melhor CÓDIGO do IMÓVEL?",
+        "ALUGAR ou FINANCIAR: A conta real que ninguém te mostra"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }
