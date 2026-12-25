@@ -1,0 +1,371 @@
+{
+  "id": "2026-12-25-tesouro-direto-longo",
+  "formato": "longo",
+  "title": "Título: Tesouro Direto 101: Entenda os TÍTULOS PÚBLICOS e seu POTENCIAL",
+  "description": "Descubra como funcionam os títulos públicos brasileiros, suas vantagens e por que o Tesouro Direto está em alta! Saiba qual é a melhor opção entre tesouro selic, cadastro de renda e LCI. #investimentos #finançaspersonais",
+  "tags": [
+    "tesouro direto",
+    "inversão",
+    "investimentos",
+    "poupança",
+    "finanças",
+    "renda fixa"
+  ],
+  "targetDurationSeconds": 589,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Olha só isso: dez reais. zero INVESTIDOS no Tesouro Direto rendem mais do que na Poupança! Sabe por quê? E aí vem a parte que ninguém te conta. APOIE já o canal para saber mais:D Compreenda os títulos públicos brasileiros, entenda suas vantagens e descubra qual é a melhor opção entre tesouro selic, cadastro de renda e LCI. investimentos finançaspersonais.",
+      "data": {
+        "kicker": "R$ 10.000 no Tesouro Direto rende mais!",
+        "title": "Tesouro Direto: o INVESTIMENTO que ninguém te contou",
+        "subtitle": "Entenda os títulos públicos brasileiros e descubra qual é a melhor opção entre tesouro sel"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Imagine a Ana, que ganha três reais. zero por mês. Ela tem duas opções: Poupança ou Tesouro Direto Selic. Poupança: Pouca rentabilidade - apenas zero vírgula cinco por cento ao mês. Ganho mensal de quinze reais. Tesouro Direto Selic: Rendimento maior - cerca de seis vírgula cinco por cento ao ano. Parece pouco, né? Mas veja o que acontece no longo prazo.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "points": [
+            "Menos rentável",
+            "Ganho mensal de R$ 15"
+          ]
+        },
+        "right": {
+          "label": "Tesouro Direto Selic",
+          "points": [
+            "Mais rendimento",
+            "Ganho mensal de R$ 32"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "E olha só o que acontece no longo prazo: dez reais. zero na Poupança rendem vinte e cinco reais ao mês. No Tesouro Direto Selic, dez reais. zero rendem quarenta e nove reais ao mês! Então, qual é a melhor opção? E o terceiro erro é o mais caro de todos. Continue assistindo para saber mais! investimentos.",
+      "data": {
+        "label": "Rendimentos comparados",
+        "from": 25,
+        "to": 49,
+        "prefix": "R$ ",
+        "suffix": "/mês",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Poupança x Tesouro Direto Selic",
+        "badge": "Mais renda"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora repara numa coisa: veja como o Tesouro Direto cresce ao longo do tempo em comparação com a Poupança. um ano: duzentos e cinco reais de rendimento extra. três anos: seiscentos e setenta e oito reais de rendimento extra. cinco anos: um real. oitocentos e quarenta e sete de rendimento extra! Parece pouco, né? Mas veja a diferença no final.",
+      "data": {
+        "title": "Crescimento do Tesouro Direto x Poupança",
+        "xLabels": [
+          "1 ano",
+          "3 anos",
+          "5 anos"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "/ano",
+        "series": [
+          {
+            "label": "Tesouro Direto",
+            "values": [
+              205,
+              678,
+              1847
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Poupança",
+            "values": [
+              190,
+              635,
+              1761
+            ],
+            "color": "gold"
+          }
+        ],
+        "caption": "Crescimento do rendimento ao longo dos anos"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "E agora, veja a diferença entre as opções de investimento: Tesouro Direto Selic: seis vírgula cinco por cento ao ano. quarenta e nove reais mensais de ganho. Cad. Renda: três vírgula setenta e cinco por cento ao ano. LCI: quatro vírgula cinco por cento ao ano. Então, qual é a melhor opção para você? E o terceiro erro é o mais caro de todos. Continue assistindo!",
+      "data": {
+        "title": "Comparação entre Tesouro Direto Selic e outros tít",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "/mês",
+        "items": [
+          {
+            "label": "Tesouro Direto Selic",
+            "value": 49,
+            "color": "green"
+          },
+          {
+            "label": "Cad. Renda",
+            "value": 28,
+            "color": "gold"
+          },
+          {
+            "label": "LCI",
+            "value": 31,
+            "color": "red"
+          }
+        ],
+        "caption": "Comparação entre rendimentos mensais"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "E o terceiro erro é o mais caro de todos. Aqui estão os erros que você precisa evitar: um. Achando que a Poupança rende mais do que o Tesouro Direto Selic. Pensando que a LCI é sempre a melhor opção. Ignorando o cadastro de renda, que pode ser uma ótima escolha para alguns. O que você achou desses erros? Comenta aí: você faria isso?",
+      "data": {
+        "title": "3 ERROS comuns ao investir no Tesouro Direto",
+        "items": [
+          "Achando que a Poupança rende mais do que o Tesouro",
+          "Pensando que a LCI é sempre a melhor opção",
+          "Ignorando o cadastro de renda, que pode ser uma ót"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-tipos-titulos",
+      "template": "list",
+      "narration": "Mas pra você não cair nessas armadilhas, você precisa entender como essa engrenagem funciona na prática. O Tesouro Direto não é um investimento único, mas sim uma família com três caminhos bem diferentes. Pensa comigo: quando você compra um título público, você tá simplesmente emprestando dinheiro pro governo federal em troca de juros combinados. E o governo divide essas opções de acordo com o que você quer fazer da sua vida: guardar uma reserva pro mês que vem, comprar um carro daqui a três anos ou se planejar pra faculdade dos filhos lá na frente.",
+      "data": {
+        "title": "Os 3 Tipos de Títulos Públicos",
+        "items": [
+          "Tesouro Selic: foco em liquidez",
+          "Tesouro Prefixado: taxa anual acordada",
+          "Tesouro IPCA+: foco contra inflação"
+        ]
+      }
+    },
+    {
+      "id": "cena-2-selic-vs-prefixado",
+      "template": "split",
+      "narration": "O primeiro da fila é o Tesouro Selic. Esse é muito procurado por quem tá começando ou montando a reserva de emergência. Ele acompanha de perto a taxa básica de juros do país. Se essa taxa sobe, o rendimento bruto tende a subir junto dia após dia. E uma vantagem prática é que você pode pedir o resgate em dias úteis sem tomar aquele susto na cotação. Já o segundo tipo é o Tesouro Prefixado. Aqui a lógica muda: você já conhece a porcentagem anual combinada no momento da compra, caso mantenha a aplicação até o final daquele período estabelecido.",
+      "data": {
+        "left": {
+          "label": "Tesouro Selic",
+          "icon": "safe",
+          "points": [
+            "Acompanha a taxa básica",
+            "Ideal para reserva",
+            "Liquidez em dias úteis",
+            "Sem sustos no saldo"
+          ]
+        },
+        "right": {
+          "label": "Tesouro Prefixado",
+          "icon": "growth",
+          "points": [
+            "Taxa definida na compra",
+            "Metas de médio prazo",
+            "Foco no vencimento",
+            "Oscila antes do prazo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-ipca-protecao",
+      "template": "bars",
+      "narration": "E aí temos o terceiro caminho, o Tesouro IPCA mais, que costuma fazer sentido pra objetivos de muitos anos, como uma aposentadoria. Sabe aquela sensação de ir ao mercado e ver o dinheiro comprar menos coisas por causa da alta dos preços? O Tesouro IPCA foi desenhado justamente pra lidar com isso. Ele busca repassar a variação da inflação medida pelo índice oficial e ainda soma uma taxa fixa extra. Por exemplo, se a inflação der seis por cento e a taxa acordada for cinco por cento, o rendimento bruto teórico soma onze por cento naquele período.",
+      "data": {
+        "title": "Exemplo Teórico com IPCA+",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Inflação (IPCA)",
+            "value": 6,
+            "color": "white"
+          },
+          {
+            "label": "Taxa Fixa Adicional",
+            "value": 5,
+            "color": "gold"
+          },
+          {
+            "label": "Rendimento Ilustrativo",
+            "value": 11,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo didático: IPCA a 6% ao ano mais taxa contratada de 5%"
+      }
+    },
+    {
+      "id": "cena-4-evolucao-grafico",
+      "template": "lineChart",
+      "narration": "Dá uma olhada nesse gráfico comparativo na tela pra enxergar essa dinâmica ao longo do tempo. Vamos imaginar um exemplo hipotético com mil reais aplicados. No curto prazo, em até dois anos, o Tesouro Selic traz uma caminhada mais estável, sem oscilações bruscas no caminho. Já quando olhamos horizontes maiores, como cinco ou dez anos, os títulos que buscam proteger da inflação e os prefixados podem apresentar um crescimento acumulado mais forte, aproveitando os juros compostos com mais tempo pra trabalhar a seu favor.",
+      "data": {
+        "title": "Evolução Ilustrativa: R$ 1.000 Investidos",
+        "xLabels": [
+          "Início",
+          "2 anos",
+          "5 anos",
+          "10 anos"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Tesouro IPCA+ / Longo Prazo",
+            "color": "green",
+            "values": [
+              1000,
+              1220,
+              1750,
+              2800
+            ]
+          },
+          {
+            "label": "Tesouro Selic / Reserva",
+            "color": "gold",
+            "values": [
+              1000,
+              1180,
+              1550,
+              2400
+            ]
+          }
+        ],
+        "caption": "Valores brutos hipotéticos para fins puramente educativos"
+      }
+    },
+    {
+      "id": "cena-5-marcacao-mercado",
+      "template": "counter",
+      "narration": "E agora vem a resposta daquela curiosidade que deixamos no ar: por que tem gente que entra no Tesouro Direto e acha que perdeu dinheiro no caminho? O motivo tem nome técnico: marcação a mercado. Muita gente compra um título prefixado ou atrelado à inflação pra cinco anos, precisa resgatar depois de alguns meses e se assusta com a oscilação do saldo diário. Os preços dos papéis oscilam dia a dia no mercado, mas a regra básica desse tipo de título é clara: quem segura até o vencimento final recebe exatamente a taxa que foi contratada no primeiro dia.",
+      "data": {
+        "label": "Cumprimento da Taxa no Vencimento",
+        "from": 0,
+        "to": 100,
+        "suffix": "%",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "Prazo",
+        "caption": "A taxa contratada é respeitada para quem segura até o final"
+      }
+    },
+    {
+      "id": "cena-1-erros-resgate",
+      "template": "split",
+      "narration": "E aí você pode estar se perguntando: como não cair nessa armadilha de resgatar antes da hora e se assustar com o saldo? O segredo tá em casar o vencimento do título com a data em que você realmente vai precisar daquele dinheiro. Se a sua meta é trocar de carro em três anos, não faz sentido colocar tudo num título que só vence daqui a dez anos. O erro mais comum de quem começa no Tesouro Direto é escolher apenas olhando qual taxa parece maior na tela da corretora, sem prestar atenção no prazo de vencimento e na liquidez.",
+      "data": {
+        "left": {
+          "label": "O jeito errado",
+          "icon": "warning",
+          "points": [
+            "Olhar só a maior taxa",
+            "Ignorar o prazo final",
+            "Resgatar antes da hora"
+          ]
+        },
+        "right": {
+          "label": "O jeito certo",
+          "icon": "safe",
+          "points": [
+            "Casar prazo com meta",
+            "Reserva no Tesouro Selic",
+            "Segurar até o vencimento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-tabela-ir",
+      "template": "bars",
+      "narration": "Outro detalhe que muita gente deixa passar batido é o Imposto de Renda. No Tesouro Direto, você não precisa fazer conta nem pagar boleto avulso na hora de sacar, porque o imposto é retido direto na fonte sobre o rendimento. Só que tem uma regra de ouro: quanto mais tempo o dinheiro fica quieto trabalhando pra você, menor é a mordida do leão. Se você tirar em até seis meses, a alíquota é de vinte e dois vírgula cinco por cento sobre o lucro. Já depois de dois anos, cai pro patamar mínimo de quinze por cento.",
+      "data": {
+        "title": "Imposto de Renda sobre o Lucro",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Até 6 meses",
+            "value": 22.5,
+            "color": "red"
+          },
+          {
+            "label": "6 a 12 meses",
+            "value": 20,
+            "color": "gold"
+          },
+          {
+            "label": "1 a 2 anos",
+            "value": 17.5,
+            "color": "gold"
+          },
+          {
+            "label": "Mais de 2 anos",
+            "value": 15,
+            "color": "green"
+          }
+        ],
+        "caption": "Tabela regressiva: o tempo diminui o imposto cobrado"
+      }
+    },
+    {
+      "id": "cena-3-plano-passos",
+      "template": "list",
+      "narration": "Pra você sair da teoria e colocar ordem nas suas finanças hoje mesmo, o caminho é bem direto e cabe em três passos simples. O primeiro passo é abrir conta em uma instituição financeira autorizada que não cobre taxa de custódia pra títulos públicos. O segundo é definir o seu objetivo antes de transferir qualquer centavo: reserva de emergência, reforma da casa ou aposentadoria tranquila. E o terceiro passo é programar aportes mensais, mesmo que sejam de cinquenta ou cem reais por mês, pra criar o hábito da constância.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Abra conta em corretora com taxa zero",
+          "2. Defina o objetivo antes de escolher o papel",
+          "3. Crie o hábito com aportes todo mês"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-resumo-escolha",
+      "template": "split",
+      "narration": "Então pensa comigo e guarda esse resumão pra nunca mais ter dúvida: se você precisa do dinheiro a qualquer momento pra um imprevisto, o destino é o Tesouro Selic. Se você tem um prazo exato daqui a dois ou três anos e quer saber os centavos que vai receber, o Tesouro Prefixado cumpre o papel. E se o objetivo tá lá na frente, garantindo que o seu poder de compra não seja devorado pela alta dos preços nos supermercados, o Tesouro IPCA mais é o parceiro ideal pro seu futuro financeiro.",
+      "data": {
+        "left": {
+          "label": "Curto Prazo",
+          "icon": "coin",
+          "points": [
+            "Tesouro Selic",
+            "Resgate diário",
+            "Ideal para reserva"
+          ]
+        },
+        "right": {
+          "label": "Médio e Longo",
+          "icon": "growth",
+          "points": [
+            "Prefixado com data certa",
+            "IPCA+ contra a inflação",
+            "Foco no vencimento"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-5-encerramento",
+      "template": "outro",
+      "narration": "Cuidar do seu dinheiro não é questão de ter muito, mas de tomar decisões conscientes com o que você tem nas mãos hoje. Me conta aqui nos comentários: você já tem algum dinheiro investido no Tesouro Direto ou a poupança ainda é o seu porto seguro? Deixa a sua opinião aí embaixo que eu leio tudo. E se esse conteúdo te clareou as ideias e te ajudou a enxergar as coisas com mais clareza, se inscreve no canal, porque toda semana tem vídeo novo pra destravar a sua vida financeira.",
+      "data": {
+        "title": "Domine seus investimentos\ncom segurança e clareza",
+        "points": [
+          "Alinhe seus prazos às metas",
+          "Proteja seu dinheiro da inflação",
+          "Comece com pouco e mantenha o ritmo"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

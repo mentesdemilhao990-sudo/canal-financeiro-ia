@@ -945,6 +945,23 @@
         "ALUGAR ou FINANCIAR: A conta real que ninguém te mostra"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-25",
+      "tema": "tesouro-direto",
+      "nome": "Tesouro Direto",
+      "pontos": 4.8,
+      "manchetes": [
+        "Poupança, Tesouro Direto ou CDB? Especialista da FSA explica qual o melhor investimento para 2027? - ABC em OFF",
+        "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? - InfoMoney"
+      ],
+      "episodios": [
+        "2026-12-25-tesouro-direto-longo"
+      ],
+      "titulos": [
+        "Título: Tesouro Direto 101: Entenda os TÍTULOS PÚBLICOS e seu POTENCIAL"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }
