@@ -1,0 +1,515 @@
+{
+  "id": "2026-12-26-fgts-longo",
+  "formato": "longo",
+  "title": "FGTS: Como funciona e por QUE você DEVE usar o SAQUE ANIVERSÁRIO",
+  "description": "Descubra como funciona o FGTS, os prós e contras do saque-aniversário e se vale a pena aplicar esse dinheiro no seu bolso. 🏦💸 #FGTS #SaqueAniversário #FinançasPessoais",
+  "tags": [
+    "fgts",
+    "saque aniversário",
+    "finanças pessoais",
+    "inflação",
+    "investimentos"
+  ],
+  "targetDurationSeconds": 662,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Sabe aquele dinheiro que você coloca no banco e nem percebe? Então, imagine se pudesse ter dez reais. zero a mais no seu bolso todo ano! E o melhor: é LEGAL! Vamos entender como funciona o FGTS.",
+      "data": {
+        "kicker": "FGTS",
+        "title": "FGTS: Saque Aniversário",
+        "subtitle": "Ganha dinheiro sem sair do banco!"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Imagina a Ana, que ganha três reais. zero por mês. Ela tem cento e cinquenta reais. zero em seu FGTS. Agora veja o que acontece se ela não usar o saque-aniversário e se ele rende quatro vírgula cinco por cento ao ano. E agora, com o saque-aniversário, onde você recebe dois vírgula trinta e oito por cento ao mês. Parece pouco, né?",
+      "data": {
+        "left": {
+          "label": "Sem saque-aniversá",
+          "points": [
+            "R$ 150.000 no banco",
+            "4,5% ao ano"
+          ]
+        },
+        "right": {
+          "label": "Com saque-aniversá",
+          "points": [
+            "R$ 3.000 a mais por mês",
+            "2,38% ao mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Agora veja o quanto isso pode crescer! Se Ana não usar o saque-aniversário e tiver cento e cinquenta reais. zero no banco, em vinte anos terá. E com o saque-aniversário? quatrocentos e sessenta e sete reais. oitocentos e noventa e três a mais! Parece pouco agora?",
+      "data": {
+        "label": "Diferença com e sem saque-aniversá",
+        "from": 0,
+        "to": 467893,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Cresce mais do que o DOBRO!",
+        "badge": "Ganho"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora veja como isso se comporta ao longo dos anos. Veja a diferença entre ter cento e cinquenta reais. zero no banco e usar o saque-aniversário.",
+      "data": {
+        "title": "Crescimento com e sem saque-aniversá",
+        "xLabels": [
+          "2023",
+          "2024",
+          "2025",
+          "2026",
+          "2027"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Sem saque-aniversá",
+            "values": [
+              150000,
+              159181,
+              163823,
+              168465,
+              173107
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Com saque-aniversá",
+            "values": [
+              168547,
+              187306,
+              207175,
+              228144,
+              250213
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "Mais dinheiro no seu bolso!"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "Mas por que usar o saque-aniversário? Olha só: - É seguro e legal - Você pode aplicar na poupança ou Tesouro Direto - Evita a inflação devorando seu dinheiro E o terceiro erro é o mais caro de todos.",
+      "data": {
+        "title": "Por que usar o saque-aniversá?",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "É seguro e legal",
+            "value": 0,
+            "color": "gold"
+          },
+          {
+            "label": "Você pode aplicar na pou",
+            "value": 150000,
+            "color": "green"
+          },
+          {
+            "label": "Evita a inflação devoran",
+            "value": 360000,
+            "color": "red"
+          }
+        ],
+        "caption": "Bônus: 3 ERROS que você pode cometer"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "E os erros mais comuns? Não usar o saque-aniversário dois. Colocar tudo na poupança três. Pensar que é muito dinheiro para aplicar Parece pouco, né?",
+      "data": {
+        "title": "Erros mais comuns",
+        "items": [
+          "Não usar o saque-aniversário",
+          "Colocar tudo na poupança",
+          "Pensar que é muito dinheiro para aplicar"
+        ]
+      }
+    },
+    {
+      "id": "fgts-modalidades",
+      "template": "split",
+      "narration": "Pois é, parece pouco quando a gente olha de longe, mas pensa comigo. Hoje no FGTS você tem dois caminhos principais. O primeiro é o tradicional, chamado saque rescisão. Se você for demitido sem justa causa, saca todo o dinheiro daquela conta mais a multa de quarenta por cento. O segundo caminho é o saque aniversário. Todo ano, no mês do seu aniversário, você tem o direito de retirar uma fatia dessa grana, quer você continue trabalhando na empresa ou não. E é aqui que muita gente se perde, porque cada escolha tem uma regra bem amarrada.",
+      "data": {
+        "left": {
+          "label": "Saque-Rescisão",
+          "icon": "safe",
+          "points": [
+            "Padrão do trabalhador",
+            "Retirada total na demissão",
+            "Multa de 40% liberada"
+          ]
+        },
+        "right": {
+          "label": "Saque-Aniversário",
+          "icon": "coin",
+          "points": [
+            "Parcela anual no aniversário",
+            "Trabalhando ou não",
+            "Saldo rescisório bloqueado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fgts-tabela-calculo",
+      "template": "bars",
+      "narration": "E como o governo calcula quanto você pode sacar? Não é uma quantia fixa qualquer. Existe uma tabela com porcentagens que variam conforme o saldo total que você tem lá dentro. Por exemplo, quem tem até quinhentos reais pode retirar cinquenta por cento. Já quem tem entre cinco e dez mil reais consegue sacar vinte por cento, mais uma parcela adicional de seiscentos e cinquenta reais. Ou seja, quanto maior o seu saldo, menor é o percentual liberado, mas o valor em dinheiro continua sendo bem interessante pra quem precisa organizar a vida.",
+      "data": {
+        "title": "Alíquota liberada por faixa de saldo",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Até R$ 500",
+            "value": 50,
+            "color": "green"
+          },
+          {
+            "label": "R$ 1 mil a 5 mil",
+            "value": 30,
+            "color": "gold"
+          },
+          {
+            "label": "R$ 5 mil a 10 mil",
+            "value": 20,
+            "color": "gold"
+          },
+          {
+            "label": "Acima de R$ 20 mil",
+            "value": 5,
+            "color": "red"
+          }
+        ],
+        "caption": "A porcentagem cai conforme o saldo cresce"
+      }
+    },
+    {
+      "id": "fgts-exemplo-ana",
+      "template": "counter",
+      "narration": "Lembra da Ana, que a gente comentou antes? Se ela acumulou dez mil reais de saldo no FGTS ao longo de alguns anos de trabalho, olha a conta acontecendo. Ao optar pelo saque aniversário, ela não tira tudo de uma vez. Ela recebe vinte por cento dos dez mil, que dá dois mil reais, somados a uma parcela fixa de seiscentos e cinquenta reais. No fim das contas, caem dois mil seiscentos e cinquenta reais na conta dela naquele ano. Dinheiro vivo na mão pra quitar uma dívida cara ou criar uma reserva de verdade.",
+      "data": {
+        "label": "Saque anual com saldo de R$ 10.000",
+        "from": 0,
+        "to": 2650,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "Exemplo",
+        "caption": "R$ 2.000 (20%) + R$ 650 (parcela adicional)"
+      }
+    },
+    {
+      "id": "fgts-rendimento-comparado",
+      "template": "lineChart",
+      "narration": "Agora, por que tanta gente prefere tirar esse dinheiro todo ano em vez de deixar guardado lá? Porque o FGTS rende por lei a taxa referencial mais três por cento ao ano, mais a distribuição de lucros. Na prática, muitas vezes esse rendimento mal empata com a inflação acumulada do período. Enquanto isso, qualquer investimento básico de renda fixa pós fixada costuma render bem mais no longo prazo. Em cinco anos, o mesmo dinheiro trabalhando fora do fundo oficial pode gerar uma diferença de milhares de reais no seu bolso.",
+      "data": {
+        "title": "Evolução estimada em 5 anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "FGTS estimado",
+            "color": "gold",
+            "values": [
+              10300,
+              10609,
+              10927,
+              11255,
+              11593
+            ]
+          },
+          {
+            "label": "Renda fixa simples",
+            "color": "green",
+            "values": [
+              11000,
+              12100,
+              13310,
+              14641,
+              16105
+            ]
+          }
+        ],
+        "caption": "Comparativo ilustrativo sobre R$ 10.000 iniciais"
+      }
+    },
+    {
+      "id": "fgts-o-grande-bloqueio",
+      "template": "split",
+      "narration": "Mas calma, lembra daquela dúvida que deixei em aberto sobre o maior perigo dessa escolha? Aqui tá a resposta que o banco não costuma te explicar direito. Se você aderir ao saque aniversário e for demitido sem justa causa no mês seguinte, você não consegue sacar o saldo total do FGTS. Você recebe a multa de quarenta por cento normalmente, mas o dinheiro do saldo fica preso lá, sendo liberado só gota a gota a cada ano. E pra voltar pro modelo antigo, tem uma carência obrigatória de dois anos inteiros.",
+      "data": {
+        "left": {
+          "label": "Vantagens reais",
+          "icon": "growth",
+          "points": [
+            "Dinheiro na mão todo ano",
+            "Quitar dívidas caras",
+            "Mantém a multa de 40%"
+          ]
+        },
+        "right": {
+          "label": "O grande risco",
+          "icon": "warning",
+          "points": [
+            "Saldo retido na demissão",
+            "Carência de 2 anos para voltar",
+            "Sem rescisão imediata"
+          ]
+        }
+      }
+    },
+    {
+      "id": "novo-caso",
+      "template": "list",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Ela tem o FGTS com um saldo de dez mil reais. Mas isso é só no papel: ela não consegue sacar tudo de uma vez. Por quê? Vamos entender agora como funciona essa escolha e seus prós e contras. E aí vem a parte que ninguém te conta: saiba o maior perigo dessa opção.",
+      "data": {
+        "title": "Novo caso",
+        "items": [
+          "FGTS",
+          "Ana, 3 mil reais/mês, FGTS R$10.000"
+        ]
+      }
+    },
+    {
+      "id": "funcionamento-fgts",
+      "template": "split",
+      "narration": "FGTS: Funciona assim. Você acumula dinheiro no fundo de garantia do trabalhador. Mas, se demitido sem justa causa, só pode sacar quarenta por cento imediatamente e o restante em parcelas anuais. Isso vale para qualquer escolha. E aí vem a parte que ninguém te conta: saiba o maior perigo dessa opção.",
+      "data": {
+        "left": {
+          "label": "Funciona assim:",
+          "points": [
+            "Você acumula dinheiro",
+            "Demitido sem justa causa",
+            "Saca 40%",
+            "Restante em parcelas anuais"
+          ]
+        },
+        "right": {
+          "label": "Qualquer escolha:",
+          "points": [
+            "FGTS",
+            "Poupança",
+            "Tesouro Direto"
+          ]
+        }
+      }
+    },
+    {
+      "id": "saque-aniversario",
+      "template": "counter",
+      "narration": "Saque-aniversário: você pode sacar cinquenta por cento do saldo todo ano. Isso aumenta a rendibilidade de seu FGTS. Veja como isso se comporta ao longo dos anos. E aí vem a parte que ninguém te conta: saiba o maior perigo dessa opção. Só que. se demitido no mês seguinte, você não consegue sacar tudo.",
+      "data": {
+        "label": "Saque-aniversário",
+        "from": 0,
+        "to": 50,
+        "prefix": "50%",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Aumenta a rendibilidade do FGTS",
+        "badge": "MAIOR REND"
+      }
+    },
+    {
+      "id": "diferenca-saque-aniversario",
+      "template": "lineChart",
+      "narration": "Saiba o impacto de escolher saque-aniversário. Veja como a rendibilidade aumenta ao longo dos anos, comparado a poupança e FGTS comum. E aí vem a parte que ninguém te conta: saiba o maior perigo dessa opção. Só que. se demitido no mês seguinte, você não consegue sacar tudo.",
+      "data": {
+        "title": "Impacto dos saques",
+        "xLabels": [
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "50"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "FGTS comum",
+            "values": [
+              0,
+              1000,
+              2000,
+              3000,
+              4000,
+              5000
+            ],
+            "color": "white"
+          },
+          {
+            "label": "Poupança",
+            "values": [
+              0,
+              800,
+              1600,
+              2400,
+              3200,
+              4000
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Saque-aniversário",
+            "values": [
+              0,
+              1500,
+              3000,
+              4500,
+              6000,
+              7500
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "Veja a diferença!"
+      }
+    },
+    {
+      "id": "maior-perigo",
+      "template": "list",
+      "narration": "E o maior perigo dessa escolha? Se demitido no mês seguinte, você não consegue sacar todo o saldo. Só pode tirar quarenta por cento e restante em parcelas anuais. O dinheiro do resto fica preso lá por anos. E aí vem a parte que ninguém te conta: saiba o maior perigo dessa opção.",
+      "data": {
+        "title": "O MAIOR PERIGO",
+        "items": [
+          "Não pode sacar tudo de uma vez",
+          "Dinheiro fica preso por anos",
+          "Perda de rendibilidade"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-trava-rescisao",
+      "template": "split",
+      "narration": "Essa trava é o maior risco de todos. Se você for demitido sem justa causa, recebe apenas a multa rescisória de quarenta por cento. O saldo principal que você acumulou trabalhando duro fica bloqueado, sendo liberado só aos poucos, uma vez por ano. Se você não tiver uma reserva de emergência própria no banco, ficar sem esse dinheiro pode te colocar numa enrascada séria. Não existe fórmula mágica: a escolha depende da sua estabilidade no emprego e de ter dinheiro guardado por fora.",
+      "data": {
+        "left": {
+          "label": "Saque-Rescisão",
+          "icon": "safe",
+          "points": [
+            "Saque integral do saldo",
+            "Multa de 40% na conta",
+            "Proteção no desemprego"
+          ]
+        },
+        "right": {
+          "label": "Saque-Aniversário",
+          "icon": "warning",
+          "points": [
+            "Apenas a multa de 40%",
+            "Saldo principal bloqueado",
+            "Parcelas anuais limitadas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-erro-antecipacao",
+      "template": "counter",
+      "narration": "E sabe qual é o erro mais caro de todos? É cair no conto da antecipação do saque-aniversário. Os bancos vendem isso como dinheiro fácil, mas é um empréstimo com juros que passam de vinte por cento ao ano. Muita gente pega dois mil reais adiantados e deixa centenas de reais só de juros nas mãos do banco. Ou seja: você paga juros pesados pra acessar um dinheiro que já é seu. É um baita tiro no pé se você não estiver precisando quitar uma dívida ainda mais cara.",
+      "data": {
+        "label": "Custo médio de juros na antecipação",
+        "from": 0,
+        "to": 24,
+        "prefix": "",
+        "suffix": "% ao",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Juros médios cobrados por bancos para adiantar o saldo",
+        "badge": "Alerta"
+      }
+    },
+    {
+      "id": "cena-3-erros-comuns",
+      "template": "list",
+      "narration": "Pra você não se complicar, guarda estes três erros clássicos. Primeiro: migrar pro saque-aniversário só pra torrar a parcela com compras por impulso. Segundo: antecipar as parcelas futuras pagando juros altos pra cobrir gastos da rotina. E terceiro: esquecer que voltar atrás demora. Se você se arrepender e quiser voltar pro modelo de rescisão, a lei impõe uma carência de mais de dois anos. Durante esses vinte e cinco meses, as regras do saque anual continuam valendo pra você.",
+      "data": {
+        "title": "Os 3 maiores erros com o FGTS",
+        "items": [
+          "Gastar o saque em compras de impulso",
+          "Antecipar parcelas pagando juros altos",
+          "Ignorar os 25 meses de carência de retorno"
+        ]
+      }
+    },
+    {
+      "id": "cena-4-carencia-retorno",
+      "template": "bars",
+      "narration": "Olha só o tamanho dessa espera. Se você pedir pra sair do saque-aniversário hoje, a mudança só vai valer no primeiro dia do vigésimo quinto mês após o pedido. São mais de setecentos dias com o seu saldo amarrado nessa regra. Muita gente clica em aceitar no aplicativo sem ler o contrato e só descobre esse prazo quando chega a demissão. Por isso a decisão precisa ser muito bem pensada antes de apertar qualquer botão no celular.",
+      "data": {
+        "title": "Prazo para voltar ao Saque-Rescisão",
+        "valuePrefix": "",
+        "valueSuffix": " meses",
+        "items": [
+          {
+            "label": "Adesão ao Saque",
+            "value": 0,
+            "color": "green"
+          },
+          {
+            "label": "Pedido de cancelamento",
+            "value": 1,
+            "color": "gold"
+          },
+          {
+            "label": "Efetivação da volta",
+            "value": 25,
+            "color": "red"
+          }
+        ],
+        "caption": "Tempo de carência exigido por lei para retornar à regra anterior"
+      }
+    },
+    {
+      "id": "cena-5-plano-pratico",
+      "template": "list",
+      "narration": "Então, como decidir o melhor caminho pro seu bolso? Segue esse plano em três passos simples. Passo um: confira no aplicativo oficial se a empresa está depositando os oito por cento todo mês. Passo dois: só ative o saque-aniversário se você já tiver uma reserva pessoal própria ou se for investir esse valor num lugar que renda mais que o fundo. Passo três: use o saque pra metas que aliviam seu bolso, como abater dívidas caras ou amortizar um financiamento imobiliário.",
+      "data": {
+        "title": "Plano prático em 3 passos",
+        "items": [
+          "1. Conferir extrato mensal no app oficial",
+          "2. Garantir reserva antes de alterar modalidade",
+          "3. Direcionar o saque para quitar dívidas caras"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-resumo-fechamento",
+      "template": "outro",
+      "narration": "Em resumo: o fundo rende pouco parado, mas funciona como um porto seguro no desemprego. Já o saque-aniversário vale a pena pra quem tem disciplina e quer investir por conta própria, longe dos juros de antecipação. Agora comenta aí: você prefere a segurança de sacar tudo na demissão ou pegar uma parte todo ano pra investir? Se esse vídeo te ajudou a clarear as coisas, se inscreve no canal que toda semana tem aula prática pra você cuidar melhor do seu dinheiro.",
+      "data": {
+        "title": "Decisão consciente:\nO dinheiro trabalha pra você",
+        "points": [
+          "Avalie sua estabilidade profissional",
+          "Nunca pague juros para antecipar saldo",
+          "Construa sua própria reserva de emergência"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

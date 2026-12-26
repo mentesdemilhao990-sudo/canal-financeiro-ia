@@ -962,6 +962,26 @@
         "Título: Tesouro Direto 101: Entenda os TÍTULOS PÚBLICOS e seu POTENCIAL"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-26",
+      "tema": "fgts",
+      "nome": "FGTS",
+      "pontos": 6,
+      "manchetes": [
+        "FGTS 2027: veja calendário do saque-aniversário e como receber - iG Economia",
+        "Financiamento com FGTS terá juros menores e controle orçamentário - Economic News Brasil",
+        "FGTS: como ver se seu saque é aniversário ou rescisão - SpaceMoney"
+      ],
+      "episodios": [
+        "2026-12-26-fgts-longo",
+        "2026-12-26-fgts-short"
+      ],
+      "titulos": [
+        "FGTS: Como funciona e por QUE você DEVE usar o SAQUE ANIVERSÁRIO",
+        "SAQUE-ANIVERSÁRIO do FGTS: A pegadinha que ninguém te conta"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }

@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-26-fgts-short",
+  "formato": "short",
+  "title": "SAQUE-ANIVERSÁRIO do FGTS: A pegadinha que ninguém te conta",
+  "description": "Pensando em ativar o saque-aniversário do FGTS para pegar uma grana extra no mês do seu aniversário? Cuidado! Entenda como funciona essa modalidade, quais são os riscos reais se você for demitido e quando realmente vale a pena fazer essa escolha.",
+  "tags": [
+    "fgts",
+    "saque aniversario",
+    "educação financeira",
+    "direitos trabalhistas",
+    "dinheiro",
+    "reserva de emergencia"
+  ],
+  "targetDurationSeconds": 136,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você sabia que pegar aquela graninha extra do FGTS no seu aniversário pode te deixar na mão se você for demitido amanhã? Muita gente cai nessa sem entender a regra do jogo, e hoje você vai descobrir se isso é uma oportunidade ou uma bela cilada pro seu bolso.",
+      "data": {
+        "kicker": "CUIDADO COM SEU FGTS",
+        "title": "Cilada ou Oportunidade?",
+        "subtitle": "O que ninguém te conta antes de mudar a chave"
+      }
+    },
+    {
+      "id": "cena-2-explicacao",
+      "template": "split",
+      "narration": "Olha só como funciona. Todo trabalhador com carteira assinada começa no saque-rescisão. Se for demitido sem justa causa, saca todo o saldo mais a multa de quarenta por cento.",
+      "data": {
+        "left": {
+          "label": "Saque-Rescisão",
+          "icon": "safe",
+          "points": [
+            "Padrão de todo trabalhador",
+            "Saca tudo na demissão",
+            "Recebe multa de 40%"
+          ]
+        },
+        "right": {
+          "label": "Saque-Aniversário",
+          "icon": "coin",
+          "points": [
+            "Saque anual de uma parcela",
+            "Não saca saldo na demissão",
+            "Recebe apenas multa de 40%"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-exemplo",
+      "template": "counter",
+      "narration": "Pensa comigo no caso do Marcos. Ele tem dez mil reais acumulados no fundo de garantia e resolveu ativar o saque no mês de aniversário pra fazer uma reforma em casa.",
+      "data": {
+        "label": "Saldo do Marcos no FGTS",
+        "from": 0,
+        "to": 10000,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Exemplo hipotético com saldo de dez mil reais",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-4-comparacao-valores",
+      "template": "bars",
+      "narration": "Pela tabela do governo, com dez mil reais ele saca dois mil no aniversário. Parece ótimo, né? Só que três meses depois a empresa dele fechou. No modelo tradicional, ele teria na mão dez mil reais inteirinhos de suporte.",
+      "data": {
+        "title": "Disponível na Demissão (Sem Justa Causa)",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Saque-Rescisão",
+            "value": 10000,
+            "color": "green"
+          },
+          {
+            "label": "Saque-Aniversário",
+            "value": 0,
+            "color": "red"
+          }
+        ],
+        "caption": "No saque-aniversário o saldo principal fica bloqueado"
+      }
+    },
+    {
+      "id": "cena-5-quando-compensa",
+      "template": "split",
+      "narration": "E aí vem a pergunta: nunca vale a pena? Calma, depende da sua situação. Se você tá afundado no cartão de crédito ou no cheque especial pagando juros absurdos, usar essa grana pra quitar dívida cara é uma baita jogada.",
+      "data": {
+        "left": {
+          "label": "Vale a pena",
+          "icon": "growth",
+          "points": [
+            "Quitar dívidas caras",
+            "Construir reserva segura",
+            "Estabilidade no emprego"
+          ]
+        },
+        "right": {
+          "label": "Não vale a pena",
+          "icon": "warning",
+          "points": [
+            "Gastar em consumo à toa",
+            "Risco alto de demissão",
+            "Falta de reserva própria"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-arrependimento",
+      "template": "counter",
+      "narration": "E repara numa coisa que quase ninguém percebe antes de clicar no aplicativo. Se você se arrepender e quiser voltar pro modelo antigo, existe uma carência obrigatória de vinte e cinco meses.",
+      "data": {
+        "label": "Carência para Voltar ao Saque-Rescisão",
+        "from": 0,
+        "to": 25,
+        "suffix": " meses",
+        "trend": "up",
+        "caption": "Mais de 2 anos com o saldo da rescisão travado",
+        "badge": "Atenção"
+      }
+    },
+    {
+      "id": "cena-7-regras-ouro",
+      "template": "list",
+      "narration": "Então antes de tomar qualquer decisão com o seu dinheiro, segue esse combinado: primeiro, nunca antecipe parcelas com juros de empréstimo. Segundo, só mude se tiver um plano claro pra essa grana.",
+      "data": {
+        "title": "Regras de Ouro do FGTS",
+        "items": [
+          "Evite antecipar parcelas com empréstimos",
+          "Tenha destino certo para o dinheiro",
+          "Considere a sua segurança no trabalho"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-fechamento",
+      "template": "outro",
+      "narration": "Dinheiro parado rende pouco, mas dinheiro bloqueado na hora do aperto faz uma falta gigante. Se esse toque clareou sua cabeça, se inscreve aí no canal que toda semana tem mais. E me conta aqui embaixo: você já ativou o saque-aniversário?",
+      "data": {
+        "title": "Seu dinheiro,\nsua proteção.",
+        "points": [
+          "Avalie sua estabilidade profissional",
+          "Nunca gaste por impulso",
+          "Use a grana com estratégia"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
