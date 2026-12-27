@@ -982,6 +982,24 @@
         "SAQUE-ANIVERSÁRIO do FGTS: A pegadinha que ninguém te conta"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-27",
+      "tema": "fundos-imobiliarios",
+      "nome": "Fundos imobiliários",
+      "pontos": 3,
+      "manchetes": [
+        "Fundos imobiliários: o que esperar de 2027? - Seu Dinheiro"
+      ],
+      "episodios": [
+        "2026-12-27-fundos-imobiliarios-longo",
+        "2026-12-27-fundos-imobiliarios-short"
+      ],
+      "titulos": [
+        "Viver de RENDA com imóveis sem comprar casa: entenda os FIIs",
+        "Receber ALUGUEL todo mês sem ter IMÓVEL: a verdade que escondem"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

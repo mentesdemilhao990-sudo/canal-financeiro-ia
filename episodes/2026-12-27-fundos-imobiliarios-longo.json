@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-27-fundos-imobiliarios-longo",
+  "formato": "longo",
+  "title": "Viver de RENDA com imóveis sem comprar casa: entenda os FIIs",
+  "description": "Muita gente sonha em receber aluguel todo mês sem ter dor de cabeça com inquilino ou IPTU. Descubra como funcionam os fundos imobiliários, os riscos reais dessa aplicação e o que ninguém te conta antes de começar.",
+  "tags": [
+    "fundos imobiliarios",
+    "fiis para iniciantes",
+    "renda passiva",
+    "educacao financeira",
+    "mente de milhao",
+    "como investir",
+    "investir em imoveis"
+  ],
+  "targetDurationSeconds": 624,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já pensou em receber aluguel na sua conta todo mês, sem precisar comprar uma casa inteira, sem discutir com inquilino e sem gastar com reforma de cano furado? Parece conversa fiada de quem quer te vender curso, né? Mas essa é a promessa básica dos fundos imobiliários, que muita gente chama só de F I I. Só que tem um detalhe crucial que quase ninguém te avisa quando você começa a pesquisar sobre o assunto: imóvel de papel também pode perder valor e dar dor de cabeça. Fica comigo até o final, porque você vai entender como essa engrenagem roda de verdade.",
+      "data": {
+        "kicker": "ALUGUEL TODO MÊS?",
+        "title": "A verdade sobre FIIs",
+        "subtitle": "Receber aluguel sem ter imóvel próprio é real?"
+      }
+    },
+    {
+      "id": "cena-2-contexto",
+      "template": "split",
+      "narration": "O brasileiro sempre teve essa cultura muito forte de comprar tijolo. Nossos pais e avós diziam que quem compra terra não erra. Só que comprar uma quitinete hoje exige uma montanha de dinheiro à vista ou um financiamento de trinta anos que cobra o triplo do preço em juros no banco. Por isso, os fundos imobiliários viraram uma febre tão grande. Eles juntam milhares de pessoas comuns para comprar pedaços de galpões gigantes, shoppings e prédios comerciais, dividindo os aluguéis recolhidos proporcionalmente entre todo mundo.",
+      "data": {
+        "left": {
+          "label": "Imóvel Tradicional",
+          "icon": "warning",
+          "points": [
+            "Exige muito dinheiro inicial",
+            "Dívida de até 30 anos",
+            "Inquilino atrasa ou sai",
+            "IPTU e reformas por sua conta"
+          ]
+        },
+        "right": {
+          "label": "Fundo Imobiliário",
+          "icon": "growth",
+          "points": [
+            "Dá para começar com pouco",
+            "Sem burocracia de cartório",
+            "Gestão profissional cuida de tudo",
+            "Aluguel pinga todo mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-personagem",
+      "template": "counter",
+      "narration": "Para você entender na prática, pensa no caso do Carlos. O Carlos é técnico em informática e juntou dez mil reais com muito suor. Se ele fosse tentar comprar um imóvel tradicional, esses dez mil mal pagariam a taxa do cartório e a entrada. Mas quando ele descobriu os fundos imobiliários, viu que com cerca de cem reais já dava para comprar uma única cota na bolsa. Ele decidiu colocar os dez mil reais em cotas de fundos imobiliários para ver o que acontecia com o dinheiro dele no primeiro mês.",
+      "data": {
+        "label": "Dinheiro guardado pelo Carlos",
+        "from": 0,
+        "to": 10000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Meta: testar a renda com cotas de imóveis",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-4-rendimento",
+      "template": "bars",
+      "narration": "Olha a conta que encheu os olhos do Carlos. Em média, num exemplo bem conservador, cada cota pode pagar entre zero vírgula sete e zero vírgula oito por cento de dividendo no mês. Com dez mil reais aplicados, caíram cerca de oitenta reais limpos na conta dele no décimo quinto dia útil. Oitenta reais parece pouco pra você? Pensa comigo: ele não limpou calha, não cobrou ninguém e o dinheiro caiu sozinho enquanto ele trabalhava. Ele achou que tinha descoberto o maior segredo do planeta financeiro.",
+      "data": {
+        "title": "Simulação: R$ 10.000 aplicados",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mês 1 (renda)",
+            "value": 80,
+            "color": "green"
+          },
+          {
+            "label": "Mês 6 (acumulado)",
+            "value": 480,
+            "color": "green"
+          },
+          {
+            "label": "Mês 12 (acumulado)",
+            "value": 960,
+            "color": "gold"
+          }
+        ],
+        "caption": "Valores ilustrativos baseados em taxa de 0,8% ao mês"
+      }
+    },
+    {
+      "id": "cena-5-duvida",
+      "template": "list",
+      "narration": "Só que aí vem a parte que ninguém te conta nos vídeos de internet cheios de ostentação. Três meses depois de começar, o Carlos abriu o aplicativo e tomou um susto enorme: o saldo total dele não era mais de dez mil reais, tinha caído para nove mil e duzentos reais, mesmo com o pinga pinga do aluguel caindo certinho todo mês. Ele entrou em pânico achando que tinha caído em um golpe. Como um imóvel pode continuar pagando aluguel enquanto o patrimônio encolhe na tela? É exatamente essa ilusão perigosa que a gente vai desvendar agora no passo a passo.",
+      "data": {
+        "title": "O susto que pegou o Carlos",
+        "items": [
+          "O aluguel de R$ 80 continuou caindo",
+          "O valor das cotas caiu na tela",
+          "Saldo caiu de R$ 10.000 para R$ 9.200",
+          "A ilusão de renda fixa em renda variável"
+        ]
+      }
+    },
+    {
+      "id": "fiis-duas-forcas",
+      "template": "split",
+      "narration": "Para entender o susto do Carlos, pensa assim: um fundo imobiliário é dividido em duas forças totalmente diferentes. De um lado, tem o aluguel, que é o dinheiro pingando dos contratos de locação. Do outro, tem a cota, que é negociada na Bolsa de Valores como se fosse uma ação. Quando você compra um apartamento físico na sua rua, você não tem uma placa na porta dizendo o preço dele a cada segundo, né? Mas na Bolsa, tem gente comprando e vendendo cotas o dia todo. Se o mercado entra num dia pessimista, o preço da cota cai na hora, mesmo que os inquilinos continuem pagando o aluguel sem atrasar um centavo.",
+      "data": {
+        "left": {
+          "label": "O Aluguel Mensal",
+          "icon": "coin",
+          "points": [
+            "Cai direto na conta corrente",
+            "Livre de imposto para pessoas",
+            "Vem de inquilinos reais"
+          ]
+        },
+        "right": {
+          "label": "A Cota na Bolsa",
+          "icon": "chart",
+          "points": [
+            "Negociada todos os dias",
+            "Preço sobe e desce na tela",
+            "Sensível ao humor do mercado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "saldo-carlos-animado",
+      "template": "counter",
+      "narration": "Olha na tela o que aconteceu com o Carlos. Ele comprou cem cotas a cem reais cada, totalizando dez mil reais. Em três meses, cada cota passou a valer noventa e dois reais no mercado. O saldo dele foi para nove mil e duzentos reais. Bate aquele desespero, parece que oitocentos reais sumiram no ralo. Só que tem um detalhe crucial: enquanto ele não clica no botão de vender, essa perda só existe na tela. É o que chamamos de oscilação de mercado. O prédio continua de pé, os contratos continuam valendo e os tijolos não sumiram.",
+      "data": {
+        "label": "Saldo do Carlos na tela",
+        "from": 10000,
+        "to": 9200,
+        "prefix": "R$ ",
+        "trend": "down",
+        "caption": "Queda passageira no valor de mercado das cotas",
+        "badge": "-8%"
+      }
+    },
+    {
+      "id": "tipos-principais-fiis",
+      "template": "bars",
+      "narration": "E tem outro ponto que o Carlos não sabia: existem tipos bem diferentes de fundos imobiliários. Os mais conhecidos são os fundos de tijolo, donos de prédios de escritórios, shoppings e galpões logísticos. Mas também existem os chamados fundos de papel, que investem em títulos de dívida do setor imobiliário, como os certificados de recebíveis. E ainda tem os fundos que compram cotas de outros fundos. Cada um reage de um jeito totalmente diferente à economia. Se você entra sem saber qual deles comprou, é como entrar numa loja no escuro.",
+      "data": {
+        "title": "Grandes categorias de FIIs",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Tijolo (imóveis reais)",
+            "value": 50,
+            "color": "green"
+          },
+          {
+            "label": "Papel (dívidas setor)",
+            "value": 40,
+            "color": "gold"
+          },
+          {
+            "label": "Fundos de Fundos",
+            "value": 10,
+            "color": "white"
+          }
+        ],
+        "caption": "Exemplo ilustrativo da divisão do mercado"
+      }
+    },
+    {
+      "id": "tres-riscos-reais",
+      "template": "list",
+      "narration": "E quais são os riscos reais disso tudo? Primeiro, o risco de vacância: se uma grande empresa devolve cinco andares de um prédio, a renda cai e a cota despenca. Segundo, o risco de inadimplência: o inquilino passar por aperto e atrasar o pagamento. E o terceiro, que é o mais forte de todos, é a taxa básica de juros do país. Quando os juros da economia sobem, muita gente tira dinheiro de risco e corre para a renda fixa tradicional. Com menos compradores, adivinha o que acontece com as cotas dos fundos? Elas caem.",
+      "data": {
+        "title": "Os 3 grandes riscos dos fundos",
+        "items": [
+          "Vacância: quando o imóvel fica desocupado",
+          "Inadimplência: quando o inquilino não paga",
+          "Ciclo de juros: quando a taxa básica sobe"
+        ]
+      }
+    },
+    {
+      "id": "curiosidade-resolvida-grafico",
+      "template": "lineChart",
+      "narration": "E lembra da pergunta do começo, sobre por que o saldo do Carlos caiu mesmo com o aluguel entrando? Agora vem a resposta que virou a chave na cabeça dele. O Carlos entendeu que mercado financeiro não é linha reta. Olha esse gráfico ilustrativo na tela. A cota caiu no terceiro mês por causa do humor passageiro do mercado, mas continuou gerando renda. Ao somar os aluguéis recebidos ao longo de um ano, o patrimônio dele não só se recuperou como superou o valor inicial. Ele só perderia dinheiro se tivesse entrado em pânico e vendido no fundo do poço.",
+      "data": {
+        "title": "Oscilação da cota vs. Retorno total",
+        "xLabels": [
+          "Mês 1",
+          "Mês 3",
+          "Mês 6",
+          "Mês 9",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Preço da cota na tela",
+            "color": "red",
+            "values": [
+              10000,
+              9200,
+              9400,
+              9900,
+              10200
+            ]
+          },
+          {
+            "label": "Total com aluguéis somados",
+            "color": "green",
+            "values": [
+              10000,
+              9410,
+              9820,
+              10530,
+              11040
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo: renda ameniza variações"
+      }
+    },
+    {
+      "id": "fii-p3-armadilha-yield",
+      "template": "split",
+      "narration": "Mas olha só, para não passar pelo susto do Carlos, você precisa fugir de três armadilhas clássicas. A primeira é o dividendo gordo demais. Muita gente abre a lista de fundos, ordena pelos que pagaram mais no último mês e compra sem pesquisar. Sabe por que isso é perigoso? Às vezes o fundo vendeu um prédio e pagou um valor alto só naquele mês, ou o inquilino pagou uma multa para sair. No mês seguinte, o rendimento cai e a cota despenca. É a clássica armadilha do ganho fácil.",
+      "data": {
+        "left": {
+          "label": "Cuidado Com",
+          "icon": "warning",
+          "points": [
+            "Rendimento alto de um só mês",
+            "Venda pontual de imóvel",
+            "Multas rescisórias únicas"
+          ]
+        },
+        "right": {
+          "label": "Olhe de Verdade",
+          "icon": "safe",
+          "points": [
+            "Histórico consistente de anos",
+            "Imóveis bem localizados",
+            "Inquilinos sólidos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fii-p3-risco-concentracao",
+      "template": "bars",
+      "narration": "E aí vem o segundo grande erro: colocar todo o dinheiro num fundo só, ou pior, num fundo com um único prédio. Imagina investir dez mil reais num galpão só. Se aquela empresa inquilina fechar as portas ou mudar de prédio, o seu aluguel vai direto para o zero do dia para a noite. Em vez de comprar um único imóvel de papel, o segredo é ter vários. Olha a tela: quem divide o valor entre galpões, shoppings e escritórios reduz drasticamente o risco de ficar sem renda de repente.",
+      "data": {
+        "title": "Exposição ao Risco por Estratégia",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "1 Imóvel Só",
+            "value": 100,
+            "color": "red"
+          },
+          {
+            "label": "Vários Imóveis e Setores",
+            "value": 15,
+            "color": "green"
+          }
+        ],
+        "caption": "Dividir entre setores protege sua renda se um inquilino sair"
+      }
+    },
+    {
+      "id": "fii-p3-plano-passos",
+      "template": "list",
+      "narration": "Agora que você entendeu os perigos, vamos para um plano prático em três passos simples. Primeiro: nunca use a sua reserva de emergência para comprar fundos imobiliários. Sua segurança imediata tem que ficar em investimentos conservadores e fáceis de resgatar. Segundo: comece pequeno, comprando poucas cotas por mês para se acostumar com as oscilações sem perder o sono. E terceiro: crie o hábito de reinvestir cada centavo de aluguel que cair na sua conta para acelerar os ganhos.",
+      "data": {
+        "title": "Plano Prático para Começar",
+        "items": [
+          "1. Reserva de emergência intocada",
+          "2. Começar aos poucos para acostumar",
+          "3. Reinvestir os aluguéis no início"
+        ]
+      }
+    },
+    {
+      "id": "fii-p3-bola-de-neve",
+      "template": "counter",
+      "narration": "E pensa comigo no poder desse hábito. Quando você reinveste os aluguéis, entra em cena a mágica da bola de neve. No começo, o seu aluguel paga um lanche. Mas com aportes regulares, os rendimentos acumulados começam a comprar cotas novas sem você tirar mais nada do bolso. Olha só na tela como o número de cotas extras vai crescendo. Em poucos anos de consistência, o seu patrimônio começa a trabalhar sozinho. O segredo nunca foi ter sorte, mas sim ter disciplina e paciência.",
+      "data": {
+        "label": "Novas Cotas Compradas Apenas com Aluguéis",
+        "from": 0,
+        "to": 12,
+        "prefix": "+",
+        "suffix": " cotas",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "O efeito dos juros compostos trabalhando no longo prazo",
+        "badge": "Bola de"
+      }
+    },
+    {
+      "id": "fii-p3-resumo-fechamento",
+      "template": "outro",
+      "narration": "Resumindo o que vimos hoje: fundos imobiliários não são atalho para ficar rico da noite para o dia, mas sim uma ferramenta real para virar sócio de grandes imóveis com pouco dinheiro e receber aluguel todo mês. Mas agora eu quero saber de você. Comenta aí embaixo: você prefere juntar dinheiro para ter uma casa de aluguel tradicional ou acha mais prático receber renda com cotas? E se esse vídeo te ajudou, se inscreve aí no canal que toda semana tem mais conteúdo para o seu bolso.",
+      "data": {
+        "title": "Viver de Renda com Imóveis:\nDecisão com Sabedoria",
+        "points": [
+          "Não busque promessas mágicas",
+          "Diversifique seus setores",
+          "Pense sempre no longo prazo"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

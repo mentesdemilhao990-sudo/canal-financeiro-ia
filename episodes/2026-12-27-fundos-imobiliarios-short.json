@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-27-fundos-imobiliarios-short",
+  "formato": "short",
+  "title": "Receber ALUGUEL todo mês sem ter IMÓVEL: a verdade que escondem",
+  "description": "Você já pensou em receber pinga-pinga de aluguel na conta sem precisar comprar um apartamento inteiro? Descubra como funcionam os Fundos Imobiliários e quais riscos ninguém te conta antes de começar.",
+  "tags": [
+    "fundos imobiliarios",
+    "fiis",
+    "renda passiva",
+    "educação financeira",
+    "investimentos para iniciantes",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 137,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Muita gente sonha em viver de aluguel, mas acha que precisa juntar trezentos mil reais pra comprar um imóvel. E se eu te disser que dá pra ser dono de um pedacinho de grandes prédios com pouco dinheiro? Só que tem uma pegadinha que quase ninguém te conta, e ela pode te dar um susto danado se você não prestar atenção até o final.",
+      "data": {
+        "kicker": "Renda com imóveis",
+        "title": "Aluguel Sem Ter Casa?",
+        "subtitle": "Como funcionam os fundos imobiliários e onde mora o perigo"
+      }
+    },
+    {
+      "id": "cena-2-split",
+      "template": "split",
+      "narration": "Pensa comigo na diferença. No jeito antigo, você compra uma quitinete, gasta uma fortuna, precisa achar inquilino, pagar imposto e ainda rezar pro cara não quebrar a pia.",
+      "data": {
+        "left": {
+          "label": "Imóvel Físico",
+          "icon": "warning",
+          "points": [
+            "Custo inicial muito alto",
+            "Inquilino pode atrasar",
+            "Reforma e dor de cabeça"
+          ]
+        },
+        "right": {
+          "label": "Fundo Imobiliário",
+          "icon": "growth",
+          "points": [
+            "Começa com pouco",
+            "Gestão profissional",
+            "Aluguel todo mês na conta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-counter",
+      "template": "counter",
+      "narration": "E o valor pra começar costuma surpreender. Enquanto uma casa própria exige uma entrada pesada, uma única cota de vários fundos no mercado custa em torno de dez reais a cem reais.",
+      "data": {
+        "label": "Preço comum de uma cota no mercado",
+        "from": 10,
+        "to": 100,
+        "prefix": "R$ ",
+        "trend": "up",
+        "badge": "Acessível",
+        "caption": "Valores ilustrativos de cotas negociadas na bolsa"
+      }
+    },
+    {
+      "id": "cena-4-bars",
+      "template": "bars",
+      "narration": "Imagina o Carlos, que juntou mil reais e comprou cotas de um fundo que tem vários prédios comerciais alugados.",
+      "data": {
+        "title": "Exemplo ilustrativo de renda mensal",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Investido: R$ 1.000",
+            "value": 8,
+            "color": "green"
+          },
+          {
+            "label": "Investido: R$ 5.000",
+            "value": 40,
+            "color": "gold"
+          },
+          {
+            "label": "Investido: R$ 10.000",
+            "value": 80,
+            "color": "white"
+          }
+        ],
+        "caption": "Valores apenas para simulação, sem garantia de retorno"
+      }
+    },
+    {
+      "id": "cena-5-split",
+      "template": "split",
+      "narration": "Agora vem a parte que muita gente esconde de você na empolgação. Fundo imobiliário não é poupança e não tem garantia do governo. O preço da cota sobe e desce todo santo dia na bolsa de valores, igualzinho a uma ação.",
+      "data": {
+        "left": {
+          "label": "O Lado Bom",
+          "icon": "safe",
+          "points": [
+            "Pingado mensal na conta",
+            "Isenção de imposto na renda",
+            "Diversificação fácil"
+          ]
+        },
+        "right": {
+          "label": "O Que Oscila",
+          "icon": "warning",
+          "points": [
+            "Preço da cota varia todo dia",
+            "Sem garantia do FGC",
+            "Risco de inquilino sair"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-list",
+      "template": "list",
+      "narration": "E o terceiro ponto é a vacância. Se uma empresa grande decide entregar cinco andares de um prédio do fundo, o aluguel daquele mês diminui na hora. Por isso, colocar a sua reserva de emergência nisso é furada total.",
+      "data": {
+        "title": "3 Cuidados essenciais antes de investir",
+        "items": [
+          "1. Nunca use dinheiro de emergência",
+          "2. Prédio vazio significa menos aluguel",
+          "3. Não compre cota só olhando o rendimento alto"
+        ]
+      }
+    },
+    {
+      "id": "cena-7-linechart",
+      "template": "lineChart",
+      "narration": "Olha como a oscilação funciona na prática. Quem comprou pensando no curto prazo pode ver a cota cair de cem pra noventa reais em poucos meses e se apavorar.",
+      "data": {
+        "title": "Comportamento ilustrativo da cota no tempo",
+        "xLabels": [
+          "Mês 1",
+          "Mês 3",
+          "Mês 6",
+          "Mês 9",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Preço da Cota",
+            "color": "gold",
+            "values": [
+              100,
+              94,
+              89,
+              96,
+              102
+            ]
+          }
+        ],
+        "caption": "Exemplo fictício de volatilidade normal de mercado"
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "O segredo não é fugir do risco, mas sim entender as regras antes de colocar o seu suor na mesa. Se isso clareou sua cabeça, se inscreve aí que toda semana tem conteúdo direto ao ponto pra você cuidar melhor do seu dinheiro. E comenta aqui: você prefere comprar um tijolo de verdade ou investir em cotas?",
+      "data": {
+        "title": "Entenda as regras\nantes de investir!",
+        "points": [
+          "Estude antes de entrar",
+          "Mantenha sua reserva separada",
+          "Pense sempre no longo prazo"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
