@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-28-custo-de-oportunidade-short",
+  "formato": "short",
+  "title": "O que você PERDE toda vez que passa o CARTÃO",
+  "description": "Toda vez que você compra algo sem pensar, não está gastando apenas o valor da etiqueta. Existe um custo invisível por trás de cada escolha que pode custar milhares de reais no seu futuro. Entenda o que é custo de oportunidade de um jeito simples e direto.",
+  "tags": [
+    "custo de oportunidade",
+    "educação financeira",
+    "como economizar",
+    "finanças pessoais",
+    "mente de milhão",
+    "organizar dinheiro",
+    "juros compostos"
+  ],
+  "targetDurationSeconds": 114,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já reparou que ao gastar cinquenta reais numa pizza, você não perde só essa nota? Tem um valor invisível que quase todo mundo ignora, e entender isso muda sua relação com o dinheiro.",
+      "data": {
+        "kicker": "Decisão financeira",
+        "title": "O Preço Invisível",
+        "subtitle": "O que você realmente deixa na mesa ao comprar"
+      }
+    },
+    {
+      "id": "cena-2-split-conceito",
+      "template": "split",
+      "narration": "O nome disso é custo de oportunidade. Na prática é simples: quando você escolhe gastar com uma coisa hoje, tá abrindo mão de tudo o que esse mesmo dinheiro viraria amanhã.",
+      "data": {
+        "left": {
+          "label": "Gasto Hoje",
+          "icon": "coin",
+          "points": [
+            "Prazer imediato",
+            "Dinheiro embora",
+            "Fim da escolha"
+          ]
+        },
+        "right": {
+          "label": "Oportunidade",
+          "icon": "growth",
+          "points": [
+            "Reserva de paz",
+            "Juros rendendo",
+            "Liberdade futura"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-counter-exemplo",
+      "template": "counter",
+      "narration": "Pensa no Bruno. Todo fim de semana ele pede cinquenta reais no aplicativo. No mês, duzentos reais. Parece troco de pão, né? Só que o detalhe não tá nos duzentos reais de hoje.",
+      "data": {
+        "label": "Gasto mensal com aplicativo",
+        "from": 0,
+        "to": 200,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "R$ 50 todo fim de semana",
+        "badge": "No mês"
+      }
+    },
+    {
+      "id": "cena-4-chart-projecao",
+      "template": "lineChart",
+      "narration": "Se ele guardasse essa quantia todo mês com juros de dez por cento ao ano, em cinco anos acumularia quase quinze mil e quinhentos reais. Sim, quinze mil reais de patrimônio!",
+      "data": {
+        "title": "R$ 200/mês investidos (10% a.a.)",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Patrimônio",
+            "color": "green",
+            "values": [
+              2500,
+              5300,
+              8400,
+              11800,
+              15500
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de aportes mensais"
+      }
+    },
+    {
+      "id": "cena-5-bars-origem",
+      "template": "bars",
+      "narration": "Doze mil saíram do bolso dele, e mais de três mil vieram só de rendimento. O custo real daquela pizza foi abrir mão de uma viagem ou da paz de ter uma reserva de emergência pronta.",
+      "data": {
+        "title": "Divisão do valor após 5 anos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Total investido",
+            "value": 12000,
+            "color": "gold"
+          },
+          {
+            "label": "Juros recebidos",
+            "value": 3500,
+            "color": "green"
+          }
+        ],
+        "caption": "Cálculo ilustrativo em 60 meses"
+      }
+    },
+    {
+      "id": "cena-6-split-reflexao",
+      "template": "split",
+      "narration": "Precisa cortar todo o lazer? Claro que não! O segredo é sair do piloto automático. Gastar sabendo exatamente o que você tá trocando por aquele momento.",
+      "data": {
+        "left": {
+          "label": "Piloto Automático",
+          "icon": "warning",
+          "points": [
+            "Gasta sem pensar",
+            "Culpa depois",
+            "Futuro esquecido"
+          ]
+        },
+        "right": {
+          "label": "Gasto Consciente",
+          "icon": "safe",
+          "points": [
+            "Aproveita em paz",
+            "Tem prioridades",
+            "Futuro protegido"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-7-list-perguntas",
+      "template": "list",
+      "narration": "Antes da próxima compra por impulso, pergunte: do que estou abrindo mão hoje? Isso ainda vai importar daqui a um ano? Esse dinheiro traria mais paz investido?",
+      "data": {
+        "title": "Filtro anti-impulso",
+        "items": [
+          "Do que estou abrindo mão agora?",
+          "Isso ainda importa em 1 ano?",
+          "Traria mais paz investido?"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "Dinheiro é tempo de vida transformado em liberdade. Se isso te ajudou, se inscreve aí que toda semana tem mais. E comenta aqui: de qual gasto bobo você já consegue abrir mão?",
+      "data": {
+        "title": "Cada escolha\né uma renúncia",
+        "points": [
+          "Gaste com propósito",
+          "Valorize seu tempo",
+          "Construa o amanhã"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

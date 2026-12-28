@@ -1,0 +1,405 @@
+{
+  "id": "2026-12-28-custo-de-oportunidade-longo",
+  "formato": "longo",
+  "title": "O PREÇO ESCONDIDO em cada compra que você faz sem perceber",
+  "description": "Você já comprou algo achando que fez um ótimo negócio só porque a parcela cabia no orçamento? Existe um custo invisível que corrói o seu patrimônio silenciosamente e quase ninguém presta atenção: o custo de oportunidade. Entenda como funciona.",
+  "tags": [
+    "custo de oportunidade",
+    "educação financeira",
+    "mente de milhao",
+    "planejamento financeiro",
+    "gastos invisíveis",
+    "como economizar dinheiro",
+    "inteligência financeira"
+  ],
+  "targetDurationSeconds": 684,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Sabe aquele cafezinho de padaria que custa dez reais, ou aquela blusinha em três vezes sem juros que parece inocente? A gente foi ensinado a acreditar que uma compra custa só o valor que sai da nossa conta. Mas se eu te disser que o verdadeiro preço de tudo o que você compra nunca é o número impresso na etiqueta? Existe um custo invisível em absolutamente toda decisão do seu bolso. E enquanto você não enxergar esse detalhe, vai continuar com aquela sensação amarga de trabalhar muito o mês inteiro e nunca ver a sua conta bancária crescer de verdade.",
+      "data": {
+        "kicker": "O CUSTO INVISÍVEL",
+        "title": "O Preço Oculto das Compras",
+        "subtitle": "Por que gastar parece inofensivo mas custa o seu futuro"
+      }
+    },
+    {
+      "id": "cena-2-comparacao-etiqueta",
+      "template": "split",
+      "narration": "Pensa comigo por um instante. Toda vez que você passa o cartão, você não está trocando apenas o seu dinheiro por um produto ou serviço. Você está fazendo uma escolha forçada. Quando você gasta cem reais numa saída no sábado, esse mesmo dinheiro não pode pagar um curso, não pode abater uma dívida cara e nem começar a render juros pro seu futuro. No papel, parece simples, né? Só que o nosso cérebro adora nos enganar, focando apenas no prazer imediato do que a gente leva pra casa e ignorando completamente tudo aquilo que a gente deixou de conquistar lá na frente.",
+      "data": {
+        "left": {
+          "label": "O que você vê",
+          "icon": "coin",
+          "points": [
+            "Preço da etiqueta",
+            "Parcela que cabe no mês",
+            "Prazer imediato"
+          ]
+        },
+        "right": {
+          "label": "O que você perde",
+          "icon": "warning",
+          "points": [
+            "Rendimento futuro",
+            "Paz financeira",
+            "Liberdade de escolha"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3-caso-carlos",
+      "template": "bars",
+      "narration": "Pra entender o tamanho desse estrago na vida real, olha só a história do Carlos. O Carlos ganha quatro mil reais por mês, tem as contas básicas sob controle e resolveu trocar de carro. Ele achou uma parcela de oitocentos reais mensais que, na cabeça dele, cabia direitinho na renda. Afinal, sobravam ali uns trocados no final do mês, então por que não ter o conforto de um modelo mais novo? Ele só olhou pro boleto de oitocentos reais. Mas repara na conta inteira que chegou junto e que quase ninguém coloca na ponta do lápis.",
+      "data": {
+        "title": "Os custos reais do carro por mês",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Parcela do carro",
+            "value": 800,
+            "color": "white"
+          },
+          {
+            "label": "Seguro e IPVA",
+            "value": 350,
+            "color": "red"
+          },
+          {
+            "label": "Combustível extra",
+            "value": 350,
+            "color": "red"
+          }
+        ],
+        "caption": "O que parecia R$ 800 virou R$ 1.500 todo mês"
+      }
+    },
+    {
+      "id": "cena-4-impacto-anual",
+      "template": "counter",
+      "narration": "A parcela era de oitocentos reais, mas com a manutenção mais cara, o seguro obrigatório e o consumo maior, o custo real pulou pra mil e quinhentos reais por mês. O Carlos se apertou um pouco, cortou o cinema com os filhos, mas seguiu pagando certinho durante três anos inteiros. Só que aqui entra o choque. Enquanto ele achava que estava apenas pagando pelo transporte dele, cinquenta e quatro mil reais sumiram da vida dele em trinta e seis meses. E se esse valor tivesse tido outro destino?",
+      "data": {
+        "label": "Total gasto pelo Carlos em 3 anos",
+        "from": 0,
+        "to": 54000,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Soma de 36 meses gastando R$ 1.500 no carro",
+        "badge": "36 MESES"
+      }
+    },
+    {
+      "id": "cena-5-custo-oportunidade-conceito",
+      "template": "list",
+      "narration": "Esse conceito que atropelou o Carlos tem nome na economia: custo de oportunidade. Custo de oportunidade nada mais é do que o valor daquilo que você abre mão quando toma uma decisão. O custo do carro não foi apenas cinquenta e quatro mil reais. O verdadeiro custo foi a segurança de uma reserva de emergência que ele não montou, a reforma da casa própria que ficou travada e a tranquilidade que ele perdeu tendo que fazer hora extra pra cobrir o buraco no orçamento no final do mês.",
+      "data": {
+        "title": "O que o Carlos sacrificou sem perceber",
+        "items": [
+          "Reserva de emergência inexistente",
+          "Reforma da casa da família adiada",
+          "Noites de sono perdidas fazendo hora extra",
+          "Zero rendimento investido pro futuro"
+        ]
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-aberto",
+      "template": "split",
+      "narration": "Agora me responde com sinceridade: quantas vezes você já disse que não sobra dinheiro pra guardar ou investir, enquanto compromete centenas de reais com coisas que te dão alegria por cinco minutos e dor de cabeça por cinco anos? Só que existe uma pergunta mágica, uma regrinha mental de dois passos que pouca gente conhece, mas que muda completamente essa conta antes de você passar o cartão de crédito. E no próximo bloco eu vou te mostrar essa conta exata no detalhe, pra você nunca mais ser passado pra trás pelo próprio impulso.",
+      "data": {
+        "left": {
+          "label": "O Erro Comum",
+          "icon": "warning",
+          "points": [
+            "Focar só na parcela",
+            "Achar que é barato",
+            "Decidir por impulso"
+          ]
+        },
+        "right": {
+          "label": "A Regra Mental",
+          "icon": "growth",
+          "points": [
+            "Calcular o custo real",
+            "Comparar caminhos",
+            "Revelada a seguir"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-01-conta-real",
+      "template": "split",
+      "narration": "Vamos colocar a conta do Carlos no papel pra você ver a mágica ao contrário acontecendo. Lembra que ele passou a gastar mil e duzentos reais a mais todo mês por causa daquele carro? Se ele não tivesse assumido essa despesa, esse mesmo dinheiro estaria livre. Em um ano, estamos falando de catorze mil e quatrocentos reais. Em cinco anos, que foi o prazo do financiamento, são setenta e dois mil reais que saíram do bolso dele só de valor direto, sem contar o que esse dinheiro renderia se ficasse quietinho trabalhando pra ele.",
+      "data": {
+        "left": {
+          "label": "Com o Carro Novo",
+          "icon": "warning",
+          "points": [
+            "Parcela de R$ 800",
+            "Seguro e manutenção: R$ 400",
+            "Total: R$ 1.200 todo mês",
+            "Carro desvalorizando"
+          ]
+        },
+        "right": {
+          "label": "Se Tivesse Esperado",
+          "icon": "safe",
+          "points": [
+            "Zero dívidas extras",
+            "R$ 1.200 livres no mês",
+            "R$ 72.000 em 5 anos",
+            "Paz e tranquilidade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-02-grafico-acumulo",
+      "template": "bars",
+      "narration": "Olha essa comparação na tela. O valor que você entrega na empolgação não é apenas aquela parcelinha que cabe no orçamento. É o patrimônio do seu futuro que está sendo fatiado e entregue de bandeja. Enquanto o carro vai perdendo valor ano após ano, os setenta e dois mil reais guardados poderiam ser a entrada do apartamento do Carlos, ou a sonhada reserva de emergência pra ele nunca mais perder o sono com medo de ser demitido. Percebe a troca injusta que ele fez sem se dar conta?",
+      "data": {
+        "title": "Impacto acumulado de R$ 1.200 ao mês",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "1 ano",
+            "value": 14400,
+            "color": "white"
+          },
+          {
+            "label": "3 anos",
+            "value": 43200,
+            "color": "gold"
+          },
+          {
+            "label": "5 anos",
+            "value": 72000,
+            "color": "green"
+          }
+        ],
+        "caption": "Valores ilustrativos apenas da soma do dinheiro poupado, sem juros."
+      }
+    },
+    {
+      "id": "cena-03-gastos-cotidiano",
+      "template": "split",
+      "narration": "Aí você pode pensar: ah, mas eu não vou financiar um carro de luxo, então estou a salvo. E é aí que mora o perigo! O custo de oportunidade não ataca só nas grandes decisões. Ele é mestre em sangrar o seu bolso naqueles gastos pequenininhos que você nem anota. Pensa comigo: pedir comida por aplicativo três vezes na semana, gastando em média cinquenta reais por pedido, dá cento e cinquenta reais na semana. No final do mês, são seiscentos reais que evaporaram do seu saldo sem você nem sentir o gosto direito.",
+      "data": {
+        "left": {
+          "label": "Delivery 3x na",
+          "icon": "coin",
+          "points": [
+            "R$ 50 por pedido",
+            "R$ 150 por semana",
+            "R$ 600 por mês",
+            "Gasto invisível na rotina"
+          ]
+        },
+        "right": {
+          "label": "Outras possibilidade",
+          "icon": "growth",
+          "points": [
+            "Comida caseira planejada",
+            "Curso de especialização",
+            "Reserva de emergência",
+            "Viagem no fim do ano"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-04-contador-delivery",
+      "template": "counter",
+      "narration": "Agora segura essa conta no ano. Seiscentos reais por mês viram nada menos do que sete mil e duzentos reais no final de doze meses. Dá uma olhada nesse número subindo na tela. Sete mil e duzentos reais! Com esse valor, você faria uma baita viagem de férias com a família, pagaria a matrícula da faculdade ou montaria uma segurança financeira que a maioria dos brasileiros nunca conseguiu ter. Você não deixou de viajar porque ganha pouco, mas sim porque comeu a sua viagem em lanches no sofá.",
+      "data": {
+        "label": "Custo anual de R$ 600 mensais em delivery",
+        "from": 0,
+        "to": 7200,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "O custo de oportunidade de escolhas automáticas ao longo de um ano.",
+        "badge": "12 meses"
+      }
+    },
+    {
+      "id": "cena-05-grafico-tempo",
+      "template": "lineChart",
+      "narration": "E quando a gente coloca o fator tempo na mesa, a diferença entre quem entende isso e quem ignora vira um abismo. Se você pega esses mesmos seiscentos reais e simplesmente protege esse dinheiro em aplicações conservadoras simples que acompanham o rendimento básico, ao longo dos anos a curva se descola completamente. De um lado, a pessoa que gastou tudo acumulou gavetas cheias de embalagens vazias e zero reais na conta. Do outro, quem fez escolhas conscientes construiu liberdade e poder de escolha.",
+      "data": {
+        "title": "Guardar R$ 600 ao mês ao longo dos anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Dinheiro acumulado",
+            "color": "green",
+            "values": [
+              7200,
+              14400,
+              21600,
+              28800,
+              36000
+            ]
+          },
+          {
+            "label": "Se for gasto todo mês",
+            "color": "red",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa de soma simples de capital acumulado."
+      }
+    },
+    {
+      "id": "cena-06-revelacao-regra",
+      "template": "list",
+      "narration": "E agora sim, lembra daquela pergunta mágica de dois passos que eu te prometi lá no começo? Ela serve pra desarmar essa armadilha na hora exata da compra. Passo número um: calcule o preço em horas de vida. Se você ganha vinte reais por hora trabalhada, um tênis de quatrocentos reais custa vinte horas inteiras de suor. Passo número dois: faça a pergunta do OU. Eu prefiro esse tênis OU fazer aquela viagem no final do ano? Essa simples troca mental tira você do piloto automático na hora.",
+      "data": {
+        "title": "A Regrinha Mental de 2 Passos",
+        "items": [
+          "1. Converta o valor em horas reais de trabalho",
+          "2. Faça o teste do OU contra seu maior sonho",
+          "3. Pare por 5 minutos antes de passar o cartão",
+          "4. Escolha com clareza o que realmente importa"
+        ]
+      }
+    },
+    {
+      "id": "erros-mais-comuns",
+      "template": "split",
+      "narration": "Mas olha só: depois de entender isso, muita gente cai em dois erros bem perigosos. O primeiro é o radicalismo maluco de virar um pão-duro insuportável e nunca mais tomar um café com os amigos ou pedir uma pizza. Não é nada disso! O segundo erro, que é o oposto, é continuar cego pras microcompras do dia a dia, achando que dez reais aqui e quinze ali não fazem diferença nenhuma na sua conta bancária.",
+      "data": {
+        "left": {
+          "label": "Erro 1: Radicalismo",
+          "icon": "warning",
+          "points": [
+            "Cortar todo o lazer",
+            "Virar refém da economia",
+            "Desistir no meio do caminho"
+          ]
+        },
+        "right": {
+          "label": "Erro 2: Cegueira",
+          "icon": "coin",
+          "points": [
+            "Ignorar os pequenos valores",
+            "Achar que R$ 10 não pesam",
+            "Vazar dinheiro sem perceber"
+          ]
+        }
+      }
+    },
+    {
+      "id": "erro-parcelamento",
+      "template": "counter",
+      "narration": "E aí vem o erro mais caro de todos: o vício da parcela infinita. A pessoa pensa que se a prestação cabe no limite do cartão, então tá tudo bem. Só que quando soma tudo, quase metade do salário do mês seguinte já foi gasta antes de pingar na conta. Na prática, você vira refém das próprias contas. Olha esse número na tela: ter trinta ou quarenta por cento da renda presa em parcelas tira totalmente a sua paz e a sua liberdade.",
+      "data": {
+        "label": "Renda presa em parcelas do cartão",
+        "from": 0,
+        "to": 40,
+        "suffix": "%",
+        "trend": "up",
+        "badge": "Alerta",
+        "caption": "Quase metade do seu ganho trabalhando para o passado"
+      }
+    },
+    {
+      "id": "plano-pratico",
+      "template": "list",
+      "narration": "Pra você nunca mais cair nessa armadilha, anota esse plano simples em três passos. O primeiro é fazer uma pausa de vinte e quatro horas antes de qualquer compra por impulso. O segundo é converter o preço em horas do seu trabalho: calcule quanto da sua vida aquilo vai custar de verdade. E o terceiro passo é criar uma lista clara com as suas prioridades, pra saber exatamente o que você quer conquistar nos próximos anos.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Pausa de 24 horas antes de comprar",
+          "2. Converter o preço em horas trabalhadas",
+          "3. Definir suas verdadeiras prioridades"
+        ]
+      }
+    },
+    {
+      "id": "impacto-acumulado",
+      "template": "lineChart",
+      "narration": "Agora repara no que acontece quando você troca o gasto automático pela escolha consciente. Se você redirecionar duzentos reais por mês, cortando bobeiras que nem fazem falta, olha a curva que se forma em cinco anos. Em sessenta meses, quem gastou no impulso ficou com zero reais. Já quem aplicou o custo de oportunidade acumulou mais de quinze mil reais pra realizar sonhos de verdade, como fazer uma viagem inesquecível.",
+      "data": {
+        "title": "Redirecionando R$ 200 por Mês em 5 Anos",
+        "xLabels": [
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4",
+          "Ano 5"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Gasto no impulso",
+            "color": "red",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "label": "Escolha consciente",
+            "color": "green",
+            "values": [
+              2400,
+              5100,
+              8100,
+              11400,
+              15000
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa com aportes mensais de R$ 200"
+      }
+    },
+    {
+      "id": "resumo-do-video",
+      "template": "list",
+      "narration": "Resumindo o que vimos hoje: primeiro, seu dinheiro é limitado e seu tempo é valioso. Segundo, toda vez que você diz sim pra um impulso no presente, tá dizendo não pra sua segurança no futuro. E terceiro, você não precisa parar de viver, só precisa assumir o controle e decidir pra onde quer que seu dinheiro vá, sem deixar o piloto automático mandar no seu bolso.",
+      "data": {
+        "title": "Resumo Para Levar Para a Vida",
+        "items": [
+          "Toda escolha tem uma renúncia embutida",
+          "Dizer sim pro impulso é dizer não pro futuro",
+          "Você decide pra onde o seu dinheiro vai"
+        ]
+      }
+    },
+    {
+      "id": "fechamento-comentarios",
+      "template": "outro",
+      "narration": "Pensa com calma nisso antes da sua próxima compra. E agora me conta nos comentários: qual foi a última coisa que você comprou no impulso e depois se arrependeu quando viu o dinheiro indo embora? Comenta aí embaixo! E se essa conversa abriu os seus olhos, se inscreve no canal que toda semana tem conteúdo novo pra te ajudar a cuidar melhor do seu dinheiro.",
+      "data": {
+        "title": "O valor do dinheiro\nestá nas suas escolhas",
+        "points": [
+          "Assuma o controle dos seus impulsos",
+          "Construa o futuro que você merece"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

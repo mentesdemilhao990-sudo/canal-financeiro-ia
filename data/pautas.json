@@ -1000,6 +1000,22 @@
         "Receber ALUGUEL todo mês sem ter IMÓVEL: a verdade que escondem"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-28",
+      "tema": "custo-de-oportunidade",
+      "nome": "Custo de oportunidade",
+      "pontos": 0,
+      "manchetes": [],
+      "episodios": [
+        "2026-12-28-custo-de-oportunidade-longo",
+        "2026-12-28-custo-de-oportunidade-short"
+      ],
+      "titulos": [
+        "O PREÇO ESCONDIDO em cada compra que você faz sem perceber",
+        "O que você PERDE toda vez que passa o CARTÃO"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

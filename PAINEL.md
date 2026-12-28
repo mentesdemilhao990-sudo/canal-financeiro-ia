@@ -1,13 +1,13 @@
 # 📊 Painel · Mente de Milhão
 
-_Atualizado em 28/12/2026, 08:49 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
+_Atualizado em 28/12/2026, 17:29 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
 
 ## Chaves de segurança
 
 | O quê | Situação |
 | --- | --- |
 | Credenciais do YouTube (Secrets) | ✅ configuradas |
-| envia vídeos ao YouTube (sempre como privados) | ⚪ desligado (`YOUTUBE_PUBLICACAO`) |
+| envia vídeos ao YouTube (sempre como privados) | 🟢 **ligado** |
 | envia as respostas que você aprovou | ⚪ desligado (`YOUTUBE_RESPOSTAS`) |
 | responde sozinho só comentários simples (elogios curtos) | ⚪ desligado (`YOUTUBE_RESPOSTA_AUTOMATICA`) |
 
@@ -116,6 +116,8 @@ Com tudo desligado, os workflows só **simulam**: nada é enviado nem respondido
 | `2026-12-26-fgts-short` | sem data: só envio manual |
 | `2026-12-27-fundos-imobiliarios-longo` | sem data: só envio manual |
 | `2026-12-27-fundos-imobiliarios-short` | sem data: só envio manual |
+| `2026-12-28-custo-de-oportunidade-longo` | sem data: só envio manual |
+| `2026-12-28-custo-de-oportunidade-short` | sem data: só envio manual |
 | `exemplo-estilo-novo-13-salario` | sem data: só envio manual |
 
 ## Comentários
