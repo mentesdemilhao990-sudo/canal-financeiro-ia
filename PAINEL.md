@@ -1,6 +1,6 @@
 # 📊 Painel · Mente de Milhão
 
-_Atualizado em 29/12/2026, 14:23 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
+_Atualizado em 29/12/2026, 15:07 (Brasília). Este arquivo é gerado sozinho: não edite à mão._
 
 ## Chaves de segurança
 
@@ -118,6 +118,8 @@ Com tudo desligado, os workflows só **simulam**: nada é enviado nem respondido
 | `2026-12-27-fundos-imobiliarios-short` | sem data: só envio manual |
 | `2026-12-28-custo-de-oportunidade-longo` | sem data: só envio manual |
 | `2026-12-28-custo-de-oportunidade-short` | sem data: só envio manual |
+| `2026-12-29-cartao-de-credito-longo` | sem data: só envio manual |
+| `2026-12-29-cartao-de-credito-short` | sem data: só envio manual |
 | `exemplo-estilo-novo-13-salario` | sem data: só envio manual |
 
 ## Comentários

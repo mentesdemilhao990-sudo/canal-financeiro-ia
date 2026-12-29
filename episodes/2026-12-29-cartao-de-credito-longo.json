@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-29-cartao-de-credito-longo",
+  "formato": "longo",
+  "title": "Como USAR o CARTÃO a FAVOR e FUGIR do ROTATIVO",
+  "description": "Saiba como usar seu cartão de crédito a favor e evitar juros exorbitantes. Descubra quais são os erros mais comuns que te fazem cair no rotativo. #CartãoDeCrédito #Juros #Rotativo",
+  "tags": [
+    "cartão de crédito",
+    "rotativo",
+    "juros",
+    "finanças pessoais",
+    "educação financeira",
+    "dicas",
+    "gastos",
+    "dívidas"
+  ],
+  "targetDurationSeconds": 565,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Ela está sempre comprando com cartão. E isso custa caro demais! Sabe por quê? Vem ver agora mesmo e descubra o segredo do seu dinheiro ficar no vermelho. Como sair das DÍVIDAS em doze meses ganhando pouco - Mente de Milhão.",
+      "data": {
+        "kicker": "Sabe por quê?",
+        "title": "Como sair das DÍVIDAS em 12 meses ganhando pouco",
+        "subtitle": "Entenda o segredo do seu dinheiro ficar no vermelho"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "E aí vem a parte que ninguém te conta. Ana é como milhões de brasileiros: gasta mais do que ganha, e usa o cartão para cobrir as contas. Com o salário de três mil, ela paga um aluguel de um real. quinhentos, internet de duzentos reais e alimentação de seiscentos reais. Ela usa o cartão pra todo resto: luz, água, supermercado, combustível. E a conta do cartão chega na metade do salário!",
+      "data": {
+        "left": {
+          "label": "Salário",
+          "points": [
+            "R$ 3.000"
+          ]
+        },
+        "right": {
+          "label": "Despesas",
+          "points": [
+            "Aluguel: R$ 1.500",
+            "Internet: R$ 200",
+            "Alimentação: R$ 600",
+            "Cartão restante: R$ 700"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "Agora, veja o que acontece se ela não pagar a fatura no prazo. trezentos e cinquenta reais é o valor do juros do rotativo. E isso significa. um real. trezentos e cinquenta em despesas! Só pra cobrir uma conta de setecentos reais. Sabe por quê? Porque a taxa de rotativo pode chegar aos duzentos e quarenta por cento ao ano. Imagine só!",
+      "data": {
+        "label": "Juros do Rotativo",
+        "from": 350,
+        "to": 1350,
+        "prefix": "R$ ",
+        "suffix": "",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Isso mesmo, R$ 240% ao ano! É o preço que você paga por atrasar.",
+        "badge": "Absurdo!"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "E veja como isso se torna uma bola de neve. No primeiro mês, ela paga trezentos e cinquenta reais em juros. No segundo mês, esse valor sobe para setecentos reais e assim por diante. Isso sem contar as novas compras no cartão! Parece pouco, né? E aí vem a parte que ninguém te conta: o rotativo é o maior vilão das finanças pessoais!",
+      "data": {
+        "title": "Bola de Neve dos Juros do Rotativo",
+        "xLabels": [
+          "1º mês",
+          "2º mês",
+          "3º mês",
+          "4º mês"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Juros",
+            "values": [
+              350,
+              700,
+              1050,
+              1400
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "Isso mesmo, R$ 240% ao ano! É o preço que você paga por atrasar."
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "E o terceiro erro é o mais caro de todos. Se Ana não pagar as faturas no prazo, ela fica presa nesse ciclo. O cartão serve para facilitar suas compras? Não! Serve para te fazer endividar e perder dinheiro sem ver o fim dele! E aí vem a pergunta: você faria isso?",
+      "data": {
+        "title": "Erros mais caros do cartão de crédito",
+        "valuePrefix": "",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Não pagar fatura no praz",
+            "value": 240,
+            "color": "red"
+          },
+          {
+            "label": "Ficar no rotativo",
+            "value": 500,
+            "color": "gold"
+          },
+          {
+            "label": "Pagar juros exorbitantes",
+            "value": 1000,
+            "color": "white"
+          }
+        ],
+        "caption": "E o terceiro erro é o mais caro de todos."
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Agora que você sabe os erros, vamos ver como usar o cartão a favor. Planeje suas compras: só compre o necessário e o essencial. Pague sempre no prazo: isso te ajuda a não cair na armadilha do rotativo. Compare taxas: busque o cartão com a menor taxa de juros. Use cashback ou benefícios: ganhe dinheiro de volta nas suas compras.",
+      "data": {
+        "title": "Como usar o cartão a favor",
+        "items": [
+          "Planeje suas compras: só compre o necessário e o\n ",
+          "essencial.",
+          "Pague sempre no prazo: isso te ajuda a não cair na",
+          "armadilha do rotativo.",
+          "Compare taxas: busque o cartão com a menor taxa de"
+        ]
+      }
+    },
+    {
+      "id": "passo-mentalidade",
+      "template": "split",
+      "narration": "Mas na prática, como é que você faz isso sem se enrolar? O primeiro passo é mudar a chave na sua cabeça. O cartão não é uma extensão do seu salário, é apenas um meio de pagamento. Quando você passa o cartão, você não está gastando o dinheiro do banco, você está antecipando o seu próprio dinheiro do mês que vem. Quem usa o cartão a favor trata cada compra no crédito exatamente como se fosse no débito. Se você não tem o dinheiro na conta hoje para comprar uma camisa de cem reais à vista, você simplesmente não passa no crédito. Parece óbvio, né? Mas é aqui que noventa por cento das pessoas se perdem.",
+      "data": {
+        "left": {
+          "label": "Cartão como Vilão",
+          "icon": "warning",
+          "points": [
+            "Usar como renda extra",
+            "Parcelar sem controle",
+            "Pagar apenas o mínimo"
+          ]
+        },
+        "right": {
+          "label": "Cartão como Aliado",
+          "icon": "growth",
+          "points": [
+            "Apenas meio de pagamento",
+            "Comprar só com saldo real",
+            "Pagar 100% da fatura em dia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "data-fechamento",
+      "template": "bars",
+      "narration": "O segundo passo é dominar o calendário. Muita gente confunde o dia do vencimento com o melhor dia de compra. Dá uma olhada nisso. Se a sua fatura vence no dia dez, ela costuma fechar cerca de sete a dez dias antes, por volta do dia primeiro. Qualquer compra feita logo após o fechamento só vai ser paga na fatura seguinte, ou seja, até quarenta dias depois. Pensa comigo: enquanto esse dinheiro não sai da sua conta, ele pode ficar rendendo numa conta digital segura. Em vez de entregar o dinheiro na hora pro lojista, você ganha tempo e rentabilidade a seu favor.",
+      "data": {
+        "title": "Tempo para o dinheiro sair do bolso",
+        "valueSuffix": " dias",
+        "items": [
+          {
+            "label": "Débito à vista",
+            "value": 0,
+            "color": "red"
+          },
+          {
+            "label": "Crédito comum",
+            "value": 15,
+            "color": "gold"
+          },
+          {
+            "label": "Melhor dia de compra",
+            "value": 40,
+            "color": "green"
+          }
+        ],
+        "caption": "Prazo ganho para manter seu dinheiro rendendo na conta"
+      }
+    },
+    {
+      "id": "rendimento-espera",
+      "template": "counter",
+      "narration": "Vamos colocar números nisso pra você ver que não é conversa fiada. Imagina que a Ana gasta dois mil reais por mês em despesas básicas, como mercado e combustível. Se ela pagar no débito, o dinheiro some na hora. Mas se ela concentrar tudo no crédito pro melhor dia e deixar esses dois mil reais rendendo cem por cento do CDI, no final de um ano ela acumulou mais de duzentos reais só deixando o dinheiro parado até a fatura vencer. Parece pouco? Mas me diz: você prefere duzentos reais no seu bolso ou no bolso do banco? É dinheiro de graça apenas por usar a inteligência.",
+      "data": {
+        "label": "Ganho anual estimado deixando despesas renderem",
+        "from": 0,
+        "to": 220,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Exemplo com R$ 2.000 mensais a 100% do CDI no prazo",
+        "badge": "+ R$ 220"
+      }
+    },
+    {
+      "id": "perigo-rotativo-grafico",
+      "template": "lineChart",
+      "narration": "Agora, olha o outro lado da moeda e o motivo de nunca, jamais, pagar o mínimo da fatura. Se a Ana tiver uma fatura de mil reais e decidir pagar só o mínimo de cento e cinquenta reais, ela entra direto no crédito rotativo. O rotativo do cartão tem uma das taxas mais altas do Brasil, passando de quatrocentos por cento ao ano. Em apenas seis meses rolando essa dívida, aqueles oitocentos e cinquenta reais que sobraram viram mais de dois mil reais. Você vira refém de uma bola de neve que cresce todo santo dia sem você perceber.",
+      "data": {
+        "title": "Evolução de dívida de R$ 850 no rotativo",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Dívida acumulada com juros",
+            "color": "red",
+            "values": [
+              850,
+              1020,
+              1224,
+              1468,
+              1762,
+              2114
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa com juros médios do rotativo"
+      }
+    },
+    {
+      "id": "revelacao-curiosidade",
+      "template": "list",
+      "narration": "Lembra daquela curiosidade que ficou no ar na primeira parte do vídeo, sobre qual é o erro mais caro de todos? A resposta não é apenas esquecer de pagar. O erro fatal que os bancos adoram é você aceitar o limite automático além da sua renda. O banco te dá um limite de cinco mil reais quando você ganha dois mil. Eles fazem isso de propósito pra você perder a noção e cair no rotativo. Pra dominar o cartão de vez, a regra de ouro é travar o seu limite no aplicativo em no máximo cinquenta por cento do que você ganha no mês.",
+      "data": {
+        "title": "Blindagem contra armadilhas do cartão",
+        "items": [
+          "Trave o limite em até 50% da sua renda real",
+          "Desative a opção de aumento automático no app",
+          "Nunca pague o mínimo: quite sempre o valor total"
+        ]
+      }
+    },
+    {
+      "id": "erro-maior",
+      "template": "list",
+      "narration": "E o terceiro erro é o mais caro de todos. Se Ana não pagar as faturas no prazo, ela fica presa no rotativo, pagando juros a tope. Mas qual é esse erro que custa mais? Lembra daquela curiosidade que ficou no ar na primeira parte do vídeo, sobre qual é o erro mais caro de todos?",
+      "data": {
+        "title": "O MAIOR ERRO com cartão",
+        "items": [
+          "E o terceiro erro",
+          "Descubra o verdadeiro assassino silencioso"
+        ]
+      }
+    },
+    {
+      "id": "erro-limite-automatico",
+      "template": "split",
+      "narration": "A resposta não é apenas esquecer de pagar. O erro fatal que os bancos adoram é você aceitar o limite automático além da sua renda. Por exemplo, se Ana ganha dois mil reais por mês, um banco pode oferecer cinco mil reais no limite. Mas isso te faz perder a noção e cair no rotativo.",
+      "data": {
+        "left": {
+          "label": "Limite do banco",
+          "points": [
+            "cinco mil reais"
+          ]
+        },
+        "right": {
+          "label": "Renda de Ana",
+          "points": [
+            "dois mil reais por mês"
+          ]
+        }
+      }
+    },
+    {
+      "id": "plano-uso-cartao",
+      "template": "list",
+      "narration": "Agora que você sabe os erros, vamos ver como usar o cartão a favor. Planeje suas compras: primeiro passo, não ultrapasse seu limite de gastos. Segundo, domine o calendário de pagamentos para evitar o rotativo. Terceiro, faça pagamentos parciais se necessário. E quarto, sempre pague no prazo e na integralidade.",
+      "data": {
+        "title": "PLANO pra usar cartão a favor",
+        "items": [
+          "Não ultrapasse seu limite de gastos",
+          "Domine o calendário de pagamentos",
+          "Faça pagamentos parciais se necessário",
+          "Pague no prazo e na integralidade"
+        ]
+      }
+    },
+    {
+      "id": "planejando-compras",
+      "template": "counter",
+      "narration": "E o terceiro passo é planejar suas compras. Imagine que Ana gastou mil reais em uma viagem. Se ela não pagar, no primeiro mês, ela vai perder duzentos e cinquenta reais com juros. No segundo mês, isso se torna quinhentos reais. E no terceiro? Quatrocentos e sessenta reais de juros só por não pagar a fatura.",
+      "data": {
+        "label": "Juros nos 3 meses",
+        "from": 250,
+        "to": 460,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Pode parecer pouco, né? Mas esses juros se acumulam rapidamente.",
+        "badge": "ATENÇÃO"
+      }
+    },
+    {
+      "id": "dominando-calendario",
+      "template": "split",
+      "narration": "O segundo passo é dominar o calendário de pagamentos. Muita gente confunde o dia do vencimento com o melhor dia para pagar. O ideal é sempre antecipar o pagamento, assim você não paga juros. Por exemplo, se a fatura vence no vinte e cincoº dia útil, pague antes, na data seguinte.",
+      "data": {
+        "left": {
+          "label": "Dia do vencimento",
+          "points": [
+            "25º dia útil"
+          ]
+        },
+        "right": {
+          "label": "Melhor dia para ant伙",
+          "points": [
+            "24º ou 26º dia útil"
+          ]
+        }
+      }
+    },
+    {
+      "id": "travando-limite-cartao",
+      "template": "bars",
+      "narration": "A regra de ouro é travar o seu limite no aplicativo em no máximo cinquenta por cento do que você ganha no mês. Assim, Ana limita o cartão a mil reais, que é cinquenta por cento da sua renda. Isso evita que ela cai na tentação de usar mais do que pode pagar e paga juros exorbitantes.",
+      "data": {
+        "title": "Trava seu limite no aplicativo",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "50%",
+            "value": 1000,
+            "color": "red"
+          },
+          {
+            "label": "200%",
+            "value": 4000,
+            "color": "green"
+          }
+        ],
+        "caption": "Mantenha o controle sobre suas compras."
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "list",
+      "narration": "Resumindo: planeje suas compras, domine o calendário de pagamentos e sempre pague no prazo. A regra de ouro é travar seu limite no aplicativo em no máximo cinquenta por cento do que você ganha no mês. Com essas dicas, você pode usar o cartão a favor sem cair no rotativo.",
+      "data": {
+        "title": "FIM",
+        "items": [
+          "Resumindo",
+          "Use seu cartão a favor"
+        ]
+      }
+    },
+    {
+      "id": "pergunta-comentarios",
+      "template": "outro",
+      "narration": "Comenta aí: você faria essas mudanças? Se isso te ajudou, se inscreve que toda semana tem mais dicas para o seu bolso. E não esqueça de ativar o sininho, pra não perder nenhum vídeo novo do Mente de Milhão. Tá ligado?",
+      "data": {
+        "title": "Comenta aí: você faria essas mudanças?",
+        "points": [
+          "Toda semana tem mais dicas"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

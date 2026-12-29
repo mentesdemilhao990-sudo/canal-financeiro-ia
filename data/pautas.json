@@ -1016,6 +1016,24 @@
         "O que você PERDE toda vez que passa o CARTÃO"
       ],
       "modelo": "gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-29",
+      "tema": "cartao-de-credito",
+      "nome": "Cartão de crédito",
+      "pontos": 3,
+      "manchetes": [
+        "Como saber se você vai conseguir seu primeiro cartão de crédito - bra1.com.br"
+      ],
+      "episodios": [
+        "2026-12-29-cartao-de-credito-longo",
+        "2026-12-29-cartao-de-credito-short"
+      ],
+      "titulos": [
+        "Como USAR o CARTÃO a FAVOR e FUGIR do ROTATIVO",
+        "Como dominar o CARTÃO e fugir da BOLA de neve"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }

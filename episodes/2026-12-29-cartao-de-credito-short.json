@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-29-cartao-de-credito-short",
+  "formato": "short",
+  "title": "Como dominar o CARTÃO e fugir da BOLA de neve",
+  "description": "Entenda por que pagar o mínimo do cartão de crédito é a armadilha mais perigosa do seu orçamento e aprenda a virar o jogo usando o cartão a seu favor, sem pagar um centavo de juros.",
+  "tags": [
+    "cartao de credito",
+    "rotativo",
+    "dividas",
+    "educacao financeira",
+    "financas pessoais",
+    "mente de milhao",
+    "juros"
+  ],
+  "targetDurationSeconds": 116,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Sabe aquela opção tentadora de pagar só o valor mínimo da fatura quando a grana aperta? É exatamente aí que o banco quer que você caia.",
+      "data": {
+        "kicker": "CUIDADO COM O CARTÃO",
+        "title": "A Armadilha do Mínimo",
+        "subtitle": "Por que o rotativo destrói o seu orçamento"
+      }
+    },
+    {
+      "id": "cena-2-exemplo",
+      "template": "bars",
+      "narration": "Pensa comigo no caso do Carlos. A fatura dele veio em mil reais, mas ele resolveu pagar só cem reais de mínimo e empurrar o resto pro mês seguinte.",
+      "data": {
+        "title": "Fatura de R$ 1.000 de Carlos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Mínimo pago",
+            "value": 100,
+            "color": "green"
+          },
+          {
+            "label": "Saldo pro rotativo",
+            "value": 900,
+            "color": "red"
+          }
+        ],
+        "caption": "R$ 900 entram no crédito rotativo"
+      }
+    },
+    {
+      "id": "cena-3-rotativo",
+      "template": "counter",
+      "narration": "O problema é que o crédito rotativo cobra os juros mais altos do mercado. Aqueles novecentos reais restantes começam a virar uma verdadeira bola de neve.",
+      "data": {
+        "label": "Juros do rotativo ao ano (exemplo)",
+        "from": 0,
+        "to": 440,
+        "suffix": "%",
+        "trend": "up",
+        "caption": "Uma das taxas mais caras do Brasil"
+      }
+    },
+    {
+      "id": "cena-4-grafico-divida",
+      "template": "lineChart",
+      "narration": "Olha só esse gráfico. Se ele deixar rolar, em doze meses uma dívida inicial de novecentos reais pode ultrapassar quatro mil reais em um piscar de olhos. É assustador, né?",
+      "data": {
+        "title": "Evolução da dívida de R$ 900",
+        "xLabels": [
+          "Mês 0",
+          "Mês 3",
+          "Mês 6",
+          "Mês 9",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Dívida com juros",
+            "color": "red",
+            "values": [
+              900,
+              1400,
+              2200,
+              3100,
+              4200
+            ]
+          }
+        ],
+        "caption": "Juros compostos trabalhando contra você"
+      }
+    },
+    {
+      "id": "cena-5-mentalidade",
+      "template": "split",
+      "narration": "Mas e se eu te contar que o cartão pode ser o seu maior aliado? O segredo tá em nunca usar o limite do cartão como se fosse uma extensão do seu salário.",
+      "data": {
+        "left": {
+          "label": "Jeito Errado",
+          "icon": "warning",
+          "points": [
+            "Achar que limite é renda",
+            "Pagar apenas o mínimo",
+            "Perder o controle total"
+          ]
+        },
+        "right": {
+          "label": "Jeito Certo",
+          "icon": "safe",
+          "points": [
+            "Pagar 100% da fatura",
+            "Aproveitar o prazo",
+            "Controle na ponta do lápis"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-regras",
+      "template": "list",
+      "narration": "Funciona assim: comprou, o dinheiro já sai da sua cabeça. Você só gasta no crédito o que tem guardado na conta pra pagar a fatura inteira no dia do vencimento.",
+      "data": {
+        "title": "A Regra de Ouro",
+        "items": [
+          "Só gaste o que já tem na conta",
+          "Nunca conte com renda futura",
+          "Acompanhe os gastos no aplicativo"
+        ]
+      }
+    },
+    {
+      "id": "cena-7-prazo",
+      "template": "split",
+      "narration": "E tem mais: se você compra logo depois que a fatura fecha, você ganha até quarenta dias pra pagar sem nenhum juro, mantendo seu dinheiro rendendo enquanto isso.",
+      "data": {
+        "left": {
+          "label": "Melhor Dia",
+          "icon": "growth",
+          "points": [
+            "Logo após o fechamento",
+            "Até 40 dias de prazo",
+            "Zero juros no período"
+          ]
+        },
+        "right": {
+          "label": "Seu Dinheiro",
+          "icon": "piggy",
+          "points": [
+            "Fica rendendo na conta",
+            "Paga na data certa",
+            "Sem sustos no bolso"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-8-meta-pagamento",
+      "template": "counter",
+      "narration": "Ou seja, o cartão te dá prazo, segurança e controle, desde que você pague sempre cem por cento da fatura, sem jamais aceitar o pagamento mínimo.",
+      "data": {
+        "label": "Fatura paga todo mês",
+        "from": 50,
+        "to": 100,
+        "suffix": "%",
+        "trend": "up",
+        "caption": "Sempre o valor integral, sem exceção"
+      }
+    },
+    {
+      "id": "cena-9-outro",
+      "template": "outro",
+      "narration": "Cartão é ferramenta de pagamento, não de empréstimo. Comenta aqui: você costuma pagar a fatura inteira todo mês? Se esse toque te ajudou, se inscreve no canal que toda semana tem mais.",
+      "data": {
+        "title": "Cartão é ferramenta,\nnão é empréstimo",
+        "points": [
+          "Fuja do pagamento mínimo",
+          "Coloque o prazo a seu favor"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
