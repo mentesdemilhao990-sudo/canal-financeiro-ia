@@ -1034,6 +1034,26 @@
         "Como dominar o CARTÃO e fugir da BOLA de neve"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2026-12-30",
+      "tema": "score-de-credito",
+      "nome": "Score de crédito",
+      "pontos": 5.3,
+      "manchetes": [
+        "M80 CEO on 90% decline in sticker revenue: \"It's true\"",
+        "M80 CEO Confirms CS2 Major Sticker Revenue Drop of 90%",
+        "5star eSports VS Lynn Vision live score and match stats"
+      ],
+      "episodios": [
+        "2026-12-30-score-de-credito-longo",
+        "2026-12-30-score-de-credito-short"
+      ],
+      "titulos": [
+        "Por que seu SCORE TRAVA mesmo sem ter NENHUMA dívida?",
+        "Como AUMENTAR seu SCORE sem cair em truques da internet"
+      ],
+      "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
     }
   ]
 }

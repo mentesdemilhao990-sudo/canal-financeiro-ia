@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-30-score-de-credito-short",
+  "formato": "short",
+  "title": "Como AUMENTAR seu SCORE sem cair em truques da internet",
+  "description": "Seu score de crédito vive baixo e você não sabe o motivo? Descubra o que realmente faz a sua pontuação subir no mercado e aprenda a construir crédito com hábitos simples.",
+  "tags": [
+    "score de crédito",
+    "aumentar score",
+    "educação financeira",
+    "finanças pessoais",
+    "limite de cartão",
+    "mente de milhão",
+    "dívidas"
+  ],
+  "targetDurationSeconds": 138,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-hook",
+      "template": "hook",
+      "narration": "Você já viu alguém cobrando dinheiro na internet pra aumentar a sua nota de crédito em vinte e quatro horas? Isso é puro golpe. O seu score é uma nota de zero a mil que mede a sua pontualidade com dinheiro, e não existe atalho mágico pra subir esse número.",
+      "data": {
+        "kicker": "CUIDADO COM GOLPES",
+        "title": "A VERDADE DO SCORE",
+        "subtitle": "Como funciona a sua pontuação real"
+      }
+    },
+    {
+      "id": "cena-2-counter",
+      "template": "counter",
+      "narration": "Pensa no caso do Carlos. Ele tinha quatrocentos e vinte pontos e não conseguia aprovar nem cartão básico. Depois de entender o que o sistema realmente avalia e ajustar os hábitos, em alguns meses ele chegou a setecentos e oitenta pontos.",
+      "data": {
+        "label": "Pontuação do Carlos",
+        "from": 420,
+        "to": 780,
+        "suffix": " pts",
+        "trend": "up",
+        "caption": "Evolução após organizar os hábitos diários"
+      }
+    },
+    {
+      "id": "cena-3-split",
+      "template": "split",
+      "narration": "Mas afinal, por que tanta gente sofre com isso? Porque a maioria foca no lugar errado. Colocar CPF na nota não sobe score, e pagar boleto adiantado não faz milagre. O que manda de verdade é consistência e histórico comprovado.",
+      "data": {
+        "left": {
+          "label": "Mito popular",
+          "icon": "warning",
+          "points": [
+            "Pagar taxa pra subir nota",
+            "Colocar CPF na nota fiscal",
+            "Pagar boleto dias antes"
+          ]
+        },
+        "right": {
+          "label": "O que conta",
+          "icon": "safe",
+          "points": [
+            "Contas no seu nome em dia",
+            "Cadastro Positivo ativo",
+            "Histórico de pagamentos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-bars",
+      "template": "bars",
+      "narration": "Olha como as empresas de crédito dividem essa conta no geral. Cerca de metade do seu score depende de pagar boletos na data certa.",
+      "data": {
+        "title": "Peso aproximado na pontuação",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pontualidade",
+            "value": 50,
+            "color": "green"
+          },
+          {
+            "label": "Consultas recentes",
+            "value": 30,
+            "color": "gold"
+          },
+          {
+            "label": "Tempo de histórico",
+            "value": 20,
+            "color": "white"
+          }
+        ],
+        "caption": "Estimativa dos birôs de crédito"
+      }
+    },
+    {
+      "id": "cena-5-split",
+      "template": "split",
+      "narration": "E aqui tá o maior erro que trava a vida de muita gente. Toda vez que você pede cinco cartões e três empréstimos no mesmo mês, o mercado acha que você tá desesperado por dinheiro. Cada recusa derruba seus pontos.",
+      "data": {
+        "left": {
+          "label": "Prejudica muito",
+          "icon": "warning",
+          "points": [
+            "Pedir vários cartões de uma vez",
+            "Atrasar boletos por dias",
+            "Deixar contas fora do seu nome"
+          ]
+        },
+        "right": {
+          "label": "Constrói crédito",
+          "icon": "growth",
+          "points": [
+            "Espaçar pedidos de crédito",
+            "Débito automático ligado",
+            "Contas fixas no seu CPF"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-linechart",
+      "template": "lineChart",
+      "narration": "Construir uma pontuação sólida não acontece da noite pro dia, mas é um processo constante. Se você mantém tudo organizado mês a mês, a recuperação vem de forma natural e sem precisar gastar um tostão a mais pra isso.",
+      "data": {
+        "title": "Evolução da nota ao longo do tempo",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valueSuffix": " pts",
+        "series": [
+          {
+            "label": "Pontuação",
+            "color": "green",
+            "values": [
+              420,
+              480,
+              560,
+              640,
+              710,
+              780
+            ]
+          }
+        ],
+        "caption": "Resultado de disciplina nos pagamentos"
+      }
+    },
+    {
+      "id": "cena-7-list",
+      "template": "list",
+      "narration": "Quer começar a virar o jogo agora? Primeiro passo, ative o Cadastro Positivo de graça no site oficial. Segundo passo, coloque água, luz ou internet no seu nome pra gerar registro.",
+      "data": {
+        "title": "Plano prático em 3 passos",
+        "items": [
+          "1. Ative seu Cadastro Positivo",
+          "2. Centralize contas no seu nome",
+          "3. Dê uma pausa em pedidos de crédito"
+        ]
+      }
+    },
+    {
+      "id": "cena-8-outro",
+      "template": "outro",
+      "narration": "No fim das contas, crédito não se compra, se constrói com paciência e clareza. Me conta aqui nos comentários: quanto tá o seu score hoje? E se esse vídeo te ajudou, segue o canal pra mais dicas práticas toda semana.",
+      "data": {
+        "title": "Crédito se constrói\ncom disciplina",
+        "points": [
+          "Fuja de promessas milagrosas",
+          "Pague rigorosamente em dia",
+          "Tenha paciência com o processo"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

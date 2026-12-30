@@ -1,0 +1,448 @@
+{
+  "id": "2026-12-30-score-de-credito-longo",
+  "formato": "longo",
+  "title": "Por que seu SCORE TRAVA mesmo sem ter NENHUMA dívida?",
+  "description": "Você paga suas contas rigorosamente em dia, não tem restrições no CPF, mas seu score de crédito continua baixo e o banco nega empréstimo ou cartão? Entenda como o algoritmo do score calcula seu risco e conheça a atitude comum que derruba sua pontuação.",
+  "tags": [
+    "score de credito",
+    "score baixo",
+    "como aumentar score",
+    "score travado",
+    "credito negado",
+    "financas pessoais",
+    "mente de milhao"
+  ],
+  "targetDurationSeconds": 662,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1-gancho",
+      "template": "hook",
+      "narration": "Você paga cada boleto rigorosamente antes do vencimento, nunca teve o nome sujo e tem certeza absoluta de que sua vida financeira está exemplar. Aí, você vai ao banco pedir um cartão ou financiar uma moto, e a resposta vem na lata: crédito negado. Como assim? Dá uma raiva inacreditável, né? A verdade é que milhões de brasileiros honestos estão caindo nessa mesma armadilha todos os dias, simplesmente porque ninguém explicou as regras do jogo do score de crédito.",
+      "data": {
+        "kicker": "O MISTÉRIO DO CRÉDITO",
+        "title": "Por que o banco te nega?",
+        "subtitle": "Você paga tudo em dia e mesmo assim o crédito é recusado"
+      }
+    },
+    {
+      "id": "cena-2-importancia",
+      "template": "counter",
+      "narration": "Muita gente acha que o score é só uma pontuação boba de zero a mil, mas ele decide o quanto você paga pela sua vida. Se a sua pontuação tá baixa, mesmo que aprovem alguma coisa, o juro que cobram de você vai ser o dobro ou o triplo de quem tem nota alta. Na prática, um score baixo faz você perder milhares de reais em juros sem nem perceber. É exatamente por isso que entender esse número virou uma questão de sobrevivência pro seu bolso hoje em dia.",
+      "data": {
+        "label": "Pontuação média com restrição de crédito",
+        "from": 800,
+        "to": 450,
+        "trend": "down",
+        "caption": "Score baixo gera juros mais caros e crédito recusado",
+        "badge": "Risco"
+      }
+    },
+    {
+      "id": "cena-3-ilusao-vs-realidade",
+      "template": "split",
+      "narration": "E olha só a maior ilusão de todas: as pessoas acreditam que score é um atestado de honestidade. Não é. Pro sistema financeiro, o score não mede o seu caráter, mede pura e simplesmente a probabilidade estatística de você atrasar uma conta nos próximos doze meses. Ou seja, você pode ser a pessoa mais correta do planeta, mas se os seus hábitos não geram os dados que os robôs do birô de crédito querem ver, pro banco você é considerado um risco invisível.",
+      "data": {
+        "left": {
+          "label": "O que você pensa",
+          "icon": "safe",
+          "points": [
+            "Atestado de honestidade",
+            "Pagar boletos no prazo",
+            "Nunca dever nada"
+          ]
+        },
+        "right": {
+          "label": "O que o banco vê",
+          "icon": "chart",
+          "points": [
+            "Cálculo estatístico de risco",
+            "Previsão para doze meses",
+            "Rastro de transações"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-caso-lucas",
+      "template": "bars",
+      "narration": "Pra você ver isso na prática, pensa no caso do Lucas. O Lucas ganha quatro mil reais por mês como autônomo, não deve nada pra ninguém e guarda quinhentos reais todo mês na poupança. Quando ele precisou financiar um carrinho usado de vinte mil reais, o gerente negou o crédito. O Lucas foi checar o aplicativo e viu que a pontuação dele tava travada em quatrocentos e vinte pontos, bem na faixa considerada de risco médio pra alto.",
+      "data": {
+        "title": "Faixas de pontuação no mercado",
+        "items": [
+          {
+            "label": "Lucas (Atual)",
+            "value": 420,
+            "color": "red"
+          },
+          {
+            "label": "Média Nacional",
+            "value": 550,
+            "color": "gold"
+          },
+          {
+            "label": "Crédito Saudável",
+            "value": 750,
+            "color": "green"
+          }
+        ],
+        "caption": "Renda comprovada de R$ 4.000, mas com pontuação travada"
+      }
+    },
+    {
+      "id": "cena-5-comportamento-lucas",
+      "template": "lineChart",
+      "narration": "O Lucas ficou indignado, e com razão: como alguém que nunca atrasou um único boleto tem uma nota tão baixa? O que ele não sabia é que o histórico positivo precisa de rastro. Como ele pagava tudo no dinheiro físico ou no débito pra não se endividar, o sistema simplesmente não tinha registro do comportamento dele. Pros birôs, o Lucas era como um fantasma: sem dívidas, mas também sem histórico nenhum de crédito pra avaliar.",
+      "data": {
+        "title": "Trajetória do score sem histórico ativo",
+        "xLabels": [
+          "Jan",
+          "Fev",
+          "Mar",
+          "Abr"
+        ],
+        "series": [
+          {
+            "label": "Score do Lucas",
+            "color": "red",
+            "values": [
+              450,
+              440,
+              430,
+              420
+            ]
+          }
+        ],
+        "caption": "Sem usar crédito no mercado, a pontuação não evolui"
+      }
+    },
+    {
+      "id": "cena-6-curiosidade-aberta",
+      "template": "list",
+      "narration": "Só que aí vem a pior parte, e esse é o grande mistério que derruba o score de quem tenta resolver a situação no desespero. Quando o Lucas viu a negativa, ele tomou uma atitude super comum que quase todo mundo faz na mesma hora. Ele achou que estava agindo certo, mas essa única escolha fez o score dele despencar mais cento e cinquenta pontos em questão de dias. E o que foi que ele fez? Você provavelmente já fez isso também, e eu vou te mostrar exatamente o que foi agora.",
+      "data": {
+        "title": "O efeito dominó que afunda o score",
+        "items": [
+          "Crédito negado de surpresa",
+          "Atitude desesperada no mesmo dia",
+          "Queda imediata de 150 pontos na pontuação"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-erro-lucas",
+      "template": "counter",
+      "narration": "O Lucas disparou pedidos de cartão e empréstimo em cinco bancos na mesma semana, achando que algum aprovaria. Só que no sistema de crédito, consultas seguidas acendem um alerta vermelho. Cada instituição que analisa seu CPF registra essa busca. Quando várias acontecem juntas, o algoritmo interpreta que você está desesperado por dinheiro. Resultado? A nota dele, que já estava travada em seiscentos e vinte pontos, caiu direto para quatrocentos e setenta. Ele perdeu cento e cinquenta pontos em dias.",
+      "data": {
+        "label": "Queda após pedidos seguidos de crédito",
+        "from": 620,
+        "to": 470,
+        "suffix": " pts",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Múltiplas consultas em poucos dias reduzem a pontuação",
+        "badge": "-150 pts"
+      }
+    },
+    {
+      "id": "cena-2-composicao-score",
+      "template": "bars",
+      "narration": "Muita gente acha que o score mede apenas honestidade, mas as empresas usam um cálculo puramente estatístico. Olha só como a conta é dividida na prática. O pagamento pontual de contas representa cerca de quarenta por cento da nota. O tempo do seu relacionamento com o crédito pesa outros vinte por cento. As consultas recentes ao seu CPF tiram quinze por cento, e o uso consciente dos limites leva o restante. Percebeu a lógica? Pagar tudo em dia é essencial, mas é só uma fatia do bolo.",
+      "data": {
+        "title": "O que realmente compõe seu score",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Pagamentos pontuais",
+            "value": 40,
+            "color": "green"
+          },
+          {
+            "label": "Tempo de crédito",
+            "value": 20,
+            "color": "gold"
+          },
+          {
+            "label": "Consultas de CPF",
+            "value": 15,
+            "color": "red"
+          },
+          {
+            "label": "Uso de limites",
+            "value": 25,
+            "color": "white"
+          }
+        ],
+        "caption": "Pesos médios adotados pelos principais birôs de análise"
+      }
+    },
+    {
+      "id": "cena-3-invisivel-vs-visivel",
+      "template": "split",
+      "narration": "E é aqui que a gente entende por que quem não deve nada continua com pontuação baixa. Para o sistema, existem dois perfis. De um lado, o consumidor invisível: aquela pessoa que paga tudo no Pix ou débito e não tem contas no próprio nome. Do outro lado, o consumidor visível: quem utiliza crédito no dia a dia e quita as faturas rigorosamente no prazo. Para quem vai te emprestar dinheiro, quem não movimenta crédito é uma incógnita completa, e na dúvida o risco percebido é alto.",
+      "data": {
+        "left": {
+          "label": "Perfil Invisível",
+          "icon": "warning",
+          "points": [
+            "Paga apenas no débito ou Pix",
+            "Não tem contas no próprio nome",
+            "Sem histórico para o algoritmo"
+          ]
+        },
+        "right": {
+          "label": "Perfil Visível",
+          "icon": "safe",
+          "points": [
+            "Usa crédito com controle",
+            "Contas de consumo no CPF",
+            "Histórico pontual registrado"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4-passos-praticos",
+      "template": "list",
+      "narration": "Para construir uma pontuação sólida sem cair em armadilhas, existem três hábitos fundamentais. Primeiro: confirmar se o seu Cadastro Positivo está ativo e com os dados em dia. Segundo: colocar contas de consumo essenciais, como água, luz ou internet, diretamente no seu CPF. E terceiro: concentrar pequenos gastos rotineiros no cartão de crédito, pagando a fatura sempre no valor integral até a data de vencimento. Nada de parcelar o rotativo ou pagar o mínimo.",
+      "data": {
+        "title": "3 passos para construir histórico real",
+        "items": [
+          "Ativar e atualizar o Cadastro Positivo",
+          "Colocar contas básicas de consumo no seu CPF",
+          "Usar o cartão de crédito e quitar em dia"
+        ]
+      }
+    },
+    {
+      "id": "cena-5-evolucao-meses",
+      "template": "lineChart",
+      "narration": "Quando você mantém esses hábitos mês após mês, os dados começam a jogar a seu favor. E olha como a pontuação reage na prática. Não existe mágica para subir duzentos pontos em dois dias; promessas desse tipo na internet são golpe. A evolução é gradual e consistente. No primeiro mês a nota mal se mexe, mas a partir do terceiro mês com histórico positivo consolidado, o cálculo reconhece sua pontualidade e a nota começa a subir de forma firme.",
+      "data": {
+        "title": "Evolução do score com hábitos regulares",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4",
+          "Mês 5",
+          "Mês 6"
+        ],
+        "valueSuffix": " pts",
+        "series": [
+          {
+            "label": "Pontuação média",
+            "color": "green",
+            "values": [
+              470,
+              485,
+              530,
+              610,
+              690,
+              750
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa de recuperação com uso correto de crédito"
+      }
+    },
+    {
+      "id": "cena-6-revelacao-misterio",
+      "template": "split",
+      "narration": "E agora respondendo ao mistério da parte um: por que o score do Lucas estava travado antes mesmo das consultas? Pelo motivo mais irônico possível: ele só usava dinheiro físico e Pix. Ele achava que fugir do cartão era o jeito mais inteligente de cuidar da vida financeira. Só que para os birôs de análise, quem não tem histórico de crédito ativo não gera confiança estatística. Para o algoritmo, o Lucas não era um mau pagador; ele era simplesmente um desconhecido.",
+      "data": {
+        "left": {
+          "label": "O Mito Popular",
+          "icon": "warning",
+          "points": [
+            "Nunca usar cartão de crédito",
+            "Achar que débito gera pontuação",
+            "Fugir de qualquer linha de crédito"
+          ]
+        },
+        "right": {
+          "label": "A Realidade do Score",
+          "icon": "growth",
+          "points": [
+            "O sistema precisa ver pontualidade",
+            "Sem movimentação, o risco é alto",
+            "Crédito bem usado constrói confiança"
+          ]
+        }
+      }
+    },
+    {
+      "id": "explicacao-do-score",
+      "template": "list",
+      "narration": "Sabe por quê seu score pode estar travado mesmo sem dívida? É hora de desvendar o maior segredo do crédito. E aí vem a parte que ninguém te conta: o score não mede apenas honestidade, mas hábitos e histórico. Olha só esse exemplo com o Lucas para entendermos melhor.",
+      "data": {
+        "title": "Score de crédito",
+        "items": [
+          "Só você",
+          "Entenda por que seu score pode estar travado mesmo"
+        ]
+      }
+    },
+    {
+      "id": "exemplo-lucas",
+      "template": "split",
+      "narration": "Imagina a Ana, que ganha três mil reais por mês. Agora pensa no Lucas. O Lucas ganha quatro mil reais por mês e sempre paga suas contas em dia. Mas ele tem um problema: seu score está travado. Ele achava que estava fazendo tudo certo, mas aí vem o mistério: como alguém com uma carteira limpa pode ter um score ruim?",
+      "data": {
+        "left": {
+          "label": "Lucas",
+          "points": [
+            "Paga boletos em dia",
+            "Sem nome sujo"
+          ]
+        },
+        "right": {
+          "label": "Score travado",
+          "points": [
+            "Problema inesperado",
+            "Mistério do score"
+          ]
+        }
+      }
+    },
+    {
+      "id": "resposta-misterio",
+      "template": "split",
+      "narration": "Parece pouco, né? Mas o segredo está aqui: o score não mede apenas honestidade. Ele depende de hábitos e histórico financeiro. E aí vem a parte que ninguém te conta: os birôs de análise usam dados para avaliar o risco. O Lucas só usava dinheiro físico e Pix, achando que era mais inteligente. Só que para eles, ele era simplesmente um desconhecido.",
+      "data": {
+        "left": {
+          "label": "Lucas",
+          "points": [
+            "Usa dinheiro físico e Pix",
+            "Acha que é mais inteligente"
+          ]
+        },
+        "right": {
+          "label": "Score travado",
+          "points": [
+            "Problema inesperado",
+            "Mistério do score"
+          ]
+        }
+      }
+    },
+    {
+      "id": "resposta-misterio-final",
+      "template": "counter",
+      "narration": "E a resposta ao mistério da parte um: por que o score do Lucas estava travado antes mesmo das consultas? Pelo motivo mais irônico possível: ele só usava dinheiro físico e Pix. Ele achava que fugir do cartão era o jeito mais inteligente de cuidar da vida financeira. Só que para os birôs de análise, quem não tem histórico de crédito ativo não gera confiança estatística. Para o algoritmo, o Lucas não era um mau pagador; ele era simplesmente um desconhecido.",
+      "data": {
+        "label": "Por que o score do Lucas estava travado?",
+        "from": 0,
+        "to": 150,
+        "prefix": "R$",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "E aí vem o segredo: para os birôs de análise, quem não tem histórico de crédito,",
+        "badge": "Desconhecí"
+      }
+    },
+    {
+      "id": "erros-comuns",
+      "template": "list",
+      "narration": "Então, qual é a lição? Existem três erros comuns que podem travar seu score mesmo sem dívida. O primeiro erro: não usar cartões nem empréstimos. O segundo erro: atrasar pagamentos por poucos dias. E o terceiro e mais caro de todos: ter um histórico irregular de crédito. Vamos ver cada um?",
+      "data": {
+        "title": "Erros comuns que podem travar seu score",
+        "items": [
+          "Não usar cartões nem empréstimos",
+          "Atrasar pagamentos por poucos dias",
+          "Ter um histórico irregular de crédito"
+        ]
+      }
+    },
+    {
+      "id": "plano-pratico",
+      "template": "lineChart",
+      "narration": "E agora, vamos a um plano prático. Imagina que você tem vinte mil reais no mês e quer construir um score sólido. Aqui está como fazer isso em quatro passos: primeiro, mantenha todos os pagamentos em dia; segundo, use cartões com parcimônia; terceiro, mantenha um histórico regular de crédito; e finalmente, invista na educação financeira para entender melhor o sistema. Só assim você evita armadilhas como a do Lucas.",
+      "data": {
+        "title": "Plano prático para construir um score sólido",
+        "xLabels": [
+          "Mês 1",
+          "Mês 2",
+          "Mês 3",
+          "Mês 4"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "/mês",
+        "series": [
+          {
+            "label": "Pagamentos em dia",
+            "values": [
+              20000,
+              20000,
+              20000,
+              20000
+            ],
+            "color": "green"
+          },
+          {
+            "label": "Cartões com parcimônia",
+            "values": [
+              500,
+              1000,
+              1500,
+              2000
+            ],
+            "color": "gold"
+          },
+          {
+            "label": "Histórico regular de crédito",
+            "values": [
+              800,
+              900,
+              1000,
+              1100
+            ],
+            "color": "red"
+          }
+        ],
+        "caption": "Cada passo contribui para uma pontuação melhor"
+      }
+    },
+    {
+      "id": "resumo-final",
+      "template": "bars",
+      "narration": "Resumindo: a chave é manter um histórico regular de crédito, usar cartões com parcimônia e nunca atrasar pagamentos. Mas lembre-se: nem tudo vale a pena. Não caia na armadilha de pensar que fugir do cartão é a melhor opção. Para os birôs de análise, um histórico irregular ou inexistente pode ser pior do que ter dívidas.",
+      "data": {
+        "title": "Erros comuns no score",
+        "valuePrefix": "",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Não usar cartões",
+            "value": 50,
+            "color": "red"
+          },
+          {
+            "label": "Atrasar pagamentos",
+            "value": 30,
+            "color": "gold"
+          },
+          {
+            "label": "Histórico irregular de d",
+            "value": 20,
+            "color": "green"
+          }
+        ],
+        "caption": "Cada erro pode te custar caro"
+      }
+    },
+    {
+      "id": "pergunta-comentarios",
+      "template": "outro",
+      "narration": "Comenta aí: você faria o mesmo que o Lucas? E por que não usava cartões nem empréstimos? Se isso te ajudou, se inscreve aí que toda semana tem mais dicas para melhorar sua vida financeira. Vai lá, nos encontro no próximo vídeo. Até logo e boa sorte com seu score!",
+      "data": {
+        "title": "Inspire-se! Melhore sua vida financeira",
+        "points": [
+          "Entenda o que realmente pesa no score",
+          "Evite erros comuns para construir um score só"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
