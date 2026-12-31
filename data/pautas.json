@@ -1054,6 +1054,24 @@
         "Como AUMENTAR seu SCORE sem cair em truques da internet"
       ],
       "modelo": "gemini:gemini-3.8-flash + ollama:qwen2.5:7b"
+    },
+    {
+      "data": "2026-12-31",
+      "tema": "independencia-financeira",
+      "nome": "Independência financeira",
+      "pontos": 3,
+      "manchetes": [
+        "Deborah Secco revela como garantiu independência financeira aos 47 anos - amazonas atual"
+      ],
+      "episodios": [
+        "2026-12-31-independencia-financeira-longo",
+        "2026-12-31-independencia-financeira-short"
+      ],
+      "titulos": [
+        "Como SAIR DE DÍVIDAS EM 3 ANOS sem ganhar MUITO",
+        "A CONTA REAL para viver de RENDA e nunca mais depender de patrão"
+      ],
+      "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
     }
   ]
 }

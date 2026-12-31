@@ -1,0 +1,494 @@
+{
+  "id": "2026-12-31-independencia-financeira-longo",
+  "formato": "longo",
+  "title": "Como SAIR DE DÍVIDAS EM 3 ANOS sem ganhar MUITO",
+  "description": "Descubra a conta por trás de viver sem dívidas e entenda o segredo para sair de dívidas em 3 anos, mesmo ganhando pouco. Com Ana, que ganha R$ 3.000/mês, vamos ver como isso é possível.",
+  "tags": [
+    "finanças",
+    "independência financeira",
+    "dívidas",
+    "preservação de renda",
+    "planos financeiros"
+  ],
+  "targetDurationSeconds": 823,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "hook",
+      "template": "hook",
+      "narration": "Imagina a Ana, que ganha três reais. zero por mês. Ela tem dívidas e quer sair delas em três anos! Mas como faz? A resposta está na conta por trás de viver sem dívidas. Vem comigo que é incrível! Neste vídeo, vamos mostrar a conta do jeito que ninguém te ensinou antes.",
+      "data": {
+        "kicker": "3 ANOS sem DÍVIDAS",
+        "title": "SAIA DE DÍVIDAS em 3 ANOS",
+        "subtitle": "Com R$ 3.000/mês, veja a conta que muda tudo"
+      }
+    },
+    {
+      "id": "split",
+      "template": "split",
+      "narration": "Imagina que Ana tem três reais. zero por mês. Vamos dividir isso entre gastos e economia. Gastos com necessidades são verdes, mas dívidas são vermelhas. Olha o problema: ela paga mais em juros do que ganha de salário. Sabe por quê? Pensa comigo. Ela está endividada!",
+      "data": {
+        "left": {
+          "label": "R$ 3.000",
+          "points": [
+            "gastos verdes",
+            "dívidas vermelhas"
+          ]
+        },
+        "right": {
+          "label": "Ganho mensal",
+          "points": [
+            "Gastou R$ 2.500 em dívidas",
+            "Apenas R$ 500 sobraram"
+          ]
+        }
+      }
+    },
+    {
+      "id": "counter",
+      "template": "counter",
+      "narration": "E o terceiro erro é o mais caro de todos. Só que não estamos falando apenas de gastos, mas também de renda! Olha a conta: se ela não tivesse dívidas, poderia economizar trinta por cento do salário todo mês e viver de renda em três anos. E o terceiro erro é o mais caro: endividamento.",
+      "data": {
+        "label": "30% do salário",
+        "from": 500,
+        "to": 1500,
+        "prefix": "R$ ",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Poderia ser seu também, se não tivesse dívidas!",
+        "badge": "AVISO"
+      }
+    },
+    {
+      "id": "linechart",
+      "template": "lineChart",
+      "narration": "Agora repara numa coisa: a diferença entre viver de renda e ter dívidas. Olha essa linha vermelha, que representa o endividamento crescente. Em contraste, a linha verde mostra como viveria se não tivesse dívidas. Parece pouco, né? Mas é tudo diferente quando você está endividado.",
+      "data": {
+        "title": "VIVER de RENDA ou ENDIVIDAR",
+        "xLabels": [
+          "1",
+          "2",
+          "3"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "series": [
+          {
+            "label": "Endividamento crescente",
+            "values": [
+              20,
+              40,
+              60
+            ],
+            "color": "red"
+          },
+          {
+            "label": "Viver de renda",
+            "values": [
+              100,
+              100,
+              100
+            ],
+            "color": "green"
+          }
+        ],
+        "caption": "Compreenda a conta: viver de renda é muito melhor!"
+      }
+    },
+    {
+      "id": "bars",
+      "template": "bars",
+      "narration": "E olha outro erro comum: não planejar. Ana só pensava no mês que vinha, sem pensar no futuro. Mas o segredo é ter um plano claro para sair das dívidas. No exemplo, veremos como dividir o salário em três partes e quais são os erros mais caros de todos. Vem comigo!",
+      "data": {
+        "title": "ERROS MAIS CAROS",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Não planejar",
+            "value": 200,
+            "color": "red"
+          },
+          {
+            "label": "Dependência de crédito",
+            "value": 300,
+            "color": "red"
+          },
+          {
+            "label": "Consumo impensado",
+            "value": 150,
+            "color": "red"
+          }
+        ],
+        "caption": "Descubra os erros que mais te custam!"
+      }
+    },
+    {
+      "id": "list",
+      "template": "list",
+      "narration": "Agora vamos ver o plano prático. Dividir o salário em três partes é a chave: cinquenta por cento de gastos essenciais, trinta por cento de economia e vinte por cento para investimentos ou dívidas. E os erros mais caros são os que você faz diariamente sem perceber. Vamos mostrar tudo isso no próximo vídeo!",
+      "data": {
+        "title": "PLANO PRA SAIR DE DÍVIDAS",
+        "items": [
+          "50% de gastos essenciais",
+          "30% de economia",
+          "20% para investimentos ou dívidas"
+        ]
+      }
+    },
+    {
+      "id": "p2-cena-1",
+      "template": "bars",
+      "narration": "Olha só como isso funciona no dia a dia da Ana. Com três mil reais caindo na conta todo mês, mil e quinhentos reais vão direto para manter o básico funcionando: moradia, comida e contas essenciais. Nem um centavo a mais. Os outros novecentos reais viram a arma principal dela contra os boletos em atraso. E sobram seiscentos reais para começar a criar um respiro. Parece apertado no começo, né? Mas é exatamente essa divisão que destrava o estrangulamento financeiro e impede que ela pegue novos empréstimos para pagar os antigos.",
+      "data": {
+        "title": "Distribuição Mensal do Salário",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Essenciais (50%)",
+            "value": 1500,
+            "color": "gold"
+          },
+          {
+            "label": "Dívidas (30%)",
+            "value": 900,
+            "color": "red"
+          },
+          {
+            "label": "Futuro (20%)",
+            "value": 600,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo com salário de R$ 3.000 aplicado na prática"
+      }
+    },
+    {
+      "id": "p2-cena-2",
+      "template": "counter",
+      "narration": "Pensa comigo: a Ana acumulou dezoito mil reais em dívidas somando cartão e cheque especial. Se ela ficasse pagando só o mínimo, essa conta nunca chegaria ao fim. Mas ao destinar aqueles novecentos reais todo mês, com foco total nas taxas mais altas primeiro, o saldo devedor começa a despencar de verdade. Em menos de três anos, a dívida zera por completo. Dá um alívio só de imaginar, não dá? Só que quitar a dívida é apenas a primeira metade do caminho para você nunca mais depender de ninguém.",
+      "data": {
+        "label": "Saldo Devedor Total da Ana",
+        "from": 18000,
+        "to": 0,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "down",
+        "caption": "Eliminando a dívida em até 36 meses com aportes constantes"
+      }
+    },
+    {
+      "id": "p2-cena-3",
+      "template": "lineChart",
+      "narration": "E aí vem a parte que ninguém te conta. No momento em que a linha vermelha da dívida chega a zero, a mágica acontece. Aqueles mesmos novecentos reais que iam para o banco agora se juntam aos seiscentos que ela já guardava. São mil e quinhentos reais livres por mês trabalhando a favor dela. Olha essa curva no gráfico subindo: em cinco anos, o dinheiro que antes gerava juros contra ela começa a gerar rendimentos todos os meses. É a exata virada de chave entre ser escravo do boleto e construir a sua independência financeira.",
+      "data": {
+        "title": "A Virada: Das Dívidas ao Patrimônio",
+        "xLabels": [
+          "Início",
+          "Ano 1",
+          "Ano 2",
+          "Ano 3",
+          "Ano 4"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Dívida",
+            "color": "red",
+            "values": [
+              18000,
+              11000,
+              4000,
+              0,
+              0
+            ]
+          },
+          {
+            "label": "Patrimônio",
+            "color": "green",
+            "values": [
+              0,
+              7200,
+              15000,
+              33000,
+              54000
+            ]
+          }
+        ],
+        "caption": "Os mesmos R$ 1.500 mensais agora construindo patrimônio"
+      }
+    },
+    {
+      "id": "p2-cena-4",
+      "template": "split",
+      "narration": "Repara bem na diferença dessas duas realidades. De um lado, você passa vinte anos pagando juros abusivos para o banco, sentindo que trabalha só para pagar conta e vendo o salário evaporar na primeira semana. Do outro lado, com estratégia, esses mesmos juros começam a cair na sua conta. Foi exatamente essa lógica de acumular ativos e viver de renda que artistas e pessoas comuns usaram para conquistar a tranquilidade bem antes da velhice. A matemática não escolhe quem é famoso ou anônimo, ela só responde à consistência.",
+      "data": {
+        "left": {
+          "label": "Sem Método",
+          "icon": "warning",
+          "points": [
+            "Paga juros todo mês",
+            "Salário evapora na largada",
+            "Efeito bola de neve negativo"
+          ]
+        },
+        "right": {
+          "label": "Com Estratégia",
+          "icon": "growth",
+          "points": [
+            "Juros trabalhando a favor",
+            "Previsibilidade total",
+            "Rumo à independência"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2-cena-5",
+      "template": "list",
+      "narration": "E lembra daquela pergunta que ficou no ar sobre o terceiro erro, que é o mais caro de todos? Chegou a hora de responder. O erro mais devastador que mantém as pessoas presas para sempre não é gastar com um cafezinho ou comprar uma roupa que gosta. O erro fatal é continuar pagando juros altos sem renegociar enquanto tenta guardar dinheiro na poupança ao mesmo tempo. Não faz sentido algum render meio por cento ao mês de um lado e pagar doze por cento de juros do outro. Isso é tentar encher um balde furado.",
+      "data": {
+        "title": "A Revelação do Erro Mais Caro",
+        "items": [
+          "Tentar poupar antes de estancar juros altos",
+          "Aceitar taxas abusivas sem pedir desconto",
+          "Manter dívida cara e dinheiro rendendo pouco"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-transicao-angulo",
+      "template": "split",
+      "narration": "Agora que a gente tapou esse buraco, pensa comigo: e se a mesma energia que você usava pra pagar juros passasse a trabalhar a seu favor? Muita gente viu essa semana a atriz Deborah Secco contando na internet que garantiu a independência financeira dela aos quarenta e sete anos. Aí quem tá no sufoco olha pra isso e pensa: claro, ela é famosa, ganha bem, assim fica fácil. Só que a matemática por trás de viver de renda não escolhe profissão. Ela é exatamente a mesma, seja com milhões ou com alguns trocados no fim do mês.",
+      "data": {
+        "left": {
+          "label": "Mito Comum",
+          "icon": "warning",
+          "points": [
+            "Só para quem ganha rios de dinheiro",
+            "Depende de sorte ou herança",
+            "Impossível para o brasileiro comum"
+          ]
+        },
+        "right": {
+          "label": "Realidade",
+          "icon": "growth",
+          "points": [
+            "Regra matemática dos juros",
+            "Constância mês a mês",
+            "A mesma lógica para qualquer renda"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-caso-carlos",
+      "template": "bars",
+      "narration": "Pra você enxergar isso com clareza, vamos pegar um caso novo. Imagina o Carlos, irmão da Ana. O Carlos ganha os mesmos três mil reais por mês, só que nunca fez dívida no cartão. Em compensação, ele deixava todo mês trezentos reais parados na conta corrente, achando que independência financeira era sonho de novela. Quando a gente bota na ponta do lápis, o Carlos perdeu uma bolada ao longo de cinco anos simplesmente porque o dinheiro dele não tava rendendo nada contra o custo de vida.",
+      "data": {
+        "title": "Impacto de R$ 300 por Mês em 5 Anos",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Parado na conta",
+            "value": 18000,
+            "color": "red"
+          },
+          {
+            "label": "Com juros a favor",
+            "value": 23500,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo ilustrativo com rendimento de 0,8% ao mês"
+      }
+    },
+    {
+      "id": "cena-3-regra-independencia",
+      "template": "counter",
+      "narration": "E aí vem a pergunta de um milhão de dólares: quanto uma pessoa comum precisa acumular pra começar a viver dos próprios rendimentos? Olha só a conta básica. Independência financeira não significa ter um jato na garagem. Significa que o rendimento do seu patrimônio paga o seu custo de vida básico. Se o seu padrão de vida pede dois mil reais por mês, com uma rentabilidade ilustrativa de meio por cento real ao mês, você precisaria de quatrocentos mil reais gerando essa renda todo mês sem tocar no principal.",
+      "data": {
+        "label": "Patrimônio Necessário para R$ 2.000 / mês",
+        "from": 50000,
+        "to": 400000,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Cálculo ilustrativo com retirada de 0,5% ao mês",
+        "badge": "Meta Real"
+      }
+    },
+    {
+      "id": "cena-4-evolucao-juros",
+      "template": "lineChart",
+      "narration": "Parece uma montanha distante demais, né? Só que repara nessa curva aqui na tela. No começo, quando o Carlos investe aqueles mesmos trezentos reais que antes sobravam, parece que não anda. Em cinco anos, o valor acumulado é pequeno. Mas olha o que acontece entre o décimo e o vigésimo ano: a linha verde dispara. Isso acontece porque os juros começam a render em cima dos próprios juros. Chega uma hora em que o dinheiro dele gera mais rendimento no mês do que o próprio salário que ele recebe trabalhando.",
+      "data": {
+        "title": "A Curva dos Juros Trabalhando a Favor",
+        "xLabels": [
+          "Ano 1",
+          "Ano 5",
+          "Ano 10",
+          "Ano 15",
+          "Ano 20"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "Dinheiro do próprio bolso",
+            "color": "white",
+            "values": [
+              3600,
+              18000,
+              36000,
+              54000,
+              72000
+            ]
+          },
+          {
+            "label": "Total com juros compostos",
+            "color": "green",
+            "values": [
+              3800,
+              23500,
+              62000,
+              130000,
+              245000
+            ]
+          }
+        ],
+        "caption": "Simulação hipotética com aporte mensal de R$ 300"
+      }
+    },
+    {
+      "id": "cena-5-virada-de-chave",
+      "template": "split",
+      "narration": "Agora olha que loucura: quando você devia pro cartão de crédito, essa mesma curva que você acabou de ver tava rodando contra você, crescendo numa velocidade cinco vezes mais rápida pro bolso do banco. Quando você quita a dívida e começa a guardar, você simplesmente inverte o sentido da esteira. Em vez de correr contra o vento pagando juro de banco, você senta na janelinha e deixa o tempo empurrar sua tranquilidade pra frente. O Carlos percebeu isso e a cabeça dele virou na hora.",
+      "data": {
+        "left": {
+          "label": "Na Dívida",
+          "icon": "warning",
+          "points": [
+            "Juros trabalhando contra você",
+            "Salário vai todo pro banco",
+            "Ansiedade e sensação de prisão"
+          ]
+        },
+        "right": {
+          "label": "Na Renda Passiva",
+          "icon": "safe",
+          "points": [
+            "Juros trabalhando pra você",
+            "Patrimônio gerando renda",
+            "Paz de espírito e liberdade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-6-preparacao-passos",
+      "template": "list",
+      "narration": "E é exatamente aqui que a maioria das pessoas se perde. Elas entendem a conta, se empolgam com a ideia de viver de renda, mas tropeçam em três erros clássicos logo na largada. Uns tentam queimar a largada querendo enriquecer da noite pro dia, outros travam sem saber onde dar o primeiro clique, e tem gente que desiste na primeira despesa surpresa que aparece no meio do caminho. Mas fica tranquilo, porque você não vai cair em nenhuma dessas três armadilhas.",
+      "data": {
+        "title": "Onde Muita Gente Tropeça na Virada",
+        "items": [
+          "Querer atalhos rápidos e promessas mágicas",
+          "Não montar a proteção para imprevistos",
+          "Parar os aportes na primeira oscilação"
+        ]
+      }
+    },
+    {
+      "id": "erros-classicos",
+      "template": "list",
+      "narration": "O primeiro tropeço é achar que independência financeira exige tacadas certeiras ou promessas milagrosas da internet. Não existe atalho: quem tenta dobrar o dinheiro em um mês quase sempre perde tudo em uma semana. O segundo erro é pular etapas e começar a investir em coisas arriscadas sem ter uma reserva de emergência na conta. Aí, no primeiro imprevisto do carro ou da casa, a pessoa resgata no prejuízo e volta pra estaca zero. E o terceiro erro é o mais silencioso: esperar o momento perfeito ou sobrar muito dinheiro pra começar, quando na verdade o hábito de guardar cinquenta reais por mês vale mais que mil promessas não cumpridas.",
+      "data": {
+        "title": "3 Armadilhas no Caminho",
+        "items": [
+          "Buscar atalhos e ganhos fáceis",
+          "Investir antes de ter uma reserva",
+          "Esperar sobrar muito para começar"
+        ]
+      }
+    },
+    {
+      "id": "plano-pratico",
+      "template": "list",
+      "narration": "Pra você não se perder, anota esse plano prático em três passos simples. O primeiro passo é estancar todo e qualquer vazamento do seu orçamento, eliminando dívidas caras como cartão e cheque especial, exatamente como a Ana fez. O segundo passo é levantar uma reserva de tranquilidade equivalente a pelo menos três a seis meses do seu custo de vida, guardada em um lugar seguro e com resgate fácil. E o terceiro passo é criar o hábito sagrado de investir uma quantia fixa todo mês logo que o salário cai na conta, antes de gastar com qualquer outra coisa. Se você automatizar isso, você nunca mais volta pro vermelho.",
+      "data": {
+        "title": "O Plano Prático em 3 Passos",
+        "items": [
+          "1. Estancar dívidas e juros caros",
+          "2. Montar reserva de 3 a 6 meses",
+          "3. Investir todo mês com disciplina"
+        ]
+      }
+    },
+    {
+      "id": "fases-liberdade",
+      "template": "bars",
+      "narration": "Repara só nessa progressão na tela. No começo, o seu foco total está na fase um: zerar as pendências e recuperar a paz de deitar no travesseiro à noite. Quando você atinge a fase dois e tem a sua reserva formada, os imprevistos da vida deixam de ser uma tragédia e viram apenas um boleto chato pra pagar à vista. Já na fase três, o jogo vira de verdade: os juros compostos começam a trabalhar pra você, e cada centavo investido passa a render um pouquinho a mais todo santo mês. Não precisa ter pressa pra chegar no final da escada; o segredo é não parar no caminho.",
+      "data": {
+        "title": "Fases da sua Liberdade",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Fase 1: Zero Dívidas",
+            "value": 100,
+            "color": "red"
+          },
+          {
+            "label": "Fase 2: Reserva Pronta",
+            "value": 100,
+            "color": "gold"
+          },
+          {
+            "label": "Fase 3: Renda Ativa",
+            "value": 100,
+            "color": "green"
+          }
+        ],
+        "caption": "Construção sólida degrau por degrau"
+      }
+    },
+    {
+      "id": "comparacao-mentalidade",
+      "template": "split",
+      "narration": "Olha a diferença entre quem vive apagando incêndio e quem constrói patrimônio de verdade. De um lado, a pessoa imediatista quer parecer rica hoje, compra coisas que não precisa com dinheiro que não tem, e passa a vida inteira pagando juros pros bancos. Do outro lado, quem busca liberdade financeira prefere a simplicidade no presente pra ter tranquilidade e escolhas no futuro. A verdadeira independência não é sobre ostentar carrão ou mansão nas redes sociais; é sobre você acordar na segunda-feira de manhã e ter o poder de decidir o que vai fazer com o seu próprio tempo.",
+      "data": {
+        "left": {
+          "label": "Imediatismo",
+          "icon": "warning",
+          "points": [
+            "Gastar tudo no presente",
+            "Pagar juros ao banco",
+            "Viver sempre no aperto"
+          ]
+        },
+        "right": {
+          "label": "Liberdade",
+          "icon": "growth",
+          "points": [
+            "Viver com simplicidade",
+            "Juros a seu favor",
+            "Ser dono do seu tempo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "fechamento-resumo",
+      "template": "outro",
+      "narration": "Resumindo a nossa conversa: sair das dívidas e conquistar a sua liberdade financeira não depende de ganhar rios de dinheiro, mas sim de clareza, paciência e constância nos passos certos. Você viu que com método e organização, o mesmo esforço que pagava juros pode construir o seu futuro. Agora me conta aqui embaixo nos comentários: qual é o primeiro passo que você vai dar ainda esta semana pra começar a virar o jogo na sua vida financeira? Se esse vídeo te abriu os olhos e te ajudou a enxergar um caminho real, se inscreve aí no canal porque toda semana tem conteúdo direto ao ponto pra te ajudar a cuidar melhor do seu dinheiro.",
+      "data": {
+        "title": "Sua Liberdade Financeira\nComeça Hoje",
+        "points": [
+          "Elimine dívidas e estanque vazamentos",
+          "Construa sua reserva com disciplina",
+          "Seu tempo vale mais que tudo"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}

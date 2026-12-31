@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-31-independencia-financeira-short",
+  "formato": "short",
+  "title": "A CONTA REAL para viver de RENDA e nunca mais depender de patrão",
+  "description": "Muita gente sonha em viver de renda, mas quase ninguém faz a conta certa. Descubra a lógica matemática ilustrativa para estimar o patrimônio necessário para cobrir seu custo de vida e os passos reais para buscar mais liberdade financeira.",
+  "tags": [
+    "independencia financeira",
+    "viver de renda",
+    "educação financeira",
+    "investimentos",
+    "renda passiva",
+    "finanças pessoais"
+  ],
+  "targetDurationSeconds": 121,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Você já pensou em ter renda todo mês sem depender de patrão? Viver de renda parece papo furado, mas existe um cálculo ilustrativo por trás disso que clareia tudo. Hoje você vai entender essa conta.",
+      "data": {
+        "kicker": "Liberdade financeira",
+        "title": "A conta para viver de renda",
+        "subtitle": "A estimativa que clareia seus planos"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "split",
+      "narration": "Muita gente acha que independência financeira é luxo. Na prática, liberdade é cobrir seu custo de vida básico com os rendimentos do patrimônio, ganhando tempo e mais tranquilidade no dia a dia.",
+      "data": {
+        "left": {
+          "label": "Mito da internet",
+          "icon": "warning",
+          "points": [
+            "Carros importados",
+            "Ficar rico rápido",
+            "Gastar sem limites"
+          ]
+        },
+        "right": {
+          "label": "Vida real",
+          "icon": "safe",
+          "points": [
+            "Contas sob controle",
+            "Paz no fim do mês",
+            "Poder de escolha"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "counter",
+      "narration": "Pensa no Marcos. Ele vive com três mil reais por mês para pagar as despesas essenciais. O primeiro foco dele não é ter milhões, mas construir uma renda que pague esses três mil reais mensais.",
+      "data": {
+        "label": "Custo mensal básico do Marcos",
+        "from": 0,
+        "to": 3000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Gastos reais para manter o dia a dia",
+        "badge": "Exemplo"
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "Para isso, muitos usam como estudo a regra dos trezentos. Ao multiplicar o custo mensal por trezentos, você tem uma estimativa de quanto acumular para planejar retiradas com equilíbrio.",
+      "data": {
+        "title": "A regra de estudo dos 300 meses",
+        "valuePrefix": "x",
+        "items": [
+          {
+            "label": "Custo mensal",
+            "value": 1,
+            "color": "gold"
+          },
+          {
+            "label": "Multiplicador de base",
+            "value": 300,
+            "color": "green"
+          }
+        ],
+        "caption": "Base teórica usada em finanças pessoais"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "counter",
+      "narration": "No caso do Marcos, três mil vezes trezentos dá novecentos mil reais. Parece alto, né? Só que você não tira tudo do bolso: grande parte dessa soma vem dos juros gerados ao longo dos anos.",
+      "data": {
+        "label": "Patrimônio estimado para R$ 3.000 ao mês",
+        "from": 100000,
+        "to": 900000,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Simulação com base na regra teórica dos 300",
+        "badge": "Estimativa"
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "lineChart",
+      "narration": "Olha o gráfico: no começo, quase tudo vem do que você poupa. Com os anos, o rendimento acumulado supera os próprios aportes. É o dinheiro trabalhando para você com o tempo.",
+      "data": {
+        "title": "Evolução teórica no longo prazo",
+        "xLabels": [
+          "Ano 1",
+          "Ano 5",
+          "Ano 10",
+          "Ano 15",
+          "Ano 20"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": " mil",
+        "series": [
+          {
+            "label": "Total poupado",
+            "color": "white",
+            "values": [
+              6,
+              36,
+              84,
+              144,
+              216
+            ]
+          },
+          {
+            "label": "Total com juros compostos",
+            "color": "green",
+            "values": [
+              6,
+              45,
+              140,
+              360,
+              900
+            ]
+          }
+        ],
+        "caption": "Exemplo ilustrativo de aportes periódicos"
+      }
+    },
+    {
+      "id": "cena-7",
+      "template": "list",
+      "narration": "O caminho pede gastar menos do que ganha, investir com regularidade e ter paciência. Não existe atalho fácil, e sim constância mês a mês focando no longo prazo.",
+      "data": {
+        "title": "Passos essenciais da jornada",
+        "items": [
+          "1. Manter despesas sob controle",
+          "2. Aportar mensalmente com disciplina",
+          "3. Permitir que o tempo atue a seu favor"
+        ]
+      }
+    },
+    {
+      "id": "cena-8",
+      "template": "outro",
+      "narration": "Quanto você gastaria por mês para viver com tranquilidade? Faz a sua conta e comenta aí. Se te ajudou, se inscreve no canal que toda semana tem conversa reta sobre dinheiro.",
+      "data": {
+        "title": "Qual é a sua meta\nde tranquilidade?",
+        "points": [
+          "Calcule o seu custo básico",
+          "Trace um plano com constância",
+          "Foque na sua liberdade futura"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}
