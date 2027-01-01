@@ -1,0 +1,155 @@
+{
+  "id": "2027-01-01-poupanca-short",
+  "formato": "short",
+  "title": "A verdade sobre a POUPANÇA que o BANCO esconde",
+  "description": "Você ainda guarda dinheiro na poupança achando que tá fazendo um bom negócio? Veja na prática quanto você deixa de ganhar e conheça alternativas de renda fixa tão seguras quanto ela.",
+  "tags": [
+    "poupança",
+    "renda fixa",
+    "tesouro selic",
+    "cdb",
+    "educação financeira",
+    "mente de milhão",
+    "investimentos iniciantes"
+  ],
+  "targetDurationSeconds": 120,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "gancho-abertura",
+      "template": "hook",
+      "narration": "Você ainda deixa dinheiro na poupança achando que tá seguro? Notícias recentes mostraram que a renda fixa rendeu quase o dobro. Fica aqui pra ver quanto você tá deixando na mesa.",
+      "data": {
+        "kicker": "RENDA FIXA DESCOMPLICADA",
+        "title": "Poupança ainda VALE a pena?",
+        "subtitle": "A diferença real que o banco não te mostra"
+      }
+    },
+    {
+      "id": "habito-vs-realidade",
+      "template": "split",
+      "narration": "Muita gente usa a poupança só por costume. Só que a regra dela é travada, enquanto opções com perfil similar de risco aproveitam muito melhor os juros da nossa economia.",
+      "data": {
+        "left": {
+          "label": "Na Poupança",
+          "icon": "warning",
+          "points": [
+            "Regra travada por lei",
+            "Fórmula antiga",
+            "Falsa sensação de lucro"
+          ]
+        },
+        "right": {
+          "label": "Na Renda Fixa",
+          "icon": "growth",
+          "points": [
+            "Acompanha a taxa básica",
+            "Maior potencial de retorno",
+            "Mesma facilidade no app"
+          ]
+        }
+      }
+    },
+    {
+      "id": "exemplo-poupanca",
+      "template": "counter",
+      "narration": "Pensa no Marcos: ele guardou dez mil reais na poupança por um ano e rendeu seiscentos e oitenta reais. Parece bom, mas repara no que teria acontecido numa aplicação básica fora dali.",
+      "data": {
+        "label": "Poupança em 1 ano (Exemplo ilustrativo)",
+        "from": 10000,
+        "to": 10680,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "trend": "up",
+        "caption": "Ganho aproximado de R$ 680 no período",
+        "badge": "POUPANÇA"
+      }
+    },
+    {
+      "id": "comparativo-cdi",
+      "template": "bars",
+      "narration": "Segundo as notícias desta semana, o cdi rendeu doze vírgula setenta e dois por cento. A cem por cento do cdi, os mesmos dez mil renderiam mais de mil e duzentos reais brutos. Quase o dobro.",
+      "data": {
+        "title": "Rendimento de R$ 10 mil em 1 ano",
+        "valuePrefix": "R$ ",
+        "caption": "Valores brutos ilustrativos com CDI recente",
+        "items": [
+          {
+            "label": "Poupança",
+            "value": 680,
+            "color": "red"
+          },
+          {
+            "label": "100% do CDI",
+            "value": 1272,
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pegadinha-aniversario",
+      "template": "list",
+      "narration": "E tem a pegadinha do aniversário: se você tirar no vigésimo nono dia, perde todo o rendimento do mês. No Tesouro Selic ou num cdb diário não tem isso, a remuneração entra a cada dia útil.",
+      "data": {
+        "title": "A pegadinha do aniversário",
+        "items": [
+          "Rendimento só cai a cada 30 dias",
+          "Saque antes do prazo zera o ganho",
+          "Alternativas rendem todo dia útil"
+        ]
+      }
+    },
+    {
+      "id": "seguranca-comparada",
+      "template": "split",
+      "narration": "E a segurança? O Tesouro Selic é emitido pelo próprio Governo Federal. Já muitos cdbs contam com a proteção do FGC até duzentos e cinquenta mil reais por instituição, igualzinho na poupança.",
+      "data": {
+        "left": {
+          "label": "Tesouro Selic",
+          "icon": "safe",
+          "points": [
+            "Emitido pelo Governo",
+            "Menor risco de crédito",
+            "Liquidez simples e rápida"
+          ]
+        },
+        "right": {
+          "label": "CDBs e FGC",
+          "icon": "piggy",
+          "points": [
+            "Mesma proteção da poupança",
+            "Cobertura de até R$ 250 mil",
+            "Opções com resgate diário"
+          ]
+        }
+      }
+    },
+    {
+      "id": "passos-para-mudar",
+      "template": "list",
+      "narration": "Pra virar esse jogo, procure no seu banco opções como Tesouro Selic ou cdb diário a cem por cento do cdi. O risco é equivalente e o retorno acompanha a taxa básica da economia.",
+      "data": {
+        "title": "Como dar o primeiro passo",
+        "items": [
+          "Procure Tesouro Selic no seu banco",
+          "Busque CDB com resgate diário",
+          "Exija no mínimo 100% do CDI"
+        ]
+      }
+    },
+    {
+      "id": "fechamento-chamada",
+      "template": "outro",
+      "narration": "Poupança hoje é ver seu dinheiro render abaixo do potencial. Se esse toque te ajudou, se inscreve aí que toda semana tem mais. E comenta aqui embaixo: você ainda usa a poupança?",
+      "data": {
+        "title": "Faça seu dinheiro render\nde verdade todo mês",
+        "points": [
+          "Fuja do rendimento travado",
+          "Proteja seu poder de compra"
+        ],
+        "cta": "Siga para mais"
+      }
+    }
+  ]
+}

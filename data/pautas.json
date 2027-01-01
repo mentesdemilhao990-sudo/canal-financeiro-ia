@@ -1072,6 +1072,25 @@
         "A CONTA REAL para viver de RENDA e nunca mais depender de patrão"
       ],
       "modelo": "ollama:qwen2.5:7b + gemini:gemini-3.8-flash"
+    },
+    {
+      "data": "2027-01-01",
+      "tema": "poupanca",
+      "nome": "Poupança vale a pena?",
+      "pontos": 4.8,
+      "manchetes": [
+        "CDI lidera ganhos de 2026 com 12,72% e supera Ibovespa e poupança - ativovirtual.com.br",
+        "Poupança ficou para trás em 2026: veja quanto renderam R$ 10 mil na renda fixa - InfoMoney"
+      ],
+      "episodios": [
+        "2027-01-01-poupanca-longo",
+        "2027-01-01-poupanca-short"
+      ],
+      "titulos": [
+        "Quanto você PERDE na POUPANÇA sem perceber?",
+        "A verdade sobre a POUPANÇA que o BANCO esconde"
+      ],
+      "modelo": "gemini:gemini-3.8-flash"
     }
   ]
 }

@@ -1,0 +1,353 @@
+{
+  "id": "2027-01-01-poupanca-longo",
+  "formato": "longo",
+  "title": "Quanto você PERDE na POUPANÇA sem perceber?",
+  "description": "Você ainda guarda seu dinheiro na caderneta de poupança achando que é o lugar mais seguro do mundo? Neste vídeo, você vai entender como funciona o rendimento da poupança na prática e quanto dinheiro você pode estar deixando na mesa sem nem notar.",
+  "tags": [
+    "poupanca",
+    "renda fixa",
+    "educacao financeira",
+    "investimentos",
+    "financas pessoais",
+    "guardar dinheiro",
+    "reserva de emergencia"
+  ],
+  "targetDurationSeconds": 644,
+  "disclaimer": "Conteúdo educativo. Valores ilustrativos, não é recomendação de investimento.",
+  "scenes": [
+    {
+      "id": "cena-1",
+      "template": "hook",
+      "narration": "Se você ainda guarda seu dinheiro suado na poupança achando que tá fazendo um ótimo negócio só porque não paga imposto, eu tenho uma notícia que pode doer no bolso. Segundo as notícias desta semana, quem deixou dinheiro parado na caderneta viu o rendimento ficar bem atrás de opções básicas de renda fixa. Mas relaxa: hoje você vai entender por que isso acontece na prática e como proteger o poder de compra daquele dinheiro que você demorou tanto pra juntar.",
+      "data": {
+        "kicker": "ALERTA NO BOLSO",
+        "title": "A Ilusão da Poupança",
+        "subtitle": "Por que o caminho mais fácil pode custar muito caro pro seu bolso"
+      }
+    },
+    {
+      "id": "cena-2",
+      "template": "counter",
+      "narration": "Pra você ter uma ideia do abismo, enquanto investimentos seguros que acompanham a taxa básica renderam mais de doze por cento recentemente, a poupança entregou pouco mais da metade disso no mesmo período. Olha só esse número na tela. Uma diferença de vários pontos percentuais que parece boba quando você olha no mês a mês, mas que vira uma verdadeira bola de neve contra você ao longo do tempo. É dinheiro vivo evaporando silenciosamente da sua conta.",
+      "data": {
+        "label": "Rendimento da Renda Fixa Básica vs Poupança",
+        "from": 6.8,
+        "to": 12.72,
+        "prefix": "",
+        "suffix": "%",
+        "decimals": 2,
+        "trend": "up",
+        "caption": "Diferença expressiva de rendimento anual",
+        "badge": "2026"
+      }
+    },
+    {
+      "id": "cena-3",
+      "template": "split",
+      "narration": "E aí vem a pergunta que todo mundo faz: mas por que tanta gente ainda corre pra poupança? A resposta é simples: comodidade e medo. A gente cresceu vendo nossos pais e avós guardarem dinheiro ali, sem burocracia nenhuma. Só que o mercado mudou, as regras mudaram em dois mil e doze, e hoje manter todo o seu patrimônio na caderneta é quase como guardar cédula debaixo do colchão e achar que tá lucrando horrores.",
+      "data": {
+        "left": {
+          "label": "Aparência",
+          "icon": "safe",
+          "points": [
+            "Fácil de usar",
+            "Tradição de família",
+            "Isenta de imposto"
+          ]
+        },
+        "right": {
+          "label": "Realidade",
+          "icon": "warning",
+          "points": [
+            "Rendimento baixo",
+            "Perde da inflação real",
+            "Regra do aniversário"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-4",
+      "template": "bars",
+      "narration": "Pensa comigo no caso do Marcos. Ele é trabalhador, ganha três mil reais por mês e passou anos economizando até conseguir juntar dez mil reais de reserva de emergência. Cheio de orgulho, ele colocou cada centavo na poupança do bancão onde recebe o salário. Ao fim de um ano, Marcos viu o saldo crescer cerca de setecentos reais. Parece bom, né? Afinal, ganhou dinheiro sem fazer esforço.",
+      "data": {
+        "title": "Reserva de R$ 10.000 do Marcos após 1 ano",
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "items": [
+          {
+            "label": "Saldo Inicial",
+            "value": 10000,
+            "color": "white"
+          },
+          {
+            "label": "Saldo na Poupança",
+            "value": 10700,
+            "color": "gold"
+          }
+        ],
+        "caption": "Exemplo ilustrativo: ganho bruto aproximado de R$ 700 no ano"
+      }
+    },
+    {
+      "id": "cena-5",
+      "template": "lineChart",
+      "narration": "Só que agora olha o que o Marcos não enxergou: se esse mesmo valor estivesse num título público ou numa aplicação simples de liquidez diária, o resultado final seria bem diferente, mesmo descontando o imposto de renda. O Marcos deixou mais de quinhentos reais de rendimento na mesa sem perceber. Dinheiro que pagaria a conta de luz ou as compras do mês, simplesmente porque ninguém explicou pra ele como a matemática funciona.",
+      "data": {
+        "title": "Evolução de R$ 10.000 ao longo dos meses",
+        "xLabels": [
+          "Mês 1",
+          "Mês 4",
+          "Mês 8",
+          "Mês 12"
+        ],
+        "valuePrefix": "R$ ",
+        "valueSuffix": "",
+        "series": [
+          {
+            "label": "Renda Fixa 100% CDI",
+            "color": "green",
+            "values": [
+              10090,
+              10380,
+              10790,
+              11270
+            ]
+          },
+          {
+            "label": "Poupança Comum",
+            "color": "gold",
+            "values": [
+              10055,
+              10225,
+              10460,
+              10700
+            ]
+          }
+        ],
+        "caption": "Simulação ilustrativa com base em taxas recentes de mercado"
+      }
+    },
+    {
+      "id": "cena-6",
+      "template": "list",
+      "narration": "E tem mais: você sabia que a poupança tem uma regra oculta que faz milhares de brasileiros perderem trinta dias inteiros de rendimento de graça todo mês? Quase ninguém lembra desse detalhe antes de sacar o dinheiro pra pagar um imprevisto. Guarda essa curiosidade com você, porque na sequência eu vou te mostrar tintim por tintim como funciona essa armadilha e como você pode fazer seu dinheiro render de verdade a partir de hoje.",
+      "data": {
+        "title": "O que você vai descobrir a seguir",
+        "items": [
+          "A regra oculta do aniversário da poupança",
+          "A conta real descontando o Imposto de Renda",
+          "Opções seguras com liquidez para o dia a dia"
+        ]
+      }
+    },
+    {
+      "id": "p2-cena-1",
+      "template": "split",
+      "narration": "Olha só, pra gente entender o que tá acontecendo, pensa no seguinte: investir em renda fixa é basicamente emprestar o seu dinheiro. Na poupança, você empresta pro banco e ele te paga uma miséria fixada por lei. Já no Tesouro Direto ou num CDB com liquidez diária, você empresta pro governo ou pro banco com uma regra muito mais justa, que acompanha o ritmo dos juros do país. E muita gente trava aqui achando que é coisa de outro mundo, mas é tão simples quanto fazer um Pix no aplicativo que você já usa todo dia.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "icon": "piggy",
+          "points": [
+            "Rendimento travado por lei",
+            "Banco lucra com o seu dinheiro",
+            "Retorno abaixo da média"
+          ]
+        },
+        "right": {
+          "label": "Tesouro e CDB",
+          "icon": "growth",
+          "points": [
+            "Acompanha a taxa básica",
+            "Liquidez diária de verdade",
+            "Mesma facilidade de usar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "p2-cena-2",
+      "template": "bars",
+      "narration": "Agora vamos pras contas na ponta do lápis, usando como exemplo aqueles dez mil reais do Marcos. Se ele deixar esse dinheiro na poupança por um ano inteiro com as taxas que a gente vê hoje, o rendimento dele vai girar por volta de seiscentos e cinquenta reais. Agora, se esse mesmo valor estivesse num investimento simples a cem por cento do CDI, o rendimento bruto chegaria a quase mil e duzentos reais no mesmo período. A diferença passa de quinhentos reais de pura perda por desinformação. Pensa comigo: quinhentos reais a mais na sua mesa faz diferença no fim do ano ou não faz?",
+      "data": {
+        "title": "Rendimento em 1 ano com R$ 10.000",
+        "valuePrefix": "R$ ",
+        "items": [
+          {
+            "label": "Poupança",
+            "value": 650,
+            "color": "red"
+          },
+          {
+            "label": "100% CDI Líquido",
+            "value": 980,
+            "color": "green"
+          },
+          {
+            "label": "100% CDI Bruto",
+            "value": 1200,
+            "color": "gold"
+          }
+        ],
+        "caption": "Exemplo ilustrativo de retorno no período de 12 meses"
+      }
+    },
+    {
+      "id": "p2-cena-3",
+      "template": "counter",
+      "narration": "E aí você deve pensar: mas e o imposto de renda? Essa é a maior desculpa que eu escuto por aí, só que ela esconde uma pegadinha matemática. Mesmo pagando a maior alíquota de imposto sobre o lucro, que é de vinte e dois e meio por cento pra prazos curtos, o rendimento que sobra limpo no seu bolso ainda é bem maior do que a poupança sem imposto. Olha esse número na tela: mesmo após pagar o leão, o Marcos ainda sai com mais de trezentos reais a mais de lucro puro. Pagar imposto sobre um rendimento muito maior sempre vai te deixar com mais dinheiro no bolso.",
+      "data": {
+        "label": "Lucro extra líquido em relação à poupança",
+        "from": 0,
+        "to": 330,
+        "prefix": "R$ +",
+        "suffix": " limpo",
+        "decimals": 0,
+        "trend": "up",
+        "badge": "+50%",
+        "caption": "Simulação sobre R$ 10.000 após descontar o Imposto de Renda"
+      }
+    },
+    {
+      "id": "p2-cena-4",
+      "template": "lineChart",
+      "narration": "E o estrago vai ficando cada vez mais feio com o passar do tempo. Em três anos, a bola de neve dos juros sobre juros começa a trabalhar de verdade. Enquanto na poupança os dez mil reais sobem a passos de tartaruga e chegam a cerca de doze mil reais, no Tesouro Selic ou num bom CDB esse valor salta pra quase catorze mil reais líquidos. São quase dois mil reais que o Marcos deixou de ganhar sem correr risco nenhum a mais, simplesmente porque ficou parado na zona de conforto. O dinheiro não sumiu da conta dele, mas o poder de compra derreteu.",
+      "data": {
+        "title": "Evolução de R$ 10.000 ao longo de 3 anos",
+        "xLabels": [
+          "Início",
+          "Ano 1",
+          "Ano 2",
+          "Ano 3"
+        ],
+        "valuePrefix": "R$ ",
+        "series": [
+          {
+            "label": "100% CDI Líquido",
+            "color": "green",
+            "values": [
+              10000,
+              10980,
+              12100,
+              13700
+            ]
+          },
+          {
+            "label": "Poupança",
+            "color": "red",
+            "values": [
+              10000,
+              10650,
+              11340,
+              12080
+            ]
+          }
+        ],
+        "caption": "Valores aproximados para fins educativos com IR descontado"
+      }
+    },
+    {
+      "id": "p2-cena-5",
+      "template": "list",
+      "narration": "Lembra daquela curiosidade que eu prometi te responder? É a famigerada data de aniversário da poupança. Funciona assim: a poupança só credita o rendimento no dia exato do mês em que você fez o depósito. Se você guardou no dia cinco e teve uma emergência no dia quatro do mês seguinte, você saca o dinheiro e recebe absolutamente zero centavos de rendimento por aqueles vinte e nove dias que seu dinheiro ficou trabalhando pro banco. Já no Tesouro Selic ou num CDB com liquidez diária, o rendimento cai todo santo dia útil. Você nunca perde o tempo trabalhado.",
+      "data": {
+        "title": "A Armadilha do Aniversário",
+        "items": [
+          "Poupança só rende 1 vez por mês",
+          "Resgate no dia 29 perde todo o rendimento",
+          "Tesouro e CDB rendem em todo dia útil",
+          "Seu dinheiro nunca trabalha de graça"
+        ]
+      }
+    },
+    {
+      "id": "cena-1-erros-medo",
+      "template": "split",
+      "narration": "E agora que você já entendeu o mecanismo, a gente precisa falar dos erros que fazem tanta gente boa continuar presa nessa armadilha. O primeiro erro é o puro medo do desconhecido. Muita gente ainda acha que qualquer investimento fora da poupança é tipo bolsa de valores, que você pode acordar no dia seguinte e ver seu dinheiro sumir. Só que títulos públicos pós-fixados e aplicações de renda fixa com garantia tradicional têm o mesmo nível de segurança ou até mais do que a poupança do bancão. O risco de calote não muda, mas o seu ganho muda completamente.",
+      "data": {
+        "left": {
+          "label": "Poupança",
+          "icon": "warning",
+          "points": [
+            "Rendimento muito baixo",
+            "Trava de 30 dias no aniversário",
+            "Perde poder de compra"
+          ]
+        },
+        "right": {
+          "label": "Renda Fixa Segura",
+          "icon": "growth",
+          "points": [
+            "Mesma garantia institucional",
+            "Rendimento todo dia útil",
+            "Retorno líquido superior"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cena-2-inercia-custo",
+      "template": "counter",
+      "narration": "O segundo erro é a inércia. É aquele pensamento preguiçoso de que dá muito trabalho abrir conta, apertar três botões no aplicativo e transferir o dinheiro. Mas pensa comigo: se alguém te oferecesse mais de mil e duzentos reais no ano apenas pra você mudar onde guarda a sua reserva, você recusaria? Pois essa é exatamente a quantia estimada que milhares de pessoas deixam na mesa todos os anos por pura comodidade. Não é sobre enriquecer do dia pra noite, é sobre parar de trabalhar de graça pros bancos enquanto eles lucram com o seu próprio esforço.",
+      "data": {
+        "label": "Diferença média em 1 ano (R$ 10.000)",
+        "from": 0,
+        "to": 1200,
+        "prefix": "R$ ",
+        "trend": "up",
+        "caption": "Cálculo ilustrativo comparando poupança e renda fixa a 100% do CDI",
+        "badge": "Custo real"
+      }
+    },
+    {
+      "id": "cena-3-comparacao-barras",
+      "template": "bars",
+      "narration": "E aí chegamos no resumo dessa comparação. Olha essas barras na tela pra você visualizar a diferença real depois de descontar tudo, até o imposto. Enquanto a poupança rende em torno de seis a sete por cento ao ano, uma aplicação de renda fixa simples que acompanha a taxa básica rende facilmente mais de dez por cento líquidos no cenário recente. Em cinco anos, num exemplo de dez mil reais aplicados, você pode estar abrindo mão de quase três mil reais de ganho limpo. É dinheiro que poderia estar bancando as suas férias ou reforçando a sua tranquilidade.",
+      "data": {
+        "title": "Rendimento Líquido Estimado ao Ano",
+        "valueSuffix": "%",
+        "items": [
+          {
+            "label": "Poupança Tradicional",
+            "value": 6.8,
+            "color": "red"
+          },
+          {
+            "label": "Renda Fixa Básica",
+            "value": 10.2,
+            "color": "green"
+          }
+        ],
+        "caption": "Exemplo ilustrativo após desconto do imposto de renda"
+      }
+    },
+    {
+      "id": "cena-4-passo-a-passo",
+      "template": "list",
+      "narration": "Então, pra você virar essa chave hoje mesmo, anota aí o seu plano prático em três passos bem simples. Primeiro: não mexa no dinheiro todo de uma vez se estiver inseguro. Comece transferindo apenas cem ou duzentos reais pra um título do Tesouro Selic ou um investimento seguro com liquidez diária. Segundo: veja o rendimento cair todo dia útil na sua conta. Quando você vê o saldo crescendo de verdade no aplicativo, o medo vai embora. Terceiro passo: transfira o restante da sua reserva de emergência e programe um depósito automático todo mês.",
+      "data": {
+        "title": "Plano Prático em 3 Passos",
+        "items": [
+          "1. Comece pequeno testando R$ 100",
+          "2. Acompanhe os rendimentos diários",
+          "3. Migre a reserva e automatize aportes"
+        ]
+      }
+    },
+    {
+      "id": "cena-5-conclusao-outro",
+      "template": "outro",
+      "narration": "Em resumo: a poupança foi útil no passado, mas hoje ela serve mais aos bancos do que a você. O imposto de renda não anula o rendimento superior da renda fixa, a liquidez diária é muito melhor do que a data de aniversário e cuidar bem do seu patrimônio é uma questão de respeito com o seu próprio suor. Agora me conta aqui nos comentários: o seu dinheiro da reserva ainda tá na poupança ou você já deu o primeiro passo pra renda fixa? Se esse conteúdo te ajudou a enxergar as coisas com mais clareza, se inscreve aí que toda semana tem mais.",
+      "data": {
+        "title": "Respeite o seu\nesforço diário",
+        "points": [
+          "Rendimento todo dia útil",
+          "Mesma garantia e segurança",
+          "Mais dinheiro no seu bolso"
+        ],
+        "cta": "Inscreva-se"
+      }
+    }
+  ]
+}
